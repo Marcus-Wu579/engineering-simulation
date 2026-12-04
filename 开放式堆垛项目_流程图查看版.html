@@ -1,0 +1,636 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>四人协作流程图</title><style>body{margin:0;background:#f2f4f3;color:#1e3037;font:15px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}header{padding:24px 30px;background:white;border-bottom:1px solid #d6dfdc}h1{font-size:25px;margin:0 0 10px}p{line-height:1.7;margin:6px 0}main{display:grid;grid-template-columns:240px minmax(0,1fr);max-width:1500px;margin:auto}nav{padding:20px;position:sticky;top:0;align-self:start}button{font:inherit;cursor:pointer;border:1px solid #bccbc5;background:#fff;border-radius:6px;padding:10px;color:inherit}nav button{display:block;width:100%;text-align:left;margin-bottom:9px}nav button[aria-current=true]{background:#244e41;color:white}article{padding:24px;min-width:0}.toolbar{display:flex;align-items:center;gap:12px;margin:15px 0}input{accent-color:#244e41}.canvas{overflow:auto;padding:18px;background:white;border:1px solid #d9e0dd}.paper{width:100%;max-width:1000px;margin:auto}.paper svg{display:block;width:100%;height:auto}svg a:hover rect{stroke:#145840;stroke-width:2}svg a{cursor:pointer}.detail{margin-top:16px;padding:16px 0;border-top:1px solid #d9dfdc}h2{font-size:22px;margin:0 0 8px}.legend{font-size:13px;color:#43594e}.legend span{display:inline-block;margin:4px 12px 4px 0}.dot{width:11px;height:11px;display:inline-block;margin-right:5px;border-radius:50%}a{color:#195e4e}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b07930;outline-offset:3px}@media(max-width:760px){header{padding:20px}main{display:block}nav{position:static;display:flex;overflow:auto;gap:8px;padding:15px}nav button{min-width:190px;margin:0}article{padding:15px}.canvas{padding:8px}.toolbar{flex-wrap:wrap}}@media print{header,nav,.toolbar,.detail{display:none}main{display:block}section.chart{display:block!important;page-break-after:always}.paper{width:100%!important;max-width:none}.canvas{border:0;padding:0}article{padding:0}}</style><header><h1>开放式堆垛项目 四人协作流程图</h1><p>点击总图中的节点展开子图；每个节点说明责任人、交付物或启动条件。四人的职责拆分为建议安排，供全组确认。</p><div class="legend"><span><i class="dot" style="background:#5F9478"></i>封景皓 · 前端A</span><span><i class="dot" style="background:#6E91BC"></i>樊振雄 · 前端B</span><span><i class="dot" style="background:#9A80BB"></i>张馨予 · 算法A</span><span><i class="dot" style="background:#BE9569"></i>吴秋澄 · 算法与服务B</span></div></header><main><nav aria-label="流程图目录"><button data-chart="1" aria-current="true">图1 总流程与四人分工</button><button data-chart="2" aria-current="false">图2 四人接力与启动条件</button><button data-chart="3" aria-current="false">图3 评委操作与单件作业流程</button><button data-chart="4" aria-current="false">图4 滚动优化与旧方案失效</button><button data-chart="5" aria-current="false">图5 多工况验收 企业反馈与可选升级</button><button data-chart="6" aria-current="false">图6 最终材料 演示与提交交接</button></nav><article><div class="toolbar"><label>缩放 <input id="zoom" type="range" min="80" max="180" value="100"></label><output id="zoomvalue">100%</output><button id="fit">适合窗口</button><button id="home">返回总图</button><button id="print">打印图册</button></div><section class="chart" id="chart-1"><h2>图1 总流程与四人分工</h2><p>先看本页，再按节点提示展开图2至图6</p><div class="canvas"><div class="paper"><svg xmlns="http://www.w3.org/2000/svg" width="510" height="540" viewBox="0 0 510 540" role="img" aria-label="总流程与四人分工">
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="255.0,54 255.0,70" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,70 257.5,65.0 252.5,65.0" fill="#718A98"/>
+<polyline points="255.0,124 255,132 60,132 60.0,143" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="60.0,143 62.5,138.0 57.5,138.0" fill="#718A98"/>
+<polyline points="255.0,124 255,132 190,132 190.0,143" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="190.0,143 192.5,138.0 187.5,138.0" fill="#718A98"/>
+<polyline points="255.0,124 255,132 320,132 320.0,143" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="320.0,143 322.5,138.0 317.5,138.0" fill="#718A98"/>
+<polyline points="255.0,124 255,132 450,132 450.0,143" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="450.0,143 452.5,138.0 447.5,138.0" fill="#718A98"/>
+<polyline points="60.0,233 60.0,245 255,245 255.0,257" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,257 257.5,252.0 252.5,252.0" fill="#718A98"/>
+<polyline points="190.0,233 190.0,245 255,245 255.0,257" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,257 257.5,252.0 252.5,252.0" fill="#718A98"/>
+<polyline points="320.0,233 320.0,245 255,245 255.0,257" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,257 257.5,252.0 252.5,252.0" fill="#718A98"/>
+<polyline points="450.0,233 450.0,245 255,245 255.0,257" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,257 257.5,252.0 252.5,252.0" fill="#718A98"/>
+<polyline points="255.0,311 255.0,331" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,331 257.5,326.0 252.5,326.0" fill="#718A98"/>
+<polyline points="255.0,385 255.0,405" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,405 257.5,400.0 252.5,400.0" fill="#718A98"/>
+<polyline points="255.0,459 255.0,479" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,479 257.5,474.0 252.5,474.0" fill="#718A98"/>
+<g data-node="g0" tabindex="0">
+<rect x="45" y="0" width="420" height="54" rx="5" fill="#F0F3F5" stroke="#849BA8"/>
+<text x="255.0" y="5.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">G0 明确任务和场景边界</text>
+<text x="255.0" y="22.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">四人核对任务要求｜封景皓整理场景与工位资料</text>
+<text x="255.0" y="35.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交付：工位位置/尺寸/标识＋约束＋本轮验收目标</text>
+</g>
+<g data-node="g1" tabindex="0">
+<a href="#chart-2" data-target="2">
+<rect x="45" y="70" width="420" height="54" rx="5" fill="#FFF1E5" stroke="#BE9569"/>
+<text x="255.0" y="75.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">G1 统一最小数据约定</text>
+<text x="255.0" y="92.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄牵头；樊振雄、张馨予复核，封景皓供尺寸</text>
+<text x="255.0" y="105.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交付：JSON格式＋一组输入输出＋校验预期（见图2）</text>
+</a>
+</g>
+<g data-node="fa" tabindex="0">
+<a href="#chart-2" data-target="2">
+<rect x="0" y="143" width="120" height="90" rx="5" fill="#EAF3ED" stroke="#5F9478"/>
+<text x="60.0" y="159.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">封景皓 前端A</text>
+<text x="60.0" y="177.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">场景／模型／UI草图</text>
+<text x="60.0" y="190.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交付：资料与资产包</text>
+<text x="60.0" y="203.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">收到G0/G1即可并行</text>
+</a>
+</g>
+<g data-node="fb" tabindex="0">
+<a href="#chart-2" data-target="2">
+<rect x="130" y="143" width="120" height="90" rx="5" fill="#EAF1FA" stroke="#6E91BC"/>
+<text x="190.0" y="159.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">樊振雄 前端B</text>
+<text x="190.0" y="177.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">页面／动画／状态</text>
+<text x="190.0" y="190.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交付：交互页面</text>
+<text x="190.0" y="203.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">收到G0/G1即可并行</text>
+</a>
+</g>
+<g data-node="aa" tabindex="0">
+<a href="#chart-2" data-target="2">
+<rect x="260" y="143" width="120" height="90" rx="5" fill="#F2EDF9" stroke="#9A80BB"/>
+<text x="320.0" y="159.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">张馨予 算法A</text>
+<text x="320.0" y="177.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">摆放求解／约束</text>
+<text x="320.0" y="190.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交付：基线＋校验器</text>
+<text x="320.0" y="203.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">收到G0/G1即可并行</text>
+</a>
+</g>
+<g data-node="ab" tabindex="0">
+<a href="#chart-2" data-target="2">
+<rect x="390" y="143" width="120" height="90" rx="5" fill="#FFF1E5" stroke="#BE9569"/>
+<text x="450.0" y="159.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄 算法与服务B</text>
+<text x="450.0" y="177.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">数据／接口／日志</text>
+<text x="450.0" y="190.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交付：接口＋日志</text>
+<text x="450.0" y="203.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">收到G0/G1即可并行</text>
+</a>
+</g>
+<g data-node="g2" tabindex="0">
+<a href="#chart-3" data-target="3">
+<rect x="45" y="257" width="420" height="54" rx="5" fill="#F0F3F5" stroke="#849BA8"/>
+<text x="255.0" y="262.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">G2 基线闭环联调</text>
+<text x="255.0" y="279.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">樊振雄＋吴秋澄主联调；封景皓、张馨予核对</text>
+<text x="255.0" y="292.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">收到：最小模型＋页面＋算法＋接口；跑通同一案例</text>
+</a>
+</g>
+<g data-node="g3" tabindex="0">
+<a href="#chart-4" data-target="4">
+<rect x="45" y="331" width="420" height="54" rx="5" fill="#F0F3F5" stroke="#849BA8"/>
+<text x="255.0" y="336.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">G3 执行反馈与滚动优化</text>
+<text x="255.0" y="353.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄协调状态，樊振雄控制执行，张馨予重求解</text>
+<text x="255.0" y="366.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">收到可运行基线＋实际状态记录后开始；展开见图4</text>
+</a>
+</g>
+<g data-node="g4" tabindex="0">
+<a href="#chart-5" data-target="5">
+<rect x="45" y="405" width="420" height="54" rx="5" fill="#F0F3F5" stroke="#849BA8"/>
+<text x="255.0" y="410.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">G4 多工况验收与企业反馈</text>
+<text x="255.0" y="427.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">四人按模块检查；吴秋澄汇总实验记录</text>
+<text x="255.0" y="440.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交付：案例库＋回归结果＋对照数据（选做升级见图5）</text>
+</a>
+</g>
+<g data-node="g5" tabindex="0">
+<a href="#chart-6" data-target="6">
+<rect x="45" y="479" width="420" height="54" rx="5" fill="#F0F3F5" stroke="#849BA8"/>
+<text x="255.0" y="484.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">G5 固化演示与校赛交付</text>
+<text x="255.0" y="501.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">封景皓统稿；三位成员供技术材料，全组审核</text>
+<text x="255.0" y="514.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">收到通过验收的版本与证据；产出程序包＋PPT＋报告</text>
+</a>
+</g>
+</svg></div></div></section><section class="chart" id="chart-2" hidden><h2>图2 四人接力与启动条件</h2><p>每条线写明收到什么后开工 交出什么 交给谁</p><div class="canvas"><div class="paper"><svg xmlns="http://www.w3.org/2000/svg" width="510" height="545" viewBox="0 0 510 545" role="img" aria-label="四人接力与启动条件">
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="255.0,54 255.0,71" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,71 257.5,66.0 252.5,66.0" fill="#718A98"/>
+<polyline points="255.0,138 255,143 60,143 60.0,155" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="60.0,155 62.5,150.0 57.5,150.0" fill="#718A98"/>
+<polyline points="255.0,138 255,143 190,143 190.0,155" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="190.0,155 192.5,150.0 187.5,150.0" fill="#718A98"/>
+<polyline points="255.0,138 255,143 320,143 320.0,155" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="320.0,155 322.5,150.0 317.5,150.0" fill="#718A98"/>
+<polyline points="255.0,138 255,143 450,143 450.0,155" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="450.0,155 452.5,150.0 447.5,150.0" fill="#718A98"/>
+<polyline points="60.0,258 60.0,270 255,270 255.0,282" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,282 257.5,277.0 252.5,277.0" fill="#718A98"/>
+<polyline points="190.0,258 190.0,270 255,270 255.0,282" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,282 257.5,277.0 252.5,277.0" fill="#718A98"/>
+<polyline points="320.0,258 320.0,270 255,270 255.0,282" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,282 257.5,277.0 252.5,277.0" fill="#718A98"/>
+<polyline points="450.0,258 450.0,270 255,270 255.0,282" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,282 257.5,277.0 252.5,277.0" fill="#718A98"/>
+<polyline points="255.0,349 255.0,365" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,365 257.5,360.0 252.5,360.0" fill="#718A98"/>
+<polyline points="178,386.5 82,386 82.5,431" fill="none" stroke="#A35849" stroke-width="1"/>
+<polygon points="82.5,431 84.9442935667821,425.9725325501414 79.94460218018237,426.0280846766592" fill="#A35849"/>
+<polyline points="332,386.5 351,386 351.0,431" fill="none" stroke="#497F62" stroke-width="1"/>
+<polygon points="351.0,431 353.5,426.0 348.5,426.0" fill="#497F62"/>
+<polyline points="0,475.0 12,475 12,313 45,315.5" fill="none" stroke="#718A98" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="45,315.5 40.20313934168373,312.6294377162832 39.825433778036775,317.61515115642294" fill="#718A98"/>
+<g data-node="s0" tabindex="0">
+<rect x="45" y="0" width="420" height="54" rx="5" fill="#F0F3F5" stroke="#849BA8"/>
+<text x="255.0" y="5.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">入口 收到现有原型和老师批注</text>
+<text x="255.0" y="22.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">封景皓整理一页场景与参数；四人确认本轮范围</text>
+<text x="255.0" y="35.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">现有草图、GLB和JSON可复用；缺失参数标为假设</text>
+</g>
+<g data-node="contract" tabindex="0">
+<rect x="45" y="71" width="420" height="67" rx="5" fill="#FFF1E5" stroke="#BE9569"/>
+<text x="255.0" y="76.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交接包A 数据约定与固定样例</text>
+<text x="255.0" y="93.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄主责；樊振雄验读写，张馨予给约束规则</text>
+<text x="255.0" y="106.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">工位ID／托盘参数／单位／原点／任务状态／方案版本</text>
+<text x="255.0" y="119.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">附：同一工位的输入输出样例和失败预期</text>
+</g>
+<g data-node="a" tabindex="0">
+<rect x="0" y="155" width="120" height="103" rx="5" fill="#EAF3ED" stroke="#5F9478"/>
+<text x="60.0" y="165.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">封景皓</text>
+<text x="60.0" y="182.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">入：场景草案与单位</text>
+<text x="60.0" y="195.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">做：工位/托盘/设备/UI</text>
+<text x="60.0" y="208.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">出：尺寸表＋GLB＋UI</text>
+<text x="60.0" y="221.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">图</text>
+<text x="60.0" y="234.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交：樊振雄</text>
+</g>
+<g data-node="b" tabindex="0">
+<rect x="130" y="155" width="120" height="103" rx="5" fill="#EAF1FA" stroke="#6E91BC"/>
+<text x="190.0" y="171.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">樊振雄</text>
+<text x="190.0" y="189.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">入：数据约定与样例</text>
+<text x="190.0" y="202.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">做：页面/动画/单步</text>
+<text x="190.0" y="215.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">出：页面＋状态控制</text>
+<text x="190.0" y="228.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交：吴秋澄联调</text>
+</g>
+<g data-node="c" tabindex="0">
+<rect x="260" y="155" width="120" height="103" rx="5" fill="#F2EDF9" stroke="#9A80BB"/>
+<text x="320.0" y="171.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">张馨予</text>
+<text x="320.0" y="189.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">入：数据约定与约束</text>
+<text x="320.0" y="202.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">做：增量摆放与校验</text>
+<text x="320.0" y="215.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">出：方案＋校验器</text>
+<text x="320.0" y="228.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交：吴秋澄</text>
+</g>
+<g data-node="d" tabindex="0">
+<rect x="390" y="155" width="120" height="103" rx="5" fill="#FFF1E5" stroke="#BE9569"/>
+<text x="450.0" y="171.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄</text>
+<text x="450.0" y="189.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">入：数据约定与样例</text>
+<text x="450.0" y="202.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">做：读写/调用/日志</text>
+<text x="450.0" y="215.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">出：接口＋运行说明</text>
+<text x="450.0" y="228.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交：樊振雄</text>
+</g>
+<g data-node="join" tabindex="0">
+<rect x="45" y="282" width="420" height="67" rx="5" fill="#F0F3F5" stroke="#849BA8"/>
+<text x="255.0" y="287.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">收到四项最小交付后联合运行</text>
+<text x="255.0" y="304.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">樊振雄＋吴秋澄接线，张馨予核对结果，封景皓核对场景</text>
+<text x="255.0" y="317.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">固定样例可先驱动画面；最小模型可先替代精细资产</text>
+<text x="255.0" y="330.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">基线阶段接口可用脚本或本机服务，不强制搭复杂服务器</text>
+</g>
+<g data-node="pass" tabindex="0">
+<polygon points="255.0,365 332,386.5 255.0,408 178,386.5" fill="#FBF6E7" stroke="#B6A26E"/>
+<text x="255.0" y="380.5" font-size="10.5" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">同一案例跑通？</text>
+</g>
+<g data-node="fix" tabindex="0">
+<rect x="0" y="431" width="165" height="88" rx="5" fill="#F5F5F5" stroke="#9AA3A6"/>
+<text x="82.5" y="440.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">未通过 退回对应负责人</text>
+<text x="82.5" y="457.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">场景资产：封景皓</text>
+<text x="82.5" y="470.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">页面动画：樊振雄</text>
+<text x="82.5" y="483.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">约束求解：张馨予</text>
+<text x="82.5" y="496.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">接口读写：吴秋澄</text>
+</g>
+<g data-node="ready" tabindex="0">
+<a href="#chart-3" data-target="3">
+<rect x="192" y="431" width="318" height="88" rx="5" fill="#F8F8F3" stroke="#9CA38B"/>
+<text x="351.0" y="440.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">通过 交接包B 基线版本</text>
+<text x="351.0" y="457.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">产物：程序＋输入输出＋校验与执行记录</text>
+<text x="351.0" y="470.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">空托盘、规整存量垛均能运行；导入导出一致</text>
+<text x="351.0" y="483.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">接收：樊振雄继续执行流程；吴秋澄开始滚动协调</text>
+<text x="351.0" y="496.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">进入图3、图4，之后按图5回归验收</text>
+</a>
+</g>
+<rect x="124.5" y="372" width="15.0" height="14" fill="white"/>
+<text x="132" y="373" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#A35849" text-anchor="middle" dominant-baseline="text-before-edge">否</text>
+<rect x="342.5" y="372" width="15.0" height="14" fill="white"/>
+<text x="350" y="373" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#497F62" text-anchor="middle" dominant-baseline="text-before-edge">是</text>
+<rect x="20.5" y="357" width="55.0" height="14" fill="white"/>
+<text x="48" y="358" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#718A98" text-anchor="middle" dominant-baseline="text-before-edge">修复后重测</text>
+</svg></div></div></section><section class="chart" id="chart-3" hidden><h2>图3 评委操作与单件作业流程</h2><p>封景皓设计操作体验 樊振雄实现页面和动作</p><div class="canvas"><div class="paper"><svg xmlns="http://www.w3.org/2000/svg" width="510" height="550" viewBox="0 0 510 550" role="img" aria-label="评委操作与单件作业流程">
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="255.0,54 255.0,70" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,70 257.5,65.0 252.5,65.0" fill="#718A98"/>
+<polyline points="255.0,124 255.0,142" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,142 257.5,137.0 252.5,137.0" fill="#718A98"/>
+<polyline points="178,163.5 79,163 79.0,208" fill="none" stroke="#A35849" stroke-width="1"/>
+<polygon points="79.0,208 81.5,203.0 76.5,203.0" fill="#A35849"/>
+<polyline points="332,163.5 348,163 347.5,208" fill="none" stroke="#497F62" stroke-width="1"/>
+<polygon points="347.5,208 350.05539781981764,203.02808467665918 345.05570643321795,202.97253255014138" fill="#497F62"/>
+<polyline points="94,356.0 104,356.0" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="104,356.0 99.0,353.5 99.0,358.5" fill="#718A98"/>
+<polyline points="198,356.0 208,356.0" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="208,356.0 203.0,353.5 203.0,358.5" fill="#718A98"/>
+<polyline points="302,356.0 312,356.0" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="312,356.0 307.0,353.5 307.0,358.5" fill="#718A98"/>
+<polyline points="406,356.0 416,356.0" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="416,356.0 411.0,353.5 411.0,358.5" fill="#718A98"/>
+<polyline points="347.5,275 348,294 47,294 47.0,335" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="47.0,335 49.5,330.0 44.5,330.0" fill="#718A98"/>
+<polyline points="463.0,377 463,389 255,389 255.0,401" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,401 257.5,396.0 252.5,396.0" fill="#718A98"/>
+<polyline points="255.0,455 255.0,477" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,477 257.5,472.0 252.5,472.0" fill="#718A98"/>
+<g data-node="input" tabindex="0">
+<rect x="45" y="0" width="420" height="54" rx="5" fill="#F0F3F5" stroke="#849BA8"/>
+<text x="255.0" y="5.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">评委选择场景并录入来料</text>
+<text x="255.0" y="22.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">空托盘／存量垛；导入货单或按演示参数生成</text>
+<text x="255.0" y="35.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">封景皓提供操作草图，吴秋澄提供读写格式</text>
+</g>
+<g data-node="check" tabindex="0">
+<rect x="45" y="70" width="420" height="54" rx="5" fill="#F0F3F5" stroke="#849BA8"/>
+<text x="255.0" y="75.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">校验输入和当前垛态 再生成方案</text>
+<text x="255.0" y="92.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">张馨予提供规则与求解；吴秋澄调用；樊振雄反馈状态</text>
+<text x="255.0" y="105.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">重量来自货单/称重/设定；仿真扫描应标明模拟</text>
+</g>
+<g data-node="valid" tabindex="0">
+<polygon points="255.0,142 332,163.5 255.0,185 178,163.5" fill="#FBF6E7" stroke="#B6A26E"/>
+<text x="255.0" y="157.5" font-size="10.5" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">方案通过校验？</text>
+</g>
+<g data-node="reject" tabindex="0">
+<rect x="0" y="208" width="158" height="82" rx="5" fill="#F5F5F5" stroke="#9AA3A6"/>
+<text x="79.0" y="214.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">未通过 说明原因</text>
+<text x="79.0" y="231.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">输入错误：修改输入</text>
+<text x="79.0" y="244.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">初始风险：先处理风险</text>
+<text x="79.0" y="257.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">未找到方案：调整条件</text>
+<text x="79.0" y="270.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">保持当前垛态，不假报成功</text>
+</g>
+<g data-node="preview" tabindex="0">
+<rect x="185" y="208" width="325" height="67" rx="5" fill="#EAF1FA" stroke="#6E91BC"/>
+<text x="347.5" y="213.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">预览目标布局后开始执行</text>
+<text x="347.5" y="230.75" font-size="10.3" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">计划位置与当前实际位置分别保存</text>
+<text x="347.5" y="243.75" font-size="10.3" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">可查看货物、切换视角、单步或自动播放</text>
+<text x="347.5" y="256.75" font-size="10.3" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">摆放结果来自算法，不由动画临时编造</text>
+</g>
+<g data-node="unload" tabindex="0">
+<rect x="0" y="335" width="94" height="42" rx="5" fill="#EAF1FA" stroke="#6E91BC"/>
+<text x="47.0" y="349.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">卸货至缓存</text>
+</g>
+<g data-node="agv" tabindex="0">
+<rect x="104" y="335" width="94" height="42" rx="5" fill="#EAF1FA" stroke="#6E91BC"/>
+<text x="151.0" y="349.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">AGV转运</text>
+</g>
+<g data-node="grip" tabindex="0">
+<rect x="208" y="335" width="94" height="42" rx="5" fill="#EAF1FA" stroke="#6E91BC"/>
+<text x="255.0" y="349.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">抓取与抬升</text>
+</g>
+<g data-node="move" tabindex="0">
+<rect x="312" y="335" width="94" height="42" rx="5" fill="#EAF1FA" stroke="#6E91BC"/>
+<text x="359.0" y="349.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">移动与旋转</text>
+</g>
+<g data-node="place" tabindex="0">
+<rect x="416" y="335" width="94" height="42" rx="5" fill="#EAF1FA" stroke="#6E91BC"/>
+<text x="463.0" y="349.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">下降与释放</text>
+</g>
+<g data-node="update" tabindex="0">
+<a href="#chart-4" data-target="4">
+<rect x="45" y="401" width="420" height="54" rx="5" fill="#FFF1E5" stroke="#BE9569"/>
+<text x="255.0" y="406.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">确认落位后更新当前状态</text>
+<text x="255.0" y="423.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄记录已完成/待执行任务与仿真时间</text>
+<text x="255.0" y="436.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">张馨予检查约束；异常先暂停；未完成时进入图4</text>
+</a>
+</g>
+<g data-node="save" tabindex="0">
+<a href="#chart-5" data-target="5">
+<rect x="45" y="477" width="420" height="54" rx="5" fill="#F8F8F3" stroke="#9CA38B"/>
+<text x="255.0" y="482.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">本批完成 保存垛态与作业记录</text>
+<text x="255.0" y="499.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">樊振雄提供保存/重置，吴秋澄输出JSON与日志</text>
+<text x="255.0" y="512.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">保存结果进入图5验收；下一批可把该垛态作为存量垛</text>
+</a>
+</g>
+<rect x="124.5" y="150" width="15.0" height="14" fill="white"/>
+<text x="132" y="151" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#A35849" text-anchor="middle" dominant-baseline="text-before-edge">否</text>
+<rect x="342.5" y="150" width="15.0" height="14" fill="white"/>
+<text x="350" y="151" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#497F62" text-anchor="middle" dominant-baseline="text-before-edge">是</text>
+<rect x="276.5" y="460" width="45.0" height="14" fill="white"/>
+<text x="299" y="461" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#718A98" text-anchor="middle" dominant-baseline="text-before-edge">本批完成</text>
+<text x="0" y="311" font-size="10.5" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="start" dominant-baseline="text-before-edge">执行一件的动作链  樊振雄实现  封景皓提供模型与流程</text>
+</svg></div></div></section><section class="chart" id="chart-4" hidden><h2>图4 滚动优化与旧方案失效</h2><p>入口 可运行基线 当前状态 已执行记录 剩余任务</p><div class="canvas"><div class="paper"><svg xmlns="http://www.w3.org/2000/svg" width="510" height="550" viewBox="0 0 510 550" role="img" aria-label="滚动优化与旧方案失效">
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="255.0,54 255.0,71" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,71 257.5,66.0 252.5,66.0" fill="#718A98"/>
+<polyline points="178,92.5 77,92 77.5,134" fill="none" stroke="#A35849" stroke-width="1"/>
+<polygon points="77.5,134 79.94030327261787,128.9705944747266 74.940657543352,129.03011406674167" fill="#A35849"/>
+<polyline points="77.5,134 77,122 25,122 25,26 45,27.0" fill="none" stroke="#718A98" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="45,27.0 40.13108234797051,24.253431068085927 39.881394263251046,29.247192762475148" fill="#718A98"/>
+<polyline points="255.0,114 255.0,134" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,134 257.5,129.0 252.5,129.0" fill="#718A98"/>
+<polyline points="332,155.5 355,166.0" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="355,166.0 351.4897908546589,161.64931824239417 349.4133291067107,166.19775826170937" fill="#718A98"/>
+<polyline points="255.0,177 255.0,219" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,219 257.5,214.0 252.5,214.0" fill="#718A98"/>
+<polyline points="255.0,286 255.0,305" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,305 257.5,300.0 252.5,300.0" fill="#718A98"/>
+<polyline points="255.0,359 255.0,377" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,377 257.5,372.0 252.5,372.0" fill="#718A98"/>
+<polyline points="178,398.5 77,398 77.5,440" fill="none" stroke="#A35849" stroke-width="1"/>
+<polygon points="77.5,440 79.94030327261787,434.9705944747266 74.940657543352,435.03011406674165" fill="#A35849"/>
+<polyline points="0,473.5 12,472 12,26 45,27.0" fill="none" stroke="#718A98" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="45,27.0 40.078016920875015,24.3497014189327 39.926571287671166,29.34740731465961" fill="#718A98"/>
+<polyline points="332,398.5 348,398 347.5,440" fill="none" stroke="#497F62" stroke-width="1"/>
+<polygon points="347.5,440 350.059342456648,435.03011406674165 345.0596967273822,434.9705944747266" fill="#497F62"/>
+<g data-node="state" tabindex="0">
+<rect x="45" y="0" width="420" height="54" rx="5" fill="#FFF1E5" stroke="#BE9569"/>
+<text x="255.0" y="5.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">更新当前垛态并比较计划与实际</text>
+<text x="255.0" y="22.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄协调；樊振雄读仿真状态；张馨予提供规则</text>
+<text x="255.0" y="35.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">同一工位ID：放置后读状态，可模拟人工挪动或来料</text>
+</g>
+<g data-node="safe" tabindex="0">
+<polygon points="255.0,71 332,92.5 255.0,114 178,92.5" fill="#FBF6E7" stroke="#B6A26E"/>
+<text x="255.0" y="86.5" font-size="10.5" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">当前约束通过？</text>
+</g>
+<g data-node="unsafe" tabindex="0">
+<rect x="0" y="134" width="155" height="63" rx="5" fill="#F5F5F5" stroke="#9AA3A6"/>
+<text x="77.5" y="143.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">存在风险 先暂停</text>
+<text x="77.5" y="161.25" font-size="10.3" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">樊振雄显示原因</text>
+<text x="77.5" y="174.25" font-size="10.3" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">处理后更新状态再检查</text>
+</g>
+<g data-node="delta" tabindex="0">
+<polygon points="255.0,134 332,155.5 255.0,177 178,155.5" fill="#FBF6E7" stroke="#B6A26E"/>
+<text x="255.0" y="149.5" font-size="10.5" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">需要重新求解？</text>
+</g>
+<g data-node="keep" tabindex="0">
+<a href="#chart-3" data-target="3">
+<rect x="355" y="135" width="155" height="62" rx="5" fill="#EAF1FA" stroke="#6E91BC"/>
+<text x="432.5" y="144.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">状态与方案均有效</text>
+<text x="432.5" y="161.75" font-size="10.3" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">无偏差且有有效任务</text>
+<text x="432.5" y="174.75" font-size="10.3" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">执行下一件（见图3）</text>
+</a>
+</g>
+<g data-node="freeze" tabindex="0">
+<rect x="45" y="219" width="420" height="67" rx="5" fill="#FFF1E5" stroke="#BE9569"/>
+<text x="255.0" y="224.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">安全节点暂停并锁定当前状态版本</text>
+<text x="255.0" y="241.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">樊振雄暂停后续动作；进行中动作先安全完成或停止</text>
+<text x="255.0" y="254.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄保留已执行结果，让未执行的旧任务失效</text>
+<text x="255.0" y="267.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">产物：工位ID＋状态版本＋剩余货物与当前约束</text>
+</g>
+<g data-node="solve" tabindex="0">
+<rect x="45" y="305" width="420" height="54" rx="5" fill="#F2EDF9" stroke="#9A80BB"/>
+<text x="255.0" y="310.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">依据实际垛态重算剩余货物</text>
+<text x="255.0" y="327.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">张馨予调用同一套求解与校验器；已完成货物保留</text>
+<text x="255.0" y="340.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄传入状态和约束，接收新方案与未放置原因</text>
+</g>
+<g data-node="version" tabindex="0">
+<polygon points="255.0,377 332,398.5 255.0,420 178,398.5" fill="#FBF6E7" stroke="#B6A26E"/>
+<text x="255.0" y="392.5" font-size="10.5" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">依据版本仍有效？</text>
+</g>
+<g data-node="stale" tabindex="0">
+<rect x="0" y="440" width="155" height="67" rx="5" fill="#FFF1E5" stroke="#BE9569"/>
+<text x="77.5" y="445.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">状态已再次变化</text>
+<text x="77.5" y="462.75" font-size="10.3" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄丢弃过期结果</text>
+<text x="77.5" y="475.75" font-size="10.3" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">旧方案失效，必须重算</text>
+<text x="77.5" y="488.75" font-size="10.3" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">更新状态后复查再求解</text>
+</g>
+<g data-node="adopt" tabindex="0">
+<a href="#chart-3" data-target="3">
+<rect x="185" y="440" width="325" height="85" rx="5" fill="#F0F3F5" stroke="#849BA8"/>
+<text x="347.5" y="447.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">校验新方案后再替换任务队列</text>
+<text x="347.5" y="465.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">可行：吴秋澄发布新方案，樊振雄继续执行（见图3）</text>
+<text x="347.5" y="478.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">未找到方案：说明原因并暂停，不强行继续</text>
+<text x="347.5" y="491.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">保留：偏差、重算前后方案、原因与时间记录</text>
+<text x="347.5" y="504.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">封景皓设计计划/实际对照和告警呈现</text>
+</a>
+</g>
+<rect x="122.5" y="79" width="15.0" height="14" fill="white"/>
+<text x="130" y="80" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#A35849" text-anchor="middle" dominant-baseline="text-before-edge">否</text>
+<rect x="50.5" y="56" width="55.0" height="14" fill="white"/>
+<text x="78" y="57" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#718A98" text-anchor="middle" dominant-baseline="text-before-edge">处理后复查</text>
+<rect x="267.5" y="120" width="15.0" height="14" fill="white"/>
+<text x="275" y="121" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#718A98" text-anchor="middle" dominant-baseline="text-before-edge">是</text>
+<rect x="335.5" y="142" width="15.0" height="14" fill="white"/>
+<text x="343" y="143" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#718A98" text-anchor="middle" dominant-baseline="text-before-edge">否</text>
+<rect x="279.0" y="199" width="102.0" height="14" fill="white"/>
+<text x="330" y="200" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#718A98" text-anchor="middle" dominant-baseline="text-before-edge">偏差/新货/无有效方案</text>
+<rect x="122.5" y="385" width="15.0" height="14" fill="white"/>
+<text x="130" y="386" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#A35849" text-anchor="middle" dominant-baseline="text-before-edge">否</text>
+<rect x="342.5" y="385" width="15.0" height="14" fill="white"/>
+<text x="350" y="386" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#497F62" text-anchor="middle" dominant-baseline="text-before-edge">是</text>
+</svg></div></div></section><section class="chart" id="chart-5" hidden><h2>图5 多工况验收 企业反馈与可选升级</h2><p>先满足基本动作和安全规则 再研究时间能耗等拔高项</p><div class="canvas"><div class="paper"><svg xmlns="http://www.w3.org/2000/svg" width="510" height="550" viewBox="0 0 510 550" role="img" aria-label="多工况验收 企业反馈与可选升级">
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="255.0,67 255,73 85,73 85.0,85" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="85.0,85 87.5,80.0 82.5,80.0" fill="#718A98"/>
+<polyline points="255.0,67 255,73 198,73 198.0,85" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="198.0,85 200.5,80.0 195.5,80.0" fill="#718A98"/>
+<polyline points="255.0,67 255,73 311,73 311.0,85" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="311.0,85 313.5,80.0 308.5,80.0" fill="#718A98"/>
+<polyline points="255.0,67 255,73 424,73 424.0,85" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="424.0,85 426.5,80.0 421.5,80.0" fill="#718A98"/>
+<polyline points="85.0,161 85.0,172 255,172 255.0,183" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,183 257.5,178.0 252.5,178.0" fill="#718A98"/>
+<polyline points="198.0,161 198.0,172 255,172 255.0,183" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,183 257.5,178.0 252.5,178.0" fill="#718A98"/>
+<polyline points="311.0,161 311.0,172 255,172 255.0,183" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,183 257.5,178.0 252.5,178.0" fill="#718A98"/>
+<polyline points="424.0,161 424.0,172 255,172 255.0,183" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,183 257.5,178.0 252.5,178.0" fill="#718A98"/>
+<polyline points="178,204.5 102,204 102.5,247" fill="none" stroke="#A35849" stroke-width="1"/>
+<polygon points="102.5,247 104.94169540205021,241.97127018387278 99.94203338832835,242.0294057886835" fill="#A35849"/>
+<polyline points="30,280.5 15,281 15,33 45,33.5" fill="none" stroke="#718A98" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="45,33.5 40.04235518063698,30.917025388231036 39.95903341896702,35.91633108842903" fill="#718A98"/>
+<polyline points="332,204.5 348,204 347.5,247" fill="none" stroke="#497F62" stroke-width="1"/>
+<polygon points="347.5,247 350.05796661167165,242.0294057886835 345.0583045979498,241.97127018387278" fill="#497F62"/>
+<polyline points="347.5,314 348,331 137,331 137.5,347" fill="none" stroke="#718A98" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="137.5,347 139.8426064283291,341.9243527386203 134.8450460478937,342.0805265005089" fill="#718A98"/>
+<polyline points="347.5,314 348,331 387,331 387.5,347" fill="none" stroke="#718A98" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="387.5,347 389.8426064283291,341.9243527386203 384.8450460478937,342.0805265005089" fill="#718A98"/>
+<polyline points="137.5,458 137,470 255,470 255.0,482" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,482 257.5,477.0 252.5,477.0" fill="#718A98"/>
+<polyline points="387.5,458 387,470 255,470 255.0,482" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,482 257.5,477.0 252.5,477.0" fill="#718A98"/>
+<polyline points="45,509.0 15,509 15,33 45,33.5" fill="none" stroke="#718A98" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="45,33.5 40.04235518063698,30.917025388231036 39.95903341896702,35.91633108842903" fill="#718A98"/>
+<g data-node="cases" tabindex="0">
+<rect x="45" y="0" width="420" height="67" rx="5" fill="#F0F3F5" stroke="#849BA8"/>
+<text x="255.0" y="5.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">接收基线与滚动版本 建立固定案例库</text>
+<text x="255.0" y="22.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄整理：空托盘／规整存量／零散垛／模拟偏差</text>
+<text x="255.0" y="35.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">张馨予补：初始风险／空间不足／支撑不足的预期结果</text>
+<text x="255.0" y="48.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">记录原货单、参数、算法与状态版本，重测用同一批货</text>
+</g>
+<g data-node="fa" tabindex="0">
+<rect x="30" y="85" width="110" height="76" rx="5" fill="#EAF3ED" stroke="#5F9478"/>
+<text x="85.0" y="94.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">封景皓</text>
+<text x="85.0" y="112.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">场景与尺寸</text>
+<text x="85.0" y="125.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">模型比例／来源标记</text>
+<text x="85.0" y="138.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交付：检查记录</text>
+</g>
+<g data-node="fb" tabindex="0">
+<rect x="143" y="85" width="110" height="76" rx="5" fill="#EAF1FA" stroke="#6E91BC"/>
+<text x="198.0" y="94.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">樊振雄</text>
+<text x="198.0" y="112.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交互与执行</text>
+<text x="198.0" y="125.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">单步／暂停／重置</text>
+<text x="198.0" y="138.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交付：检查记录</text>
+</g>
+<g data-node="aa" tabindex="0">
+<rect x="256" y="85" width="110" height="76" rx="5" fill="#F2EDF9" stroke="#9A80BB"/>
+<text x="311.0" y="94.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">张馨予</text>
+<text x="311.0" y="112.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">算法与约束</text>
+<text x="311.0" y="125.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">边界／支撑／不重叠</text>
+<text x="311.0" y="138.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交付：检查记录</text>
+</g>
+<g data-node="ab" tabindex="0">
+<rect x="369" y="85" width="110" height="76" rx="5" fill="#FFF1E5" stroke="#BE9569"/>
+<text x="424.0" y="94.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄</text>
+<text x="424.0" y="112.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">数据与复现</text>
+<text x="424.0" y="125.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">日志／过期方案处理</text>
+<text x="424.0" y="138.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交付：检查记录</text>
+</g>
+<g data-node="gate" tabindex="0">
+<polygon points="255.0,183 332,204.5 255.0,226 178,204.5" fill="#FBF6E7" stroke="#B6A26E"/>
+<text x="255.0" y="198.5" font-size="10.5" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">固定案例通过？</text>
+</g>
+<g data-node="fix" tabindex="0">
+<rect x="30" y="247" width="145" height="67" rx="5" fill="#F5F5F5" stroke="#9AA3A6"/>
+<text x="102.5" y="258.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">未通过 退回责任人</text>
+<text x="102.5" y="276.25" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">修复该模块后</text>
+<text x="102.5" y="289.25" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">用同一案例回归重测</text>
+</g>
+<g data-node="passed" tabindex="0">
+<a href="#chart-6" data-target="6">
+<rect x="185" y="247" width="325" height="67" rx="5" fill="#F8F8F3" stroke="#9CA38B"/>
+<text x="347.5" y="252.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">通过 得到可追溯的演示版本</text>
+<text x="347.5" y="269.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">基本指标：放置数量、违规项、占用范围、堆高</text>
+<text x="347.5" y="282.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">分开记录：算法耗时、仿真作业时长、播放速度</text>
+<text x="347.5" y="295.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">进入图6；可并行开展下面两条改进线</text>
+</a>
+</g>
+<g data-node="enterprise" tabindex="0">
+<a href="#chart-1" data-target="1">
+<rect x="30" y="347" width="215" height="111" rx="5" fill="#F5F5F5" stroke="#9AA3A6"/>
+<text x="137.5" y="361.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">老师/企业反馈 外部输入</text>
+<text x="137.5" y="378.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">封景皓记录，四人确认变更</text>
+<text x="137.5" y="391.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">核实尺寸、搬运方式与限制</text>
+<text x="137.5" y="404.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">产物：参数/规则/模型修改清单</text>
+<text x="137.5" y="417.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">修改后回G0/G1并回归本图案例</text>
+<text x="137.5" y="430.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">原型可展示时即可交流</text>
+</a>
+</g>
+<g data-node="upgrade" tabindex="0">
+<rect x="265" y="347" width="245" height="111" rx="5" fill="#F2EDF9" stroke="#9A80BB"/>
+<text x="387.5" y="361.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">选做升级 基线通过后再投入</text>
+<text x="387.5" y="378.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">张馨予：布局改进、作业时间等多目标研究</text>
+<text x="387.5" y="391.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄：对照实验、并行/GPU是否有收益</text>
+<text x="387.5" y="404.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">时间/能耗需有模型和来源，不能用播放倍速冒充</text>
+<text x="387.5" y="417.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">产物：同货单/约束/硬件下的效果与耗时记录</text>
+<text x="387.5" y="430.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">遗传算法、强化学习等择优，不要求全部实现</text>
+</g>
+<g data-node="review" tabindex="0">
+<rect x="45" y="482" width="420" height="54" rx="5" fill="#F0F3F5" stroke="#849BA8"/>
+<text x="255.0" y="487.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">任一变更后回归案例库 比较收益再决定采用</text>
+<text x="255.0" y="504.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄汇总；张馨予核技术，樊振雄核运行，封景皓核表达</text>
+<text x="255.0" y="517.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">企业未确认或模型未建立的指标保留假设/待核标记</text>
+</g>
+<rect x="124.5" y="191" width="15.0" height="14" fill="white"/>
+<text x="132" y="192" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#A35849" text-anchor="middle" dominant-baseline="text-before-edge">否</text>
+<rect x="342.5" y="191" width="15.0" height="14" fill="white"/>
+<text x="350" y="192" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#497F62" text-anchor="middle" dominant-baseline="text-before-edge">是</text>
+</svg></div></div></section><section class="chart" id="chart-6" hidden><h2>图6 最终材料 演示与提交交接</h2><p>入口 通过验收的程序 可追溯案例和实验 正式通知待核项</p><div class="canvas"><div class="paper"><svg xmlns="http://www.w3.org/2000/svg" width="510" height="550" viewBox="0 0 510 550" role="img" aria-label="最终材料 演示与提交交接">
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="255.0,54 255,64 60,64 60.0,76" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="60.0,76 62.5,71.0 57.5,71.0" fill="#718A98"/>
+<polyline points="255.0,54 255,64 190,64 190.0,76" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="190.0,76 192.5,71.0 187.5,71.0" fill="#718A98"/>
+<polyline points="255.0,54 255,64 320,64 320.0,76" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="320.0,76 322.5,71.0 317.5,71.0" fill="#718A98"/>
+<polyline points="255.0,54 255,64 450,64 450.0,76" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="450.0,76 452.5,71.0 447.5,71.0" fill="#718A98"/>
+<polyline points="60.0,182 60.0,194 255,194 255.0,206" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,206 257.5,201.0 252.5,201.0" fill="#718A98"/>
+<polyline points="190.0,182 190.0,194 255,194 255.0,206" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,206 257.5,201.0 252.5,201.0" fill="#718A98"/>
+<polyline points="320.0,182 320.0,194 255,194 255.0,206" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,206 257.5,201.0 252.5,201.0" fill="#718A98"/>
+<polyline points="450.0,182 450.0,194 255,194 255.0,206" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,206 257.5,201.0 252.5,201.0" fill="#718A98"/>
+<polyline points="255.0,273 255.0,291" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,291 257.5,286.0 252.5,286.0" fill="#718A98"/>
+<polyline points="255.0,358 255.0,375" fill="none" stroke="#718A98" stroke-width="1"/>
+<polygon points="255.0,375 257.5,370.0 252.5,370.0" fill="#718A98"/>
+<polyline points="178,396.5 77,396 77.5,441" fill="none" stroke="#A35849" stroke-width="1"/>
+<polygon points="77.5,441 79.9442935667821,435.9725325501414 74.94460218018237,436.0280846766592" fill="#A35849"/>
+<polyline points="332,396.5 348,396 347.5,441" fill="none" stroke="#497F62" stroke-width="1"/>
+<polygon points="347.5,441 350.05539781981764,436.0280846766592 345.05570643321795,435.9725325501414" fill="#497F62"/>
+<polyline points="0,478.0 12,478 12,237 45,239.5" fill="none" stroke="#718A98" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="45,239.5 40.20313934168373,236.62943771628318 39.825433778036775,241.61515115642294" fill="#718A98"/>
+<g data-node="ready" tabindex="0">
+<rect x="45" y="0" width="420" height="54" rx="5" fill="#F0F3F5" stroke="#849BA8"/>
+<text x="255.0" y="5.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">固定版本与两类主演示案例</text>
+<text x="255.0" y="22.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">四人共同确认｜规整补垛＋偏差后滚动重算</text>
+<text x="255.0" y="35.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">另备风险/未找到方案案例；保留同批货复现文件</text>
+</g>
+<g data-node="fa" tabindex="0">
+<rect x="0" y="76" width="120" height="106" rx="5" fill="#EAF3ED" stroke="#5F9478"/>
+<text x="60.0" y="94.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">封景皓</text>
+<text x="60.0" y="111.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">布局与尺寸来源</text>
+<text x="60.0" y="124.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">玻璃外壳/磨砂UI打磨</text>
+<text x="60.0" y="137.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">截图、录屏、PPT统稿</text>
+<text x="60.0" y="150.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交：全组技术审稿</text>
+</g>
+<g data-node="fb" tabindex="0">
+<rect x="130" y="76" width="120" height="106" rx="5" fill="#EAF1FA" stroke="#6E91BC"/>
+<text x="190.0" y="94.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">樊振雄</text>
+<text x="190.0" y="111.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">可启动程序包</text>
+<text x="190.0" y="124.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">完整操作与重置说明</text>
+<text x="190.0" y="137.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">目标电脑性能核验</text>
+<text x="190.0" y="150.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交：封景皓与全组</text>
+</g>
+<g data-node="aa" tabindex="0">
+<rect x="260" y="76" width="120" height="106" rx="5" fill="#F2EDF9" stroke="#9A80BB"/>
+<text x="320.0" y="94.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">张馨予</text>
+<text x="320.0" y="111.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">算法与约束说明</text>
+<text x="320.0" y="124.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">基线与改进的解释</text>
+<text x="320.0" y="137.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">结果适用范围与局限</text>
+<text x="320.0" y="150.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交：封景皓统稿</text>
+</g>
+<g data-node="ab" tabindex="0">
+<rect x="390" y="76" width="120" height="106" rx="5" fill="#FFF1E5" stroke="#BE9569"/>
+<text x="450.0" y="94.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">吴秋澄</text>
+<text x="450.0" y="111.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">案例、日志、实验表</text>
+<text x="450.0" y="124.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">滚动过程与时间口径</text>
+<text x="450.0" y="137.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">接口和环境说明</text>
+<text x="450.0" y="150.75" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">交：封景皓统稿</text>
+</g>
+<g data-node="pack" tabindex="0">
+<rect x="45" y="206" width="420" height="67" rx="5" fill="#EAF3ED" stroke="#5F9478"/>
+<text x="255.0" y="211.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">收到四人的材料后 汇总成交付包</text>
+<text x="255.0" y="228.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">封景皓：PPT／说明文档／演示脚本</text>
+<text x="255.0" y="241.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">樊振雄：程序与演示；张馨予、吴秋澄：技术与数据复核</text>
+<text x="255.0" y="254.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">模型引用、真实/模拟数据、算法限制均可追溯</text>
+</g>
+<g data-node="rehearse" tabindex="0">
+<rect x="45" y="291" width="420" height="67" rx="5" fill="#F0F3F5" stroke="#849BA8"/>
+<text x="255.0" y="296.25" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">全组走一遍评委体验与答辩</text>
+<text x="255.0" y="313.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">封景皓讲场景与交互；樊振雄演示操作</text>
+<text x="255.0" y="326.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">张馨予讲求解与约束；吴秋澄讲滚动和实验</text>
+<text x="255.0" y="339.75" font-size="10.4" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">现场可重置、可重跑；准备离线文件和录屏备份</text>
+</g>
+<g data-node="gate" tabindex="0">
+<polygon points="255.0,375 332,396.5 255.0,418 178,396.5" fill="#FBF6E7" stroke="#B6A26E"/>
+<text x="255.0" y="390.5" font-size="10.5" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">演示与材料一致？</text>
+</g>
+<g data-node="fix" tabindex="0">
+<rect x="0" y="441" width="155" height="74" rx="5" fill="#F5F5F5" stroke="#9AA3A6"/>
+<text x="77.5" y="449.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">不一致 退回主责</text>
+<text x="77.5" y="467.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">改程序或改材料</text>
+<text x="77.5" y="480.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">统一后再排练</text>
+<text x="77.5" y="493.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">不保留未经验证的结论</text>
+</g>
+<g data-node="submit" tabindex="0">
+<rect x="185" y="441" width="325" height="74" rx="5" fill="#F8F8F3" stroke="#9CA38B"/>
+<text x="347.5" y="449.75" font-size="10.9" font-weight="650" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">按正式通知核对后提交</text>
+<text x="347.5" y="467.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">全组核对报名信息、材料清单、格式和截止日期</text>
+<text x="347.5" y="480.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">具体提交人由四人内部指定，不增加第五个角色</text>
+<text x="347.5" y="493.25" font-size="10.2" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#172C37" text-anchor="middle" dominant-baseline="text-before-edge">产物：最终包＋提交回执；学校/赛事要求待核实</text>
+</g>
+<rect x="123.5" y="383" width="15.0" height="14" fill="white"/>
+<text x="131" y="384" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#A35849" text-anchor="middle" dominant-baseline="text-before-edge">否</text>
+<rect x="342.5" y="383" width="15.0" height="14" fill="white"/>
+<text x="350" y="384" font-size="10.0" font-weight="400" font-family="Hiragino Sans GB, Microsoft YaHei, sans-serif" fill="#497F62" text-anchor="middle" dominant-baseline="text-before-edge">是</text>
+</svg></div></div></section><div class="detail"><p><b>阅读规则：</b>实线表示必要交接，虚线表示反馈或选做分支。页面包含后续任务，不表示所有模块已经完成。</p><p>前端A负责场景与视觉交互设计，前端B负责交互实现与动作执行；张馨予主求解与约束，吴秋澄主接口、状态协调和实验。企业/老师属于外部反馈，不增加第五名队员。</p><p>报名、正式材料与截止日期按本校最新通知核对；时间能耗、并行/GPU、遗传算法与强化学习均按实际收益选择。</p></div></article></main><script>const sections=[...document.querySelectorAll('.chart')];function show(n){sections.forEach(s=>s.hidden=s.id!=='chart-'+n);document.querySelectorAll('[data-chart]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.chart===String(n))));document.getElementById('zoom').value=100;zoom(100);history.replaceState(null,'','#chart-'+n)}function zoom(n){document.querySelectorAll('.paper').forEach(p=>{p.style.width=n+'%';p.style.maxWidth=n>100?'none':'1000px'});document.getElementById('zoomvalue').textContent=n+'%'}document.querySelectorAll('[data-chart]').forEach(b=>b.onclick=()=>show(b.dataset.chart));document.querySelectorAll('[data-target]').forEach(a=>a.onclick=e=>{e.preventDefault();show(a.dataset.target)});document.getElementById('zoom').oninput=e=>zoom(e.target.value);document.getElementById('fit').onclick=()=>{document.getElementById('zoom').value=100;zoom(100)};document.getElementById('home').onclick=()=>show(1);document.getElementById('print').onclick=()=>print();const initial=location.hash.match(/chart-([1-6])/);if(initial)show(initial[1]);</script></html>

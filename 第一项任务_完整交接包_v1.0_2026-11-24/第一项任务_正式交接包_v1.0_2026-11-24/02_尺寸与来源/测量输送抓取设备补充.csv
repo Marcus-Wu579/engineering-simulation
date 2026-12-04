@@ -1,0 +1,12 @@
+﻿记录ID,设备候选,参数,列示值,条件及限制,出处,页码或栏目,采集日期
+SICK-DWS-ECO,DWS Dynamic Eco,检定称重范围,0.25—60 kg,Eco；不是当前货物质量,https://www.sick.com/media/familyoverview/1/51/251/familyOverview_DWS-Dynamic_g107251_en.pdf,2024-09-27产品族概览 第5页 Eco行,2026-11-24
+SICK-DWS-ECO,DWS Dynamic Eco,输送速度范围,0.4—0.8 m/s,Eco配置范围,https://www.sick.com/media/familyoverview/1/51/251/familyOverview_DWS-Dynamic_g107251_en.pdf,2024-09-27产品族概览 第5页 Eco行,2026-11-24
+SICK-DWS-ECO,DWS Dynamic Eco,列示吞吐,"1,300件/小时",取决于速度和物件长度，非本项目实际吞吐,https://www.sick.com/media/familyoverview/1/51/251/familyOverview_DWS-Dynamic_g107251_en.pdf,2024-09-27产品族概览 第5页 Eco行,2026-11-24
+DORNER-2200-BELTED,2200 Belted Conveyors,皮带宽度配置范围,44—610 mm,官网General Specifications；不是选定尺寸,https://www.dornerconveyors.com/products/2200-series/2200-belted-conveyor,General Specifications,2026-11-24
+DORNER-2200-BELTED,2200 Belted Conveyors,长度配置范围,"457—7,315 mm",系列范围，需具体配置,https://www.dornerconveyors.com/products/2200-series/2200-belted-conveyor,General Specifications,2026-11-24
+DORNER-2200-BELTED,2200 Belted Conveyors,列示最大载荷,54 kg,不同配置的载荷与速度不保证可同时达到,https://www.dornerconveyors.com/products/2200-series/2200-belted-conveyor,General Specifications,2026-11-24
+DORNER-2200-BELTED,2200 Belted Conveyors,列示最高速度,122 m/min,不是本项目设定速度或有效吞吐,https://www.dornerconveyors.com/products/2200-series/2200-belted-conveyor,General Specifications,2026-11-24
+ONROBOT-VGP20,VGP20 v1.7,规格书列示尺寸,264 × 184 × 92 mm,预览为尺寸包围盒；附件和吸盘布局另行核对,https://onrobot.com/storage/datasheets/vgp20/datasheet_vgp20_v1.7_en.pdf,规格书v1.7 第2页及注释1、2,2026-11-24
+ONROBOT-VGP20,VGP20 v1.7,规格书列示自重,2.55 kg,抓具自重，不是货物质量,https://onrobot.com/storage/datasheets/vgp20/datasheet_vgp20_v1.7_en.pdf,规格书v1.7 第2页及注释1、2,2026-11-24
+ONROBOT-VGP20,VGP20 v1.7,普通纸箱典型最大负载,10 kg,要求使用全部可用吸盘,https://onrobot.com/storage/datasheets/vgp20/datasheet_vgp20_v1.7_en.pdf,规格书v1.7 第2页及注释1、2,2026-11-24
+ONROBOT-VGP20,VGP20 v1.7,有条件最大负载,20 kg,低加速度0.2G叠加重力1G，且可能有其他条件,https://onrobot.com/storage/datasheets/vgp20/datasheet_vgp20_v1.7_en.pdf,规格书v1.7 第2页及注释1、2,2026-11-24

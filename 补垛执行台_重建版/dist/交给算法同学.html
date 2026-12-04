@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>算法与接口交接 · 补垛执行台</title>
+<style>:root{color:#1c3028;background:#eef3ef;font:16px/1.7 Microsoft YaHei,system-ui,sans-serif}body{max-width:920px;margin:auto;padding:30px 18px}h1{margin:0;font-size:30px}h2{margin:0 0 7px;font-size:20px}section{background:#fff;border:1px solid #d0ded5;border-radius:12px;margin-top:14px;padding:16px 20px}p{margin:6px 0}a{color:#156350;text-underline-offset:3px}code{overflow-wrap:anywhere;background:#edf4ee;border-radius:3px;padding:2px 4px;font:.9em Consolas,monospace}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf4ee;border-radius:6px;padding:12px}ul,ol{margin:6px 0 0;padding-left:24px}li+li{margin-top:5px}nav{flex-wrap:wrap;gap:4px 18px;margin-top:8px;display:flex}[hidden]{display:none}</style>
+</head>
+<body>
+<main>
+<h1>算法与接口交接</h1>
+<p>改求解规则从 <code>solver.py</code> 开始。接后端从 <code>serve_execution.py</code> 开始。页面发请求和播放结果在 <code>src/execution-page.js</code>，数据校验在 <code>src/execution.js</code>。</p>
+<nav>
+  <a data-web href="./execution.html">返回执行台</a>
+  <a data-local hidden href="../00_从这里开始.html">返回交接首页</a>
+  <a id="case" href="./integration/case.json">限高工况 JSON</a>
+  <a id="plan" href="./integration/plan.json">对应的固定方案 JSON</a>
+</nav>
+<section id="contract">
+  <h2>请求和返回</h2>
+  <p>同源 <code>POST /api/solve</code>，媒体类型 <code>application/json</code>。成功为 HTTP 200，无效工况为 HTTP 422，错误正文形如 <code>{"error":"具体原因"}</code>。单件没放下也可以成功返回，原因写入 <code>unplaced</code>。接正式服务时保留此路径，或者在网页宿主上代理到正式后端。</p>
+  <ul>
+    <li><strong>工况</strong>　<code>schemaVersion="packing-case/1"</code>、<code>caseId</code>、数据来源 <code>source</code>、<code>units</code>、<code>stackArea</code>、<code>actualState.version</code>、旧箱 <code>actualState.boxes</code>、来料 <code>incomingBoxes</code>。网页每批最多 30 个新箱，本地基线还有最多 160 个旧箱的限制。</li>
+    <li><strong>箱体</strong>　同一工况箱号 <code>id</code> 唯一，<code>floor</code> 为保留字。尺寸是 <code>length</code>、<code>width</code>、<code>height</code>，重量 <code>weight</code> 未知时为 <code>null</code>。旧箱有 <code>position</code> 和 <code>rotationY</code>。新箱有 <code>allowedOrientations</code>，元素可为 0 或 90。页面会附上 <code>motionProfile="local-demo-arm/1"</code> 选择示意校核。</li>
+    <li><strong>方案</strong>　<code>schemaVersion="packing-plan/1"</code>、原来的 <code>caseId</code>、请求里的 <code>actualState.version</code> 对应 <code>stateVersion</code>、<code>planId</code>、算法来源 <code>source</code>、<code>placements</code>、<code>unplaced</code>。每个新箱恰好出现一次。</li>
+    <li><strong>放置项</strong>　按执行顺序提供 <code>boxId</code>、<code>position</code>、<code>rotationY</code>、<code>supportRatio</code>（0 到 1）、<code>supports</code>（<code>floor</code>、旧箱号或列表中已经排在前面的箱号）。可返回 <code>motion.carryBottom</code>，表示搬运时箱底高度，单位米。</li>
+    <li><strong>未放项</strong>　<code>boxId</code> 加 <code>reason</code>。原因建议说清具体卡在哪一条，例如「箱高超出剩余高度」或「搜索到的位置支撑不足」。</li>
+    <li><strong>可选对照</strong>　<code>elapsedMs</code> 与 <code>comparison</code>。现有页面的对照字段见现场接口响应。<code>compact</code> 和 <code>firstFit</code> 各含 <code>placed</code>、<code>unplaced</code>、<code>envelopeM3</code>、<code>heightM</code>、<code>elapsedMs</code>，<code>samePlacedBoxes</code> 标记是否放进了同一批箱号。报告结果时同时说明件数与用时。</li>
+  </ul>
+</section>
+<section>
+  <h2>坐标按同一套理解</h2>
+  <p><code>units = {"length":"m","mass":"kg","up":"Y"}</code>。X 是长，Z 是宽，Y 是高。每箱的 <code>position</code> 定位箱底中心，<code>(0,0,0)</code> 在堆垛区中心地面。<code>stackArea.x</code>、<code>stackArea.z</code> 是该中心在整个场景的位置。</p>
+  <p>网页当前只接收交接工位，即中心 X=5、Z=1.2，尺寸 2.4 × 1.6 m，限高 1.8 m。页面渲染和接口坐标转换可看 <code>src/config.js</code>、<code>src/arm-workspace.js</code> 和 <code>solver.py</code>。现有 Python 基线内部把位置转换到角点原点并换成整数尺度计算。</p>
+</section>
+<section>
+  <h2>两种接法</h2>
+  <ol>
+    <li><strong>先对文件。</strong>网页先导入 <code>case.json</code>，再导入同组 <code>plan.json</code>，点「单步放一件」。观察旧箱位置、新箱目标、朝向和支撑。异常工况用「运行并演示」查看错误。</li>
+    <li><strong>再对 HTTP。</strong>从样例所在目录打开 PowerShell，把下面的端口换成启动窗口打印的端口，拿同一个 <code>case.json</code> 发给服务。预期的放置件数、未放原因和工况 ID 可以直接对照结果文件。方案 UUID 和用时每次可以不同。</li>
+  </ol>
+  <pre><code>$base = 'http://127.0.0.1:4182'
+curl.exe -sS -i "$base/api/solve" -H "Content-Type: application/json" --data-binary '@case.json'</code></pre>
+  <p>用完整交接包的三组文件验收。默认已有垛 10 件全放，限高样例 5 放 5 未放，重叠旧垛返回 422。按「运行并演示」走在线路径，按「载入离线样例」走固定方案路径。</p>
+</section>
+<section>
+  <h2>状态更新和重算</h2>
+  <p>网页演示落一箱后，垛态版本加一，已落箱进入 <code>actualState.boxes</code>。导出垛态检查剩余来料是否正确。点一次「模拟箱高修正」后，检查已落位箱仍保留、重算只提交余箱、旧版本的方案无法重新导入。</p>
+  <p>正式执行接入时，由状态和接口侧确认待放、在途及已落位，明确哪条实际反馈触发状态更新，避免把规划目标先写成实测位置。再接入正式工作空间、碰撞和稳定性验证。</p>
+</section>
+</main>
+<script>
+if (location.protocol === 'file:') {
+  document.querySelector('[data-web]').hidden = true;
+  document.querySelector('[data-local]').hidden = false;
+  document.querySelector('#case').href = './public/integration/case.json';
+  document.querySelector('#plan').href = './public/integration/plan.json';
+}
+</script>
+</body>
+</html>
+

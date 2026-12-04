@@ -1,0 +1,20 @@
+{
+  "shoulder": {
+    "x": 5,
+    "y": 0.58,
+    "z": 0
+  },
+  "links": [
+    1.16,
+    1.12
+  ],
+  "minWristDistance": 0.24,
+  "reserve": 0.035,
+  "toolHeight": 0.12,
+  "handoff": {
+    "x": 4.05,
+    "z": -0.28,
+    "deckHeight": 0.3
+  },
+  "liftClearance": 0.18
+}

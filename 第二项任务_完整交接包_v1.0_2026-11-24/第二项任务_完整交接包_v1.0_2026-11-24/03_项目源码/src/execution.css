@@ -1,0 +1,40 @@
+.execution .controls,.execution .inspector{padding-top:20px}
+.execution .help{margin:10px 0 14px}
+.execution .file-label{margin-top:15px}
+.execution input[type=file]{font-size:12px;padding:7px}
+.topbar a{color:#155845;font-size:13px}
+.top-links{display:flex;gap:20px;flex-wrap:wrap;justify-content:flex-end}
+.transport{display:flex;flex-wrap:wrap;gap:7px}
+.transport button:first-child:enabled{background:#1c6d5c;color:white;border-color:#1c6d5c}
+.stage-buttons{display:flex;flex-wrap:wrap;gap:6px}
+.stage-buttons button{padding:6px 9px;min-height:34px;font-size:12px}
+.stage-buttons button[aria-pressed=true]{background:#def0e9;border-color:#438273;color:#144e41}
+.phase-text{min-height:2.9em;margin:8px 0!important}
+.integration{border-top:1px solid var(--line);padding-top:14px}
+.integration summary{cursor:pointer;color:#155845}
+.queue{display:grid;gap:6px;max-height:240px;overflow:auto;list-style:none;margin:0 0 20px;padding:0}
+.queue button{width:100%;text-align:left;display:flex;justify-content:space-between;gap:8px;font-size:12px}
+.queue button[aria-pressed=true]{border-color:#007a83;background:#e5f4f1}
+.queue .failed,.result-fail{color:#a23325}
+.box-panel dl{margin-bottom:0}
+.box-panel dl>div{padding:7px 0}
+.box-panel dt{margin-bottom:2px}
+.box-panel dd{font-size:13px;overflow-wrap:anywhere}
+.key{font-size:11px}
+#result-items ul{padding-left:20px}
+#result-items li{margin:5px 0}
+@media(max-width:650px){.execution .viewport{height:340px;min-height:340px}.topbar a{white-space:nowrap;font-size:11px}.top-links{gap:6px}}
+
+.batch-fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.batch-fields label{margin:12px 0 0;min-width:0}
+.batch-fields input{margin-top:5px;min-width:0}
+
+.result-notice{margin-top:12px;padding:10px 11px;border:1px solid #9fbfb1;border-radius:7px;background:#eff8f3;font-size:12px;line-height:1.5}
+.notice-title{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.notice-title button{padding:0 6px;min-height:24px;border:0;font-size:17px;background:none}
+#result-summary{margin:4px 0 5px}
+#result-details summary{cursor:pointer;text-decoration:underline;color:#155845}
+.comparison{margin-top:12px}
+.comparison table{width:100%;border-collapse:collapse;font-size:11px;font-variant-numeric:tabular-nums}
+.comparison th,.comparison td{padding:4px 2px;border-bottom:1px solid #c7d9d0;text-align:left}
+.scene-toolbar .view-buttons{flex-wrap:wrap}

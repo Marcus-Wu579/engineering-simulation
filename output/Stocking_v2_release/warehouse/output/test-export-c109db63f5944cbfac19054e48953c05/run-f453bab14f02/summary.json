@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "iterations": 1,
+  "parcel_count": 2,
+  "placed_count": 2,
+  "plan_status": "complete",
+  "unplaced": {},
+  "solver_mode": "complete",
+  "surface_method": "exact_rectangles",
+  "repair_branches_in_selected_round": 0,
+  "regional_recovery_seconds": null,
+  "regional_recovery_selected": false,
+  "round_seconds": [],
+  "verification_seconds": 0.00019409996457397938,
+  "validation_mode": "complete",
+  "static_equilibrium_verified": true,
+  "default_density_kg_m3": 160.0,
+  "estimated_weight_input_count": 1,
+  "missing_max_load_input_count": 1,
+  "warehouse_mm": {
+    "x": 70,
+    "y": 70,
+    "z": 20
+  },
+  "min_support_ratio": 0.8,
+  "candidate_limit": 500,
+  "used_dimensions_mm": {
+    "x": 70,
+    "y": 70,
+    "z": 20
+  },
+  "parcel_volume_m3": 9.1e-05,
+  "input_volume_m3": 9.1e-05,
+  "occupied_envelope_volume_m3": 9.8e-05,
+  "occupied_envelope_void_m3": 7e-06,
+  "occupied_envelope_utilization": 0.9285714285714286,
+  "warehouse_utilization": 0.9285714285714286,
+  "elapsed_seconds": 0
+}

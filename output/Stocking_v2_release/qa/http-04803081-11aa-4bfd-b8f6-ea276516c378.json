@@ -1,0 +1,81 @@
+{
+  "workcell": [
+    {
+      "name": "01_已有垛补货_10件全放",
+      "status": 200,
+      "roundTripMs": 207.89,
+      "solverMs": 202.97,
+      "landed": 10,
+      "refused": 0,
+      "diagnostics": {
+        "solverMode": "full",
+        "lookaheadTrials": 0,
+        "staticVerified": true,
+        "estimatedWeightCount": 9,
+        "loadedBoxCount": 19,
+        "missingTopLoadCount": 19,
+        "phaseMs": {
+          "oldStateAndInput": 0.632,
+          "candidates": 37.18,
+          "motion": 162.982,
+          "stability": 0.655
+        }
+      }
+    },
+    {
+      "name": "02_限高_6放4未放",
+      "status": 200,
+      "roundTripMs": 16.98,
+      "solverMs": 12.93,
+      "landed": 6,
+      "refused": 4,
+      "diagnostics": {
+        "solverMode": "full",
+        "lookaheadTrials": 0,
+        "staticVerified": true,
+        "estimatedWeightCount": 32,
+        "loadedBoxCount": 38,
+        "missingTopLoadCount": 38,
+        "phaseMs": {
+          "oldStateAndInput": 1.813,
+          "candidates": 7.097,
+          "motion": 2.875,
+          "stability": 0.581
+        }
+      }
+    },
+    {
+      "name": "03_旧垛重叠_HTTP422",
+      "status": 422,
+      "roundTripMs": 2.52,
+      "error": "旧箱 EX-002 和其他箱体重叠，请先修正当前垛态。"
+    }
+  ],
+  "warehouse": [
+    {
+      "job_id": "99a4189e8a18",
+      "dataset": "runs:run_20261201-231154_seed19_99a4",
+      "count": 1000,
+      "seed": 19,
+      "placed": 1000,
+      "status": "complete",
+      "roundTripSeconds": 9.246598599999999,
+      "envelopeM3": 3662.325,
+      "unplaced": {}
+    },
+    {
+      "job_id": "73e98ca7e887",
+      "dataset": "runs:run_20261201-231154_seed19_73e9",
+      "count": 2,
+      "seed": 19,
+      "placed": 0,
+      "status": "partial",
+      "roundTripSeconds": 0.23821800000000076,
+      "envelopeM3": 0,
+      "unplaced": {
+        "PK000001": "oversize",
+        "PK000002": "oversize"
+      }
+    }
+  ]
+}

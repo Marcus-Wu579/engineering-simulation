@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>转运堆垛工作台 · 交互草图</title>  <script type="module" crossorigin src="./assets/handoff-DEV3s9kM.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="stylesheet" crossorigin href="./assets/handoff-BG_TWsFd.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到工作区</a>
+  <header class="topbar">
+    <div class="identity"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 13 7-13 7L3 10Z"/><path d="m3 16 13 7 13-7M3 22l13 7 13-7"/></svg><h1>转运堆垛工作台</h1><span>交互草图</span></div>
+    <nav class="tabs glass" aria-label="工作区"><button data-tab="engineering" aria-current="page">工程依据</button><button data-tab="workflow">流程设计</button><button data-tab="catalog">规格资料</button><button data-tab="handoff">交接清单</button></nav>
+    <div class="header-actions"><a class="quiet-button" href="./handoff-assets/liquid-glass-reference.png" target="_blank" rel="noopener">视觉稿</a><button id="export" class="glass">导出交接资料</button></div>
+  </header>
+  <div class="scope-line"><span class="status-dot"></span>资料与操作设计阶段<span class="scope-divider"></span>工艺关系示意，非现场布局<span class="scope-detail">已给建模参照型号 · 整机适配、场地与实例货单待核</span></div>
+  <main id="main" tabindex="-1">
+    <section id="engineering" class="engineering-page" aria-label="尺寸选型与现场痛点">
+      <div class="page-heading"><div><h2>先明确要解决的问题，再定场景与设备</h2><p id="reference-problem"></p></div><a class="quiet-button" href="./handoff-assets/dimensioned-reference.svg" target="_blank" rel="noopener">放大尺寸图 ↗</a></div>
+      <figure class="dimension-board"><img src="./handoff-assets/dimensioned-reference.svg" alt="尺寸参照图：IRB460底座1007乘720毫米，名义臂展2.4米；EPAL3托盘1200乘1000乘144毫米；VGP20为264乘184乘92毫米。设备适配和仓库布局待核。"><figcaption>各视图独立比例，公开尺寸旁保留条件。图中对象位置不表示现场安装坐标。</figcaption></figure>
+      <div class="section-intro"><h2>首版建模参照怎么选</h2><p>以下由本次研究提出，供团队开工使用；集成验证通过后才确定执行配置。固定机械臂只表示局部执行模块，整仓仍是开放式堆垛空间。</p></div>
+      <div class="handoff-table-wrap"><table class="handoff-table selection-table"><thead><tr><th>型号与使用阶段</th><th>公开尺寸或能力</th><th>选择理由与接入条件</th></tr></thead><tbody id="selection-body"></tbody></table></div>
+      <div class="section-intro"><h2>从现场痛点细化任务</h2><p>“主问题”建议先做。其他内容提供输入、执行校核与操作支持；并行和强化学习后续按同一事件序列验证。</p></div><div id="pain-points" class="pain-points"></div>
+      <details class="source-section"><summary>展开现实案例与技术手册的依据、适用范围</summary><div id="case-sources"></div></details>
+    </section>
+    <section id="workflow" class="workspace" aria-label="流程设计">
+      <aside class="stage-nav glass"><h2>转运工序</h2><div id="stage-buttons"></div><p>点击工序查看启动条件与交接内容。</p></aside>
+      <div class="process-column">
+        <div class="canvas-heading"><div><h2>从到货到反馈重算</h2><p>保留当前已确认状态，再规划剩余任务。</p></div><button id="tour" class="quiet-button">查看评委操作</button></div>
+        <div class="process-map" aria-label="工序关系示意">
+          <div class="flow-zone"><h3>信息与货流准备</h3><div id="preparation" class="node-row"></div></div>
+          <div class="flow-join" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 3v29m-7-8 7 8 7-8"/></svg><span>有效输入与当前垛态</span></div>
+          <div class="flow-zone"><h3>方案与执行反馈</h3><div id="operation" class="node-row"></div></div>
+          <div class="feedback-line"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8a8 8 0 1 0 0 8M20 3v6h-6"/></svg><span>新来料、尺寸修正或位置变化 → 安全暂停 → 重算未完成任务</span></div>
+          <p class="canvas-note">此图表达工序关系。设备位置、通道和安全净距须按实际条件布置。</p>
+        </div>
+        <div class="scenario-bar glass"><label for="scenario">页面状态预览</label><select id="scenario"></select><span>仅切换交互说明</span></div>
+        <section class="state-message" aria-live="polite"><h3 id="state-title"></h3><p id="state-message"></p><details><summary>查看恢复条件</summary><p id="state-recovery"></p></details></section>
+      </div>
+      <aside class="inspector glass"><div class="inspector-heading"><h2>当前环节</h2><span id="step-label"></span></div><p id="step-description" class="description"></p><h3>开始需要</h3><p id="step-start"></p><div class="io-columns"><div><h3>输入</h3><ul id="step-input"></ul></div><div><h3>交付产物</h3><ul id="step-output"></ul></div></div><h3>完成条件</h3><p id="step-complete"></p><dl class="people"><div><dt>负责人</dt><dd id="step-owner"></dd></div><div><dt>交给谁</dt><dd id="step-recipient"></dd></div></dl><details><summary>设备与异常处理</summary><p id="step-equipment"></p><p id="step-recovery"></p></details><div class="step-actions"><button id="previous" class="quiet-button">上一环节</button><button id="next" class="primary">下一环节</button></div></aside>
+    </section>
+    <section id="catalog" class="catalog-page" hidden aria-label="规格资料">
+      <div class="page-heading"><div><h2>有出处的规格，独立于实例货单</h2><p>原始口径与使用条件随记录保留。未测得的数据保持未知。</p></div><span id="candidate-count">尚未加入候选</span></div>
+      <div class="catalog-categories glass" role="group" aria-label="资料类别"><button data-category="cartons" aria-pressed="true">箱型 22</button><button data-category="pallets" aria-pressed="false">托盘 2</button><button data-category="equipment" aria-pressed="false">设备 7</button><button data-category="assets" aria-pressed="false">模型接手 5</button></div>
+      <div class="catalog-layout"><div class="records"><div class="filters"><label class="search-label" for="search">搜索资料<input id="search" type="search" placeholder="型号、厂商或用途"></label><label class="check-label"><input id="external-only" type="checkbox">仅看外径明确的箱型</label></div><p id="result-count" class="record-count" aria-live="polite"></p><div id="record-list" class="record-list"></div></div>
+        <aside class="spec-panel glass"><div id="spec-empty"><h3>先选择一条规格</h3><p>可查看尺寸口径、公开来源及本项目仍缺少的输入。</p><p class="muted">选择箱型不会创建货物、推算重量或确定到货比例。</p></div><div id="spec-content" hidden><h3 id="spec-name"></h3><p id="spec-status" class="description"></p><div id="dimension-view" aria-label="规格尺寸三维外廓预览"><p>等待外廓预览</p></div><p id="view-note" class="muted"></p><dl id="spec-values"></dl><div id="spec-source"></div><button id="add-candidate" class="primary">加入候选清单</button><p id="spec-limit" class="muted"></p></div></aside>
+      </div>
+    </section>
+    <section id="handoff" class="handoff-page" hidden aria-label="交接清单"><div class="page-heading"><div><h2>四人接力，从同一份依据开始</h2><p>以下是本轮建议安排；正式接口由接手同学共同确认。</p></div><button id="export-second" class="primary">导出资料JSON</button></div><div class="handoff-table-wrap"><table class="handoff-table"><thead><tr><th>成员</th><th>本轮接手</th><th>接下来交出什么</th></tr></thead><tbody><tr><th>封景皓</th><td>公开规格、工序关系、界面与模型资料</td><td>场景布置依据、操作草图、模型与来源清单</td></tr><tr><th>樊振雄</th><td>本交互草图、工序输入输出、模型限制</td><td>接入实际数据的页面、动画与状态控制</td></tr><tr><th>张馨予</th><td>候选规格、场地与实例数据缺口</td><td>求解接口、约束规则与校验结果</td></tr><tr><th>吴秋澄</th><td>工序字段、状态版本和交接要求</td><td>数据格式、调用接口及执行反馈约定</td></tr></tbody></table></div><h3>进入实际场景前，需要明确</h3><div id="open-decisions" class="decision-list"></div><div class="handoff-note"><h3>导出的是什么</h3><p>建模参照方案、现场痛点依据、候选产品规格、工序定义、模型限制和未决事项。仓库、实例货单、当前垛态和算法方案保持为空；没有接入的能力不标为已完成。</p></div></section>
+  </main>
+  <footer><span>Three.js用于尺寸外廓预览 · 算法、物理仿真与感知待接入</span><span>资料核对 2026.11.24</span></footer><div id="toast" class="toast glass" role="status" hidden></div>
+  <dialog id="tour-dialog"><h2>评委操作草图</h2><p>本轮先验证操作顺序和反馈表达。</p><ol><li>先在“工程依据”确认尺寸参照、型号选择与主问题，再在“规格资料”核对一条外尺寸明确的箱型及来源。</li><li>回到“流程设计”，从到货登记逐步查看输入、产物和接收人。</li><li>预览“测量信息缺失”，查看如何恢复。</li><li>预览“旧方案已失效”，检查暂停和重算说明。</li><li>在“交接清单”检查仍缺少的参数，导出研究资料。</li></ol><p>接入算法及MuJoCo后，再启用创建批次、执行与反馈动作。</p><form method="dialog"><button class="primary">返回工作台</button></form></dialog>
+</body></html>

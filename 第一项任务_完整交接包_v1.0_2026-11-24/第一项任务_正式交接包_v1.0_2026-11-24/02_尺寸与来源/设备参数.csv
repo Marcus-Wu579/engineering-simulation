@@ -1,0 +1,5 @@
+﻿id,maker,model,type,outer_long_mm,outer_short_mm,height_mm,base_long_mm,base_short_mm,rated_payload_kg,reach_m,axes,robot_empty_mass_kg,source_id,source_page,url,retrieved_date,note
+MIR250,MiR,MiR250,AMR移动底盘,800,580,300,,,250,,,,mir250,Small and powerful,https://mobile-industrial-robots.com/products/robots/mir250/,2026-11-24,外廓由580×800mm及30cm换算；未含顶升/输送模块；仅设备候选，不扩展为AGV调度问题。
+IRB-460-110-2.4,ABB,IRB 460-110/2.4,四轴码垛机械臂,,,,1007,720,110,2.4,4,925,abb-irb460,官方规格书第1至2页,https://library.e.abb.com/public/b5446298adc240f59d14e943abdc231f/IRB%20460%20datasheet_20251405_RR_V1.pdf,2026-11-24,底座尺寸不是整机包围盒；臂展不是完整可达空间；实际工件可用载荷取决于夹具、重心及负载图，未做选型和轨迹验证。
+IRB-660-180-3.15,ABB,IRB 660-180/3.15,四轴码垛机械臂,,,,1136,850,180,3.15,4,1650,abb-irb660,官方规格书第1至2页,https://library.e.abb.com/public/a02f2c54457c474ea9131249bea0a449/IRB_660_20251405_RR_V1.pdf,2026-11-24,底座尺寸不是整机包围盒；臂展不是完整可达空间；实际工件可用载荷取决于夹具、重心及负载图，未做选型和轨迹验证。
+IRB-660-250-3.15,ABB,IRB 660-250/3.15,四轴码垛机械臂,,,,1136,850,250,3.15,4,1650,abb-irb660,官方规格书第1至2页,https://library.e.abb.com/public/a02f2c54457c474ea9131249bea0a449/IRB_660_20251405_RR_V1.pdf,2026-11-24,底座尺寸不是整机包围盒；臂展不是完整可达空间；实际工件可用载荷取决于夹具、重心及负载图，未做选型和轨迹验证。

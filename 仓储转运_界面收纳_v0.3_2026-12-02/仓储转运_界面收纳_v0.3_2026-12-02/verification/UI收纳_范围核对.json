@@ -1,0 +1,43 @@
+{
+  "immutableFilesVerified": 48,
+  "protectedFunctions": {
+    "challenge.mjs:template": true,
+    "challenge.mjs:disposeMap": true,
+    "challenge.mjs:box": true,
+    "challenge.mjs:trainingMap": true,
+    "challenge.mjs:cutaway": true,
+    "challenge.mjs:syncCargo": true,
+    "challenge.mjs:controls": true,
+    "stacking.mjs:makeCargo": true,
+    "stacking.mjs:save": true,
+    "stacking.mjs:snapshot": true,
+    "stacking.mjs:remember": true,
+    "stacking.mjs:commit": true,
+    "stacking.mjs:rotate": true,
+    "stacking.mjs:setView": true,
+    "stacking.mjs:frame": true,
+    "challenge.mjs:mapFor": true,
+    "challenge.mjs:cameraFrame": true,
+    "challenge.mjs:frame": true,
+    "stacking.mjs:buildRoom": true,
+    "stacking.mjs:buildCargo": true,
+    "stacking.mjs:buildPlaced": true,
+    "stacking.mjs:updatePreview": true
+  },
+  "sceneSizeLimits": "unchanged",
+  "physicsAndRules": "unchanged",
+  "rendererAndMaterials": "unchanged",
+  "indexAliasMatches": true,
+  "baseGameFilesUnchanged": 73,
+  "baseGameFilesModified": [
+    "game/stacking.html",
+    "game/challenge.mjs",
+    "game/index.html",
+    "game/challenge.html",
+    "game/stacking.mjs"
+  ],
+  "newGameFiles": [
+    "game/hud.css",
+    "game/hud.mjs"
+  ]
+}

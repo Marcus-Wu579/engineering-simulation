@@ -1,0 +1,166 @@
+/* Interface refinement only: no scene, renderer or gameplay settings. */
+.hud-layout{--hud-surface:rgba(250,252,252,.91);--hud-soft:rgba(250,252,252,.84);--hud-shadow:0 8px 26px rgba(23,35,41,.14)}
+.hud-layout .glass{background:var(--hud-surface);box-shadow:var(--hud-shadow);backdrop-filter:blur(18px) saturate(1.18)}
+.hud-layout button,.hud-layout summary,.hud-layout a{ -webkit-tap-highlight-color:transparent }
+.hud-layout svg:not(.box-symbol):not(.speed-dial){width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.hud-layout summary{cursor:pointer;list-style:none;user-select:none}
+.hud-layout summary::-webkit-details-marker{display:none}
+.hud-layout .hud-disclosure[open]{z-index:7}
+.hud-layout .hud-disclosure[open]>summary{background:#fff2d0}
+.hud-layout .hud-disclosure[open]>summary svg:last-child{transform:rotate(180deg)}
+.hud-layout details>summary svg:last-child{width:14px;height:14px}
+.hud-layout progress{display:block;appearance:none;border:0;height:5px;border-radius:9px;overflow:hidden;background:rgba(63,78,85,.18);width:100%;color:var(--accent)}
+.hud-layout progress::-webkit-progress-bar{background:rgba(63,78,85,.18);border-radius:9px}
+.hud-layout progress::-webkit-progress-value{background:var(--accent);border-radius:9px;transition:width .2s}
+.hud-layout progress::-moz-progress-bar{background:var(--accent);border-radius:9px}
+.hud-header{position:fixed;top:18px;left:20px;z-index:8;display:flex;align-items:center;gap:10px;max-width:calc(100vw - 240px)}
+#game-menu{position:relative}
+#game-menu>summary,.hud-disclosure>summary{display:flex;align-items:center;gap:8px;min-height:40px;padding:10px 13px;background:var(--hud-soft);backdrop-filter:blur(18px);box-shadow:var(--hud-shadow);border-radius:22px;white-space:nowrap;font-size:12px;font-weight:600}
+#game-menu>summary{font-size:14px;gap:9px}
+.mode-caption{font-size:12px;color:var(--ink);background:var(--hud-soft);padding:9px 12px;border-radius:20px}
+.menu-sheet{position:absolute;top:calc(100% + 10px);left:0;width:220px;padding:10px}
+.menu-sheet nav,.menu-actions{display:flex;flex-direction:column;gap:3px}
+.menu-sheet nav a{font-size:13px;padding:11px 12px}
+.menu-actions{padding-top:8px;margin-top:8px;border-top:1px solid var(--line)}
+.menu-actions button{text-align:left;background:transparent;border:0;font-size:12px;padding:10px 12px}
+.hud-panel,.tool-sheet{background:var(--hud-surface)}
+.tool-sheet{padding:18px;border-radius:16px;max-height:calc(100vh - 280px);overflow:auto;scrollbar-width:thin;scrollbar-color:#a4afb5 transparent}
+.tool-sheet p{font-size:12px;line-height:1.75}
+.hud-layout .close{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:34px;padding:7px;flex:none;background:transparent;border:0}
+.hud-layout .close svg{width:17px;height:17px}
+.hud-layout .section-head{margin-bottom:12px}
+.hud-layout .hud-panel{max-height:calc(100vh - 232px);scrollbar-width:thin;scrollbar-color:#a4afb5 transparent;overflow:auto}
+.hud-layout .hud-panel h1,.hud-layout .hud-panel h2{font-size:16px;line-height:1.5}
+.hud-layout .hud-panel p{overflow-wrap:anywhere}
+/* Driving: compact task, status, live instruments, and native disclosures. */
+.drive-page .task-hud{top:78px;left:20px;width:280px;padding:0;z-index:2;background:none;box-shadow:none;backdrop-filter:none}
+.drive-page .task-hud h1{font-size:16px;line-height:1.5;display:table;padding:6px 10px;border-radius:9px;background:var(--hud-soft);max-width:100%}
+.mission-completion{margin-top:7px;width:188px;padding:7px 10px;background:var(--hud-soft);border-radius:9px;font-size:12px}
+.mission-completion b{font-weight:650;font-variant-numeric:tabular-nums;margin-left:6px}
+.mission-completion progress{margin-top:7px}
+.run-status{position:fixed;top:18px;right:20px;z-index:4;display:flex;gap:8px;align-items:center}
+.live-stat{display:flex;align-items:center;gap:18px;padding:11px 16px;border-radius:22px;font-size:12px;min-height:42px;font-variant-numeric:tabular-nums}
+.live-stat time{font-size:16px;font-weight:600}.live-stat b{font-weight:600}
+.round-tool{display:flex;align-items:center;justify-content:center;padding:10px;border:0;border-radius:50%;width:42px;height:42px}
+.drive-page .task-tools{position:fixed;top:170px;left:20px;z-index:5}
+.task-tools>.tool-sheet{position:absolute;left:0;top:calc(100% + 9px);width:316px}
+.task-tools .task-kind{color:var(--muted);font-size:12px;margin-bottom:13px}
+.task-tools .task-list{max-height:200px;overflow:auto}
+.task-tools .task-item{font-size:12px;gap:10px}
+.task-tools .truck-status{margin-top:13px}
+.compact-readings{margin:14px 0 0;font-size:12px}
+.compact-readings>div{display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid var(--line)}
+.compact-readings dt{color:var(--muted)}.compact-readings dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+.readings-detail{margin-top:8px;font-size:12px}.readings-detail summary{padding:8px 0}.readings-detail p{font-size:11px;line-height:1.9;color:var(--muted);font-variant-numeric:tabular-nums}
+.tool-sheet .quiet-note{font-size:11px;color:var(--muted);margin-top:12px}
+.drive-page .map-panel{display:block;top:auto;left:20px;right:auto;bottom:20px;width:160px;padding:9px;border-radius:16px;z-index:2}
+.drive-page .map-panel>summary{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:11px;padding:2px 0 7px;min-height:25px}
+.drive-page .map-panel>summary svg{width:15px;height:15px}
+.drive-page .map-panel canvas{width:142px;height:142px;border-radius:10px}
+.drive-page .map-panel p{font-size:11px;text-align:center;color:var(--muted);margin:7px 0 2px}
+.drive-page .map-panel:not([open]){width:144px}
+.drive-page .map-panel:not([open])>summary{padding-bottom:2px}
+.drive-page .drive-hud{display:flex;align-items:center;gap:6px;bottom:20px;left:auto;right:20px;width:234px;padding:8px 12px 8px 3px;border-radius:24px;z-index:2}
+.drive-page .speed{position:relative;display:block;width:112px;height:100px;flex:none}
+.drive-page .speed-dial{position:absolute;inset:0;width:112px;height:100px;overflow:visible;fill:none;stroke:var(--accent);stroke-width:6;stroke-linecap:round}
+.speed-dial .dial-track{stroke:rgba(63,78,85,.14)}#speed-dial{stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset .15s linear}
+.drive-page .speed>div{position:absolute;top:31px;left:0;right:0;text-align:center}
+.drive-page .speed strong{font-size:32px;font-weight:650;line-height:1.1;letter-spacing:-.025em;display:block}
+.drive-page .speed span{display:block;font-size:11px;color:var(--muted);margin-top:4px}
+.fork-gauge{min-width:0;font-variant-numeric:tabular-nums}
+.drive-page .drive-hud .load-state{font-size:11px;margin:0 0 12px;font-weight:600;line-height:1.5}
+.fork-gauge>span{display:block;font-size:11px;color:var(--muted);margin-bottom:4px}
+.fork-gauge>b{display:block;font-size:17px;white-space:nowrap;font-weight:650}
+.drive-page .instruction{bottom:24px;left:50%;right:auto;transform:translateX(-50%);min-width:0;width:max-content;max-width:calc(100vw - 560px);padding:11px 18px;border-radius:16px;z-index:2}
+.drive-page .instruction strong{font-size:12px;line-height:1.6}
+.drive-page .instruction p{font-size:11px;margin-top:4px;line-height:1.6}
+.drive-page .camera-tools,.drive-page .screen-controls{display:block;right:20px;bottom:148px;width:auto;padding:0;background:none;box-shadow:none;backdrop-filter:none;z-index:5}
+.drive-page .screen-controls{bottom:198px}
+.camera-tools>.tool-sheet,.screen-controls>.tool-sheet{position:absolute;right:0;bottom:calc(100% + 9px);width:250px}
+.camera-tools>.tool-sheet{display:flex;gap:4px;padding:8px;width:234px}
+.camera-tools .tool-sheet button{flex:1;white-space:nowrap;padding:9px 8px;font-size:12px}
+.screen-controls .tool-sheet{padding:10px}
+.drive-page .screen-controls summary{margin:0;font-size:12px}
+.drive-page .mission-badge{top:78px;bottom:auto;max-width:380px;font-size:12px}
+/* Stacking: current selection and primary actions remain visible; data tools open on demand. */
+.stack-status{position:fixed;top:18px;left:268px;display:flex;gap:13px;align-items:center;min-height:42px;padding:10px 15px;border-radius:22px;z-index:3;font-size:12px;font-variant-numeric:tabular-nums}
+.stack-status b{font-weight:650;margin-left:6px}.stack-status progress{width:96px}
+.score-chip{position:fixed;right:20px;top:18px;display:flex;align-items:center;gap:10px;min-height:42px;padding:9px 14px;border-radius:22px;border:0;z-index:6;font-size:12px;font-variant-numeric:tabular-nums}
+.score-chip strong{font-size:19px;font-weight:650;margin-left:6px}.score-chip small{font-size:11px;color:var(--muted);margin-left:4px}
+.cargo-toggle{position:fixed;top:78px;left:20px;display:flex;gap:8px;align-items:center;min-height:40px;padding:10px 14px;border-radius:22px;border:0;z-index:6;font-size:12px}
+.stack-page .cargo-panel{top:128px;left:20px;bottom:auto;width:300px;padding:18px 18px 0;z-index:5;max-height:calc(100vh - 272px)}
+.stack-page #cargo-list{max-height:calc(100vh - 470px)}
+.stack-page .intro{font-size:12px;margin:2px 0 14px;line-height:1.7;display:block}
+.stack-page .inventory-footer{display:flex;margin-top:0;padding:12px 0}
+.stack-page .score-panel{top:128px;right:20px;width:320px;padding:18px;z-index:5}
+.stack-page .score-line{display:block;padding:0 0 13px}
+.stack-page .score-line p{margin-top:7px;font-size:12px}
+.stack-page .score-panel details{display:block;font-size:12px;line-height:1.8}
+.stack-page .metrics>div{display:flex;font-size:12px;padding:10px 0}
+.stack-page .score-panel .save-note{display:block}
+.stack-page .placement{display:grid;grid-template-columns:minmax(190px,1fr) auto;align-items:center;column-gap:20px;row-gap:5px;left:50%;right:auto;bottom:20px;transform:translateX(-50%);width:min(760px,calc(100vw - 48px));padding:13px 16px;border-radius:20px;z-index:4}
+.stack-page .placement-head{grid-column:1;grid-row:1;display:block;float:none;width:auto;min-height:0}
+.stack-page .placement-head h2{font-size:13px}.stack-page .placement-head p{font-size:11px;line-height:1.5;margin-top:4px}
+.stack-page #placement-status{grid-column:1;grid-row:2;min-height:0;margin:0;font-size:11px;line-height:1.6}
+.stack-page .placement-actions{grid-column:2;grid-row:1/3;display:flex;gap:6px}
+.placement-actions button{display:inline-flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;font-size:12px;min-height:40px;padding:10px}
+.stack-page .placement-actions .primary{flex:none}
+.stack-page .view-tools{display:block;position:fixed;left:auto;right:20px;top:78px;bottom:auto;transform:none;padding:0;background:none;box-shadow:none;z-index:6}
+.stack-page .view-tools>.tool-sheet{position:absolute;top:calc(100% + 9px);right:0;padding:8px;width:142px}
+.stack-page .view-tools .tool-sheet button{display:block;width:100%;padding:11px 8px;text-align:left;font-size:12px}
+.stack-page .view-tools .tool-sheet button[aria-pressed=true]{background:#273943;color:white}
+.stack-page .scene-caption{left:50%;top:auto;bottom:128px;transform:translateX(-50%);font-size:11px;border-radius:12px;background:var(--hud-soft);max-width:calc(100vw - 24px);white-space:normal;text-align:center;line-height:1.5;z-index:2}
+.stack-page .floating{top:78px;padding:18px;width:360px;max-height:calc(100vh - 224px);z-index:7}
+.stack-page .import-panel{width:420px}
+.stack-page #precision{top:auto;bottom:128px;width:340px;max-height:calc(100vh - 190px)}
+.stack-page .coordinates{display:flex;margin:14px 0 4px;gap:10px;float:none;width:auto}
+.stack-page .coordinates>div{display:block;flex:1}
+.stack-page .coordinates input{padding:9px;font-size:13px}
+.stack-page .coordinates strong{font-size:13px;margin-top:14px}
+.stack-page #toast{top:78px}
+@media(max-width:1000px){
+ .stack-status{left:245px}.stack-status progress{display:none}.hud-header{gap:7px}
+ .drive-page .instruction{max-width:calc(100vw - 445px);padding:10px 14px}
+ .drive-page .drive-hud{width:214px;padding-right:9px;gap:0}.drive-page .speed{width:104px}.drive-page .speed-dial{width:104px}
+ .drive-page .task-hud{width:250px}
+}
+@media(max-width:760px){
+ .hud-header{top:12px;left:12px;max-width:calc(100vw - 175px)}
+ #game-menu>summary{font-size:12px;gap:7px;min-height:38px;padding:9px 11px}
+ .mode-caption{display:none}.menu-sheet{width:214px}
+ .hud-layout .hud-panel{max-height:calc(100dvh - 350px)}
+ .hud-layout .hud-panel h1,.hud-layout .hud-panel h2{font-size:16px}
+ .run-status{top:12px;right:12px;gap:6px}.live-stat{padding:9px 12px;gap:12px;min-height:38px;font-size:11px}.live-stat time{font-size:14px}.round-tool{width:38px;height:38px;padding:9px}
+ .drive-page .task-hud{top:72px;left:12px;width:242px}.drive-page .task-hud h1{font-size:14px;padding:6px 8px}
+ .mission-completion{width:164px;font-size:11px;padding:7px 8px}
+ .drive-page .task-tools{top:155px;left:12px}.hud-disclosure>summary{font-size:11px;padding:9px 11px;min-height:38px;gap:6px}
+ .task-tools>.tool-sheet{width:min(316px,calc(100vw - 24px));max-height:calc(100dvh - 305px);padding:15px}
+ .drive-page .task-tools .task-list{max-height:140px}.readings-detail{display:block}
+ .drive-page .drive-hud{bottom:92px;right:12px;width:196px;padding:5px 9px 5px 0;border-radius:20px}
+ .drive-page .speed,.drive-page .speed-dial{width:98px;height:88px}.drive-page .speed>div{top:27px}.drive-page .speed strong{font-size:28px}.drive-page .drive-hud .load-state{font-size:11px;margin-bottom:8px}.fork-gauge>b{font-size:15px}
+ .drive-page .map-panel{left:12px;bottom:92px;width:128px;padding:8px}.drive-page .map-panel canvas{width:112px;height:112px}.drive-page .map-panel p{font-size:11px}.drive-page .map-panel:not([open]){width:128px}
+ .drive-page .instruction{left:12px;right:12px;bottom:12px;transform:none;width:auto;max-width:none;padding:10px 12px;border-radius:14px}.drive-page .instruction strong{font-size:12px}.drive-page .instruction p{font-size:11px;line-height:1.45}
+ .drive-page .camera-tools{bottom:205px;right:12px}.drive-page .screen-controls{bottom:253px;right:12px}
+ .camera-tools>.tool-sheet,.screen-controls>.tool-sheet{max-height:calc(100dvh - 380px);width:244px}
+ .drive-page .mission-badge{top:72px;bottom:auto;max-width:calc(100vw - 24px);width:max-content;font-size:11px}
+ .stack-status{top:72px;left:12px;min-height:34px;padding:8px 12px;font-size:12px}.stack-status progress{display:block;width:60px}
+ .score-chip{top:12px;right:12px;min-height:38px;padding:8px 11px;gap:7px;font-size:11px}.score-chip strong{font-size:17px}.score-chip>svg:first-child{display:none}
+ .cargo-toggle{top:120px;left:12px;min-height:38px;font-size:12px;padding:9px 12px}
+ .stack-page .view-tools{top:120px;right:12px}
+ .stack-page .cargo-panel,.stack-page .score-panel{top:174px;left:12px;right:12px;width:auto;padding:16px;max-height:calc(100dvh - 350px)}
+ .stack-page .cargo-panel{padding-bottom:0}.stack-page #cargo-list{max-height:calc(100dvh - 535px);min-height:65px}
+ .stack-page .list-head{display:flex}.stack-page .cargo-item{padding:11px 2px;gap:10px}.stack-page .cargo-item .cargo-name{font-size:12px}.stack-page .cargo-item .dims{font-size:11px}.stack-page .cargo-item .box-symbol{width:24px;height:24px}
+ .stack-page .inventory-footer>span{display:block}.stack-page .inventory-footer{justify-content:space-between}
+ .stack-page .score-panel .wide,.stack-page .data-actions button{font-size:12px;padding:10px 8px}
+ .stack-page .placement{left:12px;right:12px;bottom:12px;transform:none;width:auto;padding:12px;grid-template-columns:1fr;row-gap:7px;border-radius:18px}
+ .stack-page .placement-head{grid-row:1}.stack-page #placement-status{grid-row:2}.stack-page .placement-head h2{display:inline;font-size:13px}.stack-page .placement-head p{display:inline;font-size:11px;margin:0 0 0 8px}
+ .stack-page .placement-actions{grid-column:1;grid-row:3;gap:6px;justify-content:space-between}
+ .stack-page .placement-actions button{font-size:11px;padding:9px 8px;min-height:38px;gap:4px}.stack-page .placement-actions .primary{flex:1}.stack-page .placement-actions kbd{display:none}
+ .stack-page .placement-actions svg{width:15px;height:15px}
+ .stack-page .scene-caption{bottom:148px;font-size:11px;padding:6px 9px}
+ .stack-page .floating,.stack-page .import-panel{top:174px;left:12px;right:12px;transform:none;width:auto;max-height:calc(100dvh - 350px);padding:16px}
+ .stack-page #precision{top:auto;bottom:148px;max-height:calc(100dvh - 220px);width:auto}
+ .stack-page .coordinates{margin:14px 0 6px;gap:8px}.stack-page .coordinates label{font-size:12px}.stack-page .coordinates input{font-size:13px;padding:8px}.stack-page .coordinates>div{display:block}
+ .stack-page #toast{top:72px;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){#speed-dial,.hud-layout progress::-webkit-progress-value{transition:none}}

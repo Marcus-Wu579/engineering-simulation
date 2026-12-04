@@ -1,0 +1,3159 @@
+{
+  "units": "mm, kg, s",
+  "source_plan_sha256": "c29936d3151bed29cccfa6a379b6ccda81c4693f25a1035eade80f2d0b69ec80",
+  "policy": "simulation_only",
+  "nominal_dispatch_tasks": [
+    {
+      "task_id": "C003-0001/pick",
+      "unit_id": "C003-0001",
+      "sku": "C003",
+      "resource": "pick",
+      "preferred_load_rank": 1,
+      "requires": []
+    },
+    {
+      "task_id": "C003-0001/agv",
+      "unit_id": "C003-0001",
+      "sku": "C003",
+      "resource": "agv",
+      "preferred_load_rank": 1,
+      "requires": [
+        "C003-0001/pick"
+      ]
+    },
+    {
+      "task_id": "C003-0001/handoff",
+      "unit_id": "C003-0001",
+      "sku": "C003",
+      "resource": "handoff",
+      "preferred_load_rank": 1,
+      "requires": [
+        "C003-0001/agv"
+      ]
+    },
+    {
+      "task_id": "C003-0001/robot",
+      "unit_id": "C003-0001",
+      "sku": "C003",
+      "resource": "robot",
+      "preferred_load_rank": 1,
+      "requires": [
+        "C003-0001/handoff"
+      ],
+      "target_mm": {
+        "id": "C003-0001",
+        "x": 30,
+        "y": 70,
+        "z": 0,
+        "dx": 400,
+        "dy": 600,
+        "dz": 200,
+        "orientation": "YXZ"
+      }
+    },
+    {
+      "task_id": "C003-0001/confirm",
+      "unit_id": "C003-0001",
+      "sku": "C003",
+      "resource": "confirm",
+      "preferred_load_rank": 1,
+      "requires": [
+        "C003-0001/robot"
+      ]
+    },
+    {
+      "task_id": "C003-0002/pick",
+      "unit_id": "C003-0002",
+      "sku": "C003",
+      "resource": "pick",
+      "preferred_load_rank": 2,
+      "requires": []
+    },
+    {
+      "task_id": "C003-0002/agv",
+      "unit_id": "C003-0002",
+      "sku": "C003",
+      "resource": "agv",
+      "preferred_load_rank": 2,
+      "requires": [
+        "C003-0002/pick"
+      ]
+    },
+    {
+      "task_id": "C003-0002/handoff",
+      "unit_id": "C003-0002",
+      "sku": "C003",
+      "resource": "handoff",
+      "preferred_load_rank": 2,
+      "requires": [
+        "C003-0002/agv"
+      ]
+    },
+    {
+      "task_id": "C003-0002/robot",
+      "unit_id": "C003-0002",
+      "sku": "C003",
+      "resource": "robot",
+      "preferred_load_rank": 2,
+      "requires": [
+        "C003-0002/handoff"
+      ],
+      "target_mm": {
+        "id": "C003-0002",
+        "x": 30,
+        "y": 700,
+        "z": 0,
+        "dx": 400,
+        "dy": 600,
+        "dz": 200,
+        "orientation": "YXZ"
+      }
+    },
+    {
+      "task_id": "C003-0002/confirm",
+      "unit_id": "C003-0002",
+      "sku": "C003",
+      "resource": "confirm",
+      "preferred_load_rank": 2,
+      "requires": [
+        "C003-0002/robot"
+      ]
+    },
+    {
+      "task_id": "C003-0003/pick",
+      "unit_id": "C003-0003",
+      "sku": "C003",
+      "resource": "pick",
+      "preferred_load_rank": 3,
+      "requires": []
+    },
+    {
+      "task_id": "C003-0003/agv",
+      "unit_id": "C003-0003",
+      "sku": "C003",
+      "resource": "agv",
+      "preferred_load_rank": 3,
+      "requires": [
+        "C003-0003/pick"
+      ]
+    },
+    {
+      "task_id": "C003-0003/handoff",
+      "unit_id": "C003-0003",
+      "sku": "C003",
+      "resource": "handoff",
+      "preferred_load_rank": 3,
+      "requires": [
+        "C003-0003/agv"
+      ]
+    },
+    {
+      "task_id": "C003-0003/robot",
+      "unit_id": "C003-0003",
+      "sku": "C003",
+      "resource": "robot",
+      "preferred_load_rank": 3,
+      "requires": [
+        "C003-0003/handoff"
+      ],
+      "target_mm": {
+        "id": "C003-0003",
+        "x": 30,
+        "y": 1330,
+        "z": 0,
+        "dx": 400,
+        "dy": 600,
+        "dz": 200,
+        "orientation": "YXZ"
+      }
+    },
+    {
+      "task_id": "C003-0003/confirm",
+      "unit_id": "C003-0003",
+      "sku": "C003",
+      "resource": "confirm",
+      "preferred_load_rank": 3,
+      "requires": [
+        "C003-0003/robot"
+      ]
+    },
+    {
+      "task_id": "C003-0004/pick",
+      "unit_id": "C003-0004",
+      "sku": "C003",
+      "resource": "pick",
+      "preferred_load_rank": 4,
+      "requires": []
+    },
+    {
+      "task_id": "C003-0004/agv",
+      "unit_id": "C003-0004",
+      "sku": "C003",
+      "resource": "agv",
+      "preferred_load_rank": 4,
+      "requires": [
+        "C003-0004/pick"
+      ]
+    },
+    {
+      "task_id": "C003-0004/handoff",
+      "unit_id": "C003-0004",
+      "sku": "C003",
+      "resource": "handoff",
+      "preferred_load_rank": 4,
+      "requires": [
+        "C003-0004/agv"
+      ]
+    },
+    {
+      "task_id": "C003-0004/robot",
+      "unit_id": "C003-0004",
+      "sku": "C003",
+      "resource": "robot",
+      "preferred_load_rank": 4,
+      "requires": [
+        "C003-0004/handoff",
+        "C003-0001/confirm"
+      ],
+      "target_mm": {
+        "id": "C003-0004",
+        "x": 30,
+        "y": 70,
+        "z": 200,
+        "dx": 400,
+        "dy": 600,
+        "dz": 200,
+        "orientation": "YXZ"
+      }
+    },
+    {
+      "task_id": "C003-0004/confirm",
+      "unit_id": "C003-0004",
+      "sku": "C003",
+      "resource": "confirm",
+      "preferred_load_rank": 4,
+      "requires": [
+        "C003-0004/robot"
+      ]
+    },
+    {
+      "task_id": "C003-0005/pick",
+      "unit_id": "C003-0005",
+      "sku": "C003",
+      "resource": "pick",
+      "preferred_load_rank": 5,
+      "requires": []
+    },
+    {
+      "task_id": "C003-0005/agv",
+      "unit_id": "C003-0005",
+      "sku": "C003",
+      "resource": "agv",
+      "preferred_load_rank": 5,
+      "requires": [
+        "C003-0005/pick"
+      ]
+    },
+    {
+      "task_id": "C003-0005/handoff",
+      "unit_id": "C003-0005",
+      "sku": "C003",
+      "resource": "handoff",
+      "preferred_load_rank": 5,
+      "requires": [
+        "C003-0005/agv"
+      ]
+    },
+    {
+      "task_id": "C003-0005/robot",
+      "unit_id": "C003-0005",
+      "sku": "C003",
+      "resource": "robot",
+      "preferred_load_rank": 5,
+      "requires": [
+        "C003-0005/handoff",
+        "C003-0002/confirm"
+      ],
+      "target_mm": {
+        "id": "C003-0005",
+        "x": 30,
+        "y": 700,
+        "z": 200,
+        "dx": 400,
+        "dy": 600,
+        "dz": 200,
+        "orientation": "YXZ"
+      }
+    },
+    {
+      "task_id": "C003-0005/confirm",
+      "unit_id": "C003-0005",
+      "sku": "C003",
+      "resource": "confirm",
+      "preferred_load_rank": 5,
+      "requires": [
+        "C003-0005/robot"
+      ]
+    },
+    {
+      "task_id": "B002-0001/pick",
+      "unit_id": "B002-0001",
+      "sku": "B002",
+      "resource": "pick",
+      "preferred_load_rank": 6,
+      "requires": []
+    },
+    {
+      "task_id": "B002-0001/agv",
+      "unit_id": "B002-0001",
+      "sku": "B002",
+      "resource": "agv",
+      "preferred_load_rank": 6,
+      "requires": [
+        "B002-0001/pick"
+      ]
+    },
+    {
+      "task_id": "B002-0001/handoff",
+      "unit_id": "B002-0001",
+      "sku": "B002",
+      "resource": "handoff",
+      "preferred_load_rank": 6,
+      "requires": [
+        "B002-0001/agv"
+      ]
+    },
+    {
+      "task_id": "B002-0001/robot",
+      "unit_id": "B002-0001",
+      "sku": "B002",
+      "resource": "robot",
+      "preferred_load_rank": 6,
+      "requires": [
+        "B002-0001/handoff",
+        "C003-0003/confirm"
+      ],
+      "target_mm": {
+        "id": "B002-0001",
+        "x": 30,
+        "y": 1330,
+        "z": 200,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "B002-0001/confirm",
+      "unit_id": "B002-0001",
+      "sku": "B002",
+      "resource": "confirm",
+      "preferred_load_rank": 6,
+      "requires": [
+        "B002-0001/robot"
+      ]
+    },
+    {
+      "task_id": "B002-0002/pick",
+      "unit_id": "B002-0002",
+      "sku": "B002",
+      "resource": "pick",
+      "preferred_load_rank": 7,
+      "requires": []
+    },
+    {
+      "task_id": "B002-0002/agv",
+      "unit_id": "B002-0002",
+      "sku": "B002",
+      "resource": "agv",
+      "preferred_load_rank": 7,
+      "requires": [
+        "B002-0002/pick"
+      ]
+    },
+    {
+      "task_id": "B002-0002/handoff",
+      "unit_id": "B002-0002",
+      "sku": "B002",
+      "resource": "handoff",
+      "preferred_load_rank": 7,
+      "requires": [
+        "B002-0002/agv"
+      ]
+    },
+    {
+      "task_id": "B002-0002/robot",
+      "unit_id": "B002-0002",
+      "sku": "B002",
+      "resource": "robot",
+      "preferred_load_rank": 7,
+      "requires": [
+        "B002-0002/handoff",
+        "C003-0003/confirm"
+      ],
+      "target_mm": {
+        "id": "B002-0002",
+        "x": 30,
+        "y": 1660,
+        "z": 200,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "B002-0002/confirm",
+      "unit_id": "B002-0002",
+      "sku": "B002",
+      "resource": "confirm",
+      "preferred_load_rank": 7,
+      "requires": [
+        "B002-0002/robot"
+      ]
+    },
+    {
+      "task_id": "B002-0003/pick",
+      "unit_id": "B002-0003",
+      "sku": "B002",
+      "resource": "pick",
+      "preferred_load_rank": 8,
+      "requires": []
+    },
+    {
+      "task_id": "B002-0003/agv",
+      "unit_id": "B002-0003",
+      "sku": "B002",
+      "resource": "agv",
+      "preferred_load_rank": 8,
+      "requires": [
+        "B002-0003/pick"
+      ]
+    },
+    {
+      "task_id": "B002-0003/handoff",
+      "unit_id": "B002-0003",
+      "sku": "B002",
+      "resource": "handoff",
+      "preferred_load_rank": 8,
+      "requires": [
+        "B002-0003/agv"
+      ]
+    },
+    {
+      "task_id": "B002-0003/robot",
+      "unit_id": "B002-0003",
+      "sku": "B002",
+      "resource": "robot",
+      "preferred_load_rank": 8,
+      "requires": [
+        "B002-0003/handoff",
+        "B002-0001/confirm"
+      ],
+      "target_mm": {
+        "id": "B002-0003",
+        "x": 30,
+        "y": 1330,
+        "z": 350,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "B002-0003/confirm",
+      "unit_id": "B002-0003",
+      "sku": "B002",
+      "resource": "confirm",
+      "preferred_load_rank": 8,
+      "requires": [
+        "B002-0003/robot"
+      ]
+    },
+    {
+      "task_id": "B002-0004/pick",
+      "unit_id": "B002-0004",
+      "sku": "B002",
+      "resource": "pick",
+      "preferred_load_rank": 9,
+      "requires": []
+    },
+    {
+      "task_id": "B002-0004/agv",
+      "unit_id": "B002-0004",
+      "sku": "B002",
+      "resource": "agv",
+      "preferred_load_rank": 9,
+      "requires": [
+        "B002-0004/pick"
+      ]
+    },
+    {
+      "task_id": "B002-0004/handoff",
+      "unit_id": "B002-0004",
+      "sku": "B002",
+      "resource": "handoff",
+      "preferred_load_rank": 9,
+      "requires": [
+        "B002-0004/agv"
+      ]
+    },
+    {
+      "task_id": "B002-0004/robot",
+      "unit_id": "B002-0004",
+      "sku": "B002",
+      "resource": "robot",
+      "preferred_load_rank": 9,
+      "requires": [
+        "B002-0004/handoff",
+        "B002-0002/confirm"
+      ],
+      "target_mm": {
+        "id": "B002-0004",
+        "x": 30,
+        "y": 1660,
+        "z": 350,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "B002-0004/confirm",
+      "unit_id": "B002-0004",
+      "sku": "B002",
+      "resource": "confirm",
+      "preferred_load_rank": 9,
+      "requires": [
+        "B002-0004/robot"
+      ]
+    },
+    {
+      "task_id": "B002-0005/pick",
+      "unit_id": "B002-0005",
+      "sku": "B002",
+      "resource": "pick",
+      "preferred_load_rank": 10,
+      "requires": []
+    },
+    {
+      "task_id": "B002-0005/agv",
+      "unit_id": "B002-0005",
+      "sku": "B002",
+      "resource": "agv",
+      "preferred_load_rank": 10,
+      "requires": [
+        "B002-0005/pick"
+      ]
+    },
+    {
+      "task_id": "B002-0005/handoff",
+      "unit_id": "B002-0005",
+      "sku": "B002",
+      "resource": "handoff",
+      "preferred_load_rank": 10,
+      "requires": [
+        "B002-0005/agv"
+      ]
+    },
+    {
+      "task_id": "B002-0005/robot",
+      "unit_id": "B002-0005",
+      "sku": "B002",
+      "resource": "robot",
+      "preferred_load_rank": 10,
+      "requires": [
+        "B002-0005/handoff",
+        "C003-0004/confirm"
+      ],
+      "target_mm": {
+        "id": "B002-0005",
+        "x": 30,
+        "y": 70,
+        "z": 400,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "B002-0005/confirm",
+      "unit_id": "B002-0005",
+      "sku": "B002",
+      "resource": "confirm",
+      "preferred_load_rank": 10,
+      "requires": [
+        "B002-0005/robot"
+      ]
+    },
+    {
+      "task_id": "B002-0006/pick",
+      "unit_id": "B002-0006",
+      "sku": "B002",
+      "resource": "pick",
+      "preferred_load_rank": 11,
+      "requires": []
+    },
+    {
+      "task_id": "B002-0006/agv",
+      "unit_id": "B002-0006",
+      "sku": "B002",
+      "resource": "agv",
+      "preferred_load_rank": 11,
+      "requires": [
+        "B002-0006/pick"
+      ]
+    },
+    {
+      "task_id": "B002-0006/handoff",
+      "unit_id": "B002-0006",
+      "sku": "B002",
+      "resource": "handoff",
+      "preferred_load_rank": 11,
+      "requires": [
+        "B002-0006/agv"
+      ]
+    },
+    {
+      "task_id": "B002-0006/robot",
+      "unit_id": "B002-0006",
+      "sku": "B002",
+      "resource": "robot",
+      "preferred_load_rank": 11,
+      "requires": [
+        "B002-0006/handoff",
+        "C003-0004/confirm",
+        "C003-0005/confirm"
+      ],
+      "target_mm": {
+        "id": "B002-0006",
+        "x": 30,
+        "y": 400,
+        "z": 400,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "B002-0006/confirm",
+      "unit_id": "B002-0006",
+      "sku": "B002",
+      "resource": "confirm",
+      "preferred_load_rank": 11,
+      "requires": [
+        "B002-0006/robot"
+      ]
+    },
+    {
+      "task_id": "B002-0007/pick",
+      "unit_id": "B002-0007",
+      "sku": "B002",
+      "resource": "pick",
+      "preferred_load_rank": 12,
+      "requires": []
+    },
+    {
+      "task_id": "B002-0007/agv",
+      "unit_id": "B002-0007",
+      "sku": "B002",
+      "resource": "agv",
+      "preferred_load_rank": 12,
+      "requires": [
+        "B002-0007/pick"
+      ]
+    },
+    {
+      "task_id": "B002-0007/handoff",
+      "unit_id": "B002-0007",
+      "sku": "B002",
+      "resource": "handoff",
+      "preferred_load_rank": 12,
+      "requires": [
+        "B002-0007/agv"
+      ]
+    },
+    {
+      "task_id": "B002-0007/robot",
+      "unit_id": "B002-0007",
+      "sku": "B002",
+      "resource": "robot",
+      "preferred_load_rank": 12,
+      "requires": [
+        "B002-0007/handoff",
+        "C003-0005/confirm"
+      ],
+      "target_mm": {
+        "id": "B002-0007",
+        "x": 30,
+        "y": 730,
+        "z": 400,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "B002-0007/confirm",
+      "unit_id": "B002-0007",
+      "sku": "B002",
+      "resource": "confirm",
+      "preferred_load_rank": 12,
+      "requires": [
+        "B002-0007/robot"
+      ]
+    },
+    {
+      "task_id": "B002-0008/pick",
+      "unit_id": "B002-0008",
+      "sku": "B002",
+      "resource": "pick",
+      "preferred_load_rank": 13,
+      "requires": []
+    },
+    {
+      "task_id": "B002-0008/agv",
+      "unit_id": "B002-0008",
+      "sku": "B002",
+      "resource": "agv",
+      "preferred_load_rank": 13,
+      "requires": [
+        "B002-0008/pick"
+      ]
+    },
+    {
+      "task_id": "B002-0008/handoff",
+      "unit_id": "B002-0008",
+      "sku": "B002",
+      "resource": "handoff",
+      "preferred_load_rank": 13,
+      "requires": [
+        "B002-0008/agv"
+      ]
+    },
+    {
+      "task_id": "B002-0008/robot",
+      "unit_id": "B002-0008",
+      "sku": "B002",
+      "resource": "robot",
+      "preferred_load_rank": 13,
+      "requires": [
+        "B002-0008/handoff",
+        "B002-0003/confirm"
+      ],
+      "target_mm": {
+        "id": "B002-0008",
+        "x": 30,
+        "y": 1330,
+        "z": 500,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "B002-0008/confirm",
+      "unit_id": "B002-0008",
+      "sku": "B002",
+      "resource": "confirm",
+      "preferred_load_rank": 13,
+      "requires": [
+        "B002-0008/robot"
+      ]
+    },
+    {
+      "task_id": "A001-0001/pick",
+      "unit_id": "A001-0001",
+      "sku": "A001",
+      "resource": "pick",
+      "preferred_load_rank": 14,
+      "requires": []
+    },
+    {
+      "task_id": "A001-0001/agv",
+      "unit_id": "A001-0001",
+      "sku": "A001",
+      "resource": "agv",
+      "preferred_load_rank": 14,
+      "requires": [
+        "A001-0001/pick"
+      ]
+    },
+    {
+      "task_id": "A001-0001/handoff",
+      "unit_id": "A001-0001",
+      "sku": "A001",
+      "resource": "handoff",
+      "preferred_load_rank": 14,
+      "requires": [
+        "A001-0001/agv"
+      ]
+    },
+    {
+      "task_id": "A001-0001/robot",
+      "unit_id": "A001-0001",
+      "sku": "A001",
+      "resource": "robot",
+      "preferred_load_rank": 14,
+      "requires": [
+        "A001-0001/handoff",
+        "C003-0005/confirm"
+      ],
+      "target_mm": {
+        "id": "A001-0001",
+        "x": 30,
+        "y": 1060,
+        "z": 400,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "A001-0001/confirm",
+      "unit_id": "A001-0001",
+      "sku": "A001",
+      "resource": "confirm",
+      "preferred_load_rank": 14,
+      "requires": [
+        "A001-0001/robot"
+      ]
+    },
+    {
+      "task_id": "A001-0002/pick",
+      "unit_id": "A001-0002",
+      "sku": "A001",
+      "resource": "pick",
+      "preferred_load_rank": 15,
+      "requires": []
+    },
+    {
+      "task_id": "A001-0002/agv",
+      "unit_id": "A001-0002",
+      "sku": "A001",
+      "resource": "agv",
+      "preferred_load_rank": 15,
+      "requires": [
+        "A001-0002/pick"
+      ]
+    },
+    {
+      "task_id": "A001-0002/handoff",
+      "unit_id": "A001-0002",
+      "sku": "A001",
+      "resource": "handoff",
+      "preferred_load_rank": 15,
+      "requires": [
+        "A001-0002/agv"
+      ]
+    },
+    {
+      "task_id": "A001-0002/robot",
+      "unit_id": "A001-0002",
+      "sku": "A001",
+      "resource": "robot",
+      "preferred_load_rank": 15,
+      "requires": [
+        "A001-0002/handoff",
+        "B002-0004/confirm"
+      ],
+      "target_mm": {
+        "id": "A001-0002",
+        "x": 30,
+        "y": 1660,
+        "z": 500,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "A001-0002/confirm",
+      "unit_id": "A001-0002",
+      "sku": "A001",
+      "resource": "confirm",
+      "preferred_load_rank": 15,
+      "requires": [
+        "A001-0002/robot"
+      ]
+    },
+    {
+      "task_id": "A001-0003/pick",
+      "unit_id": "A001-0003",
+      "sku": "A001",
+      "resource": "pick",
+      "preferred_load_rank": 16,
+      "requires": []
+    },
+    {
+      "task_id": "A001-0003/agv",
+      "unit_id": "A001-0003",
+      "sku": "A001",
+      "resource": "agv",
+      "preferred_load_rank": 16,
+      "requires": [
+        "A001-0003/pick"
+      ]
+    },
+    {
+      "task_id": "A001-0003/handoff",
+      "unit_id": "A001-0003",
+      "sku": "A001",
+      "resource": "handoff",
+      "preferred_load_rank": 16,
+      "requires": [
+        "A001-0003/agv"
+      ]
+    },
+    {
+      "task_id": "A001-0003/robot",
+      "unit_id": "A001-0003",
+      "sku": "A001",
+      "resource": "robot",
+      "preferred_load_rank": 16,
+      "requires": [
+        "A001-0003/handoff",
+        "A001-0001/confirm"
+      ],
+      "target_mm": {
+        "id": "A001-0003",
+        "x": 30,
+        "y": 1060,
+        "z": 520,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "A001-0003/confirm",
+      "unit_id": "A001-0003",
+      "sku": "A001",
+      "resource": "confirm",
+      "preferred_load_rank": 16,
+      "requires": [
+        "A001-0003/robot"
+      ]
+    },
+    {
+      "task_id": "A001-0004/pick",
+      "unit_id": "A001-0004",
+      "sku": "A001",
+      "resource": "pick",
+      "preferred_load_rank": 17,
+      "requires": []
+    },
+    {
+      "task_id": "A001-0004/agv",
+      "unit_id": "A001-0004",
+      "sku": "A001",
+      "resource": "agv",
+      "preferred_load_rank": 17,
+      "requires": [
+        "A001-0004/pick"
+      ]
+    },
+    {
+      "task_id": "A001-0004/handoff",
+      "unit_id": "A001-0004",
+      "sku": "A001",
+      "resource": "handoff",
+      "preferred_load_rank": 17,
+      "requires": [
+        "A001-0004/agv"
+      ]
+    },
+    {
+      "task_id": "A001-0004/robot",
+      "unit_id": "A001-0004",
+      "sku": "A001",
+      "resource": "robot",
+      "preferred_load_rank": 17,
+      "requires": [
+        "A001-0004/handoff",
+        "B002-0005/confirm"
+      ],
+      "target_mm": {
+        "id": "A001-0004",
+        "x": 30,
+        "y": 70,
+        "z": 550,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "A001-0004/confirm",
+      "unit_id": "A001-0004",
+      "sku": "A001",
+      "resource": "confirm",
+      "preferred_load_rank": 17,
+      "requires": [
+        "A001-0004/robot"
+      ]
+    },
+    {
+      "task_id": "A001-0005/pick",
+      "unit_id": "A001-0005",
+      "sku": "A001",
+      "resource": "pick",
+      "preferred_load_rank": 18,
+      "requires": []
+    },
+    {
+      "task_id": "A001-0005/agv",
+      "unit_id": "A001-0005",
+      "sku": "A001",
+      "resource": "agv",
+      "preferred_load_rank": 18,
+      "requires": [
+        "A001-0005/pick"
+      ]
+    },
+    {
+      "task_id": "A001-0005/handoff",
+      "unit_id": "A001-0005",
+      "sku": "A001",
+      "resource": "handoff",
+      "preferred_load_rank": 18,
+      "requires": [
+        "A001-0005/agv"
+      ]
+    },
+    {
+      "task_id": "A001-0005/robot",
+      "unit_id": "A001-0005",
+      "sku": "A001",
+      "resource": "robot",
+      "preferred_load_rank": 18,
+      "requires": [
+        "A001-0005/handoff",
+        "B002-0005/confirm",
+        "B002-0006/confirm"
+      ],
+      "target_mm": {
+        "id": "A001-0005",
+        "x": 30,
+        "y": 300,
+        "z": 550,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "A001-0005/confirm",
+      "unit_id": "A001-0005",
+      "sku": "A001",
+      "resource": "confirm",
+      "preferred_load_rank": 18,
+      "requires": [
+        "A001-0005/robot"
+      ]
+    },
+    {
+      "task_id": "A001-0006/pick",
+      "unit_id": "A001-0006",
+      "sku": "A001",
+      "resource": "pick",
+      "preferred_load_rank": 19,
+      "requires": []
+    },
+    {
+      "task_id": "A001-0006/agv",
+      "unit_id": "A001-0006",
+      "sku": "A001",
+      "resource": "agv",
+      "preferred_load_rank": 19,
+      "requires": [
+        "A001-0006/pick"
+      ]
+    },
+    {
+      "task_id": "A001-0006/handoff",
+      "unit_id": "A001-0006",
+      "sku": "A001",
+      "resource": "handoff",
+      "preferred_load_rank": 19,
+      "requires": [
+        "A001-0006/agv"
+      ]
+    },
+    {
+      "task_id": "A001-0006/robot",
+      "unit_id": "A001-0006",
+      "sku": "A001",
+      "resource": "robot",
+      "preferred_load_rank": 19,
+      "requires": [
+        "A001-0006/handoff",
+        "B002-0006/confirm",
+        "B002-0007/confirm"
+      ],
+      "target_mm": {
+        "id": "A001-0006",
+        "x": 30,
+        "y": 530,
+        "z": 550,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "A001-0006/confirm",
+      "unit_id": "A001-0006",
+      "sku": "A001",
+      "resource": "confirm",
+      "preferred_load_rank": 19,
+      "requires": [
+        "A001-0006/robot"
+      ]
+    },
+    {
+      "task_id": "A001-0007/pick",
+      "unit_id": "A001-0007",
+      "sku": "A001",
+      "resource": "pick",
+      "preferred_load_rank": 20,
+      "requires": []
+    },
+    {
+      "task_id": "A001-0007/agv",
+      "unit_id": "A001-0007",
+      "sku": "A001",
+      "resource": "agv",
+      "preferred_load_rank": 20,
+      "requires": [
+        "A001-0007/pick"
+      ]
+    },
+    {
+      "task_id": "A001-0007/handoff",
+      "unit_id": "A001-0007",
+      "sku": "A001",
+      "resource": "handoff",
+      "preferred_load_rank": 20,
+      "requires": [
+        "A001-0007/agv"
+      ]
+    },
+    {
+      "task_id": "A001-0007/robot",
+      "unit_id": "A001-0007",
+      "sku": "A001",
+      "resource": "robot",
+      "preferred_load_rank": 20,
+      "requires": [
+        "A001-0007/handoff",
+        "B002-0007/confirm"
+      ],
+      "target_mm": {
+        "id": "A001-0007",
+        "x": 30,
+        "y": 760,
+        "z": 550,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "A001-0007/confirm",
+      "unit_id": "A001-0007",
+      "sku": "A001",
+      "resource": "confirm",
+      "preferred_load_rank": 20,
+      "requires": [
+        "A001-0007/robot"
+      ]
+    },
+    {
+      "task_id": "A001-0008/pick",
+      "unit_id": "A001-0008",
+      "sku": "A001",
+      "resource": "pick",
+      "preferred_load_rank": 21,
+      "requires": []
+    },
+    {
+      "task_id": "A001-0008/agv",
+      "unit_id": "A001-0008",
+      "sku": "A001",
+      "resource": "agv",
+      "preferred_load_rank": 21,
+      "requires": [
+        "A001-0008/pick"
+      ]
+    },
+    {
+      "task_id": "A001-0008/handoff",
+      "unit_id": "A001-0008",
+      "sku": "A001",
+      "resource": "handoff",
+      "preferred_load_rank": 21,
+      "requires": [
+        "A001-0008/agv"
+      ]
+    },
+    {
+      "task_id": "A001-0008/robot",
+      "unit_id": "A001-0008",
+      "sku": "A001",
+      "resource": "robot",
+      "preferred_load_rank": 21,
+      "requires": [
+        "A001-0008/handoff",
+        "A001-0002/confirm"
+      ],
+      "target_mm": {
+        "id": "A001-0008",
+        "x": 30,
+        "y": 1660,
+        "z": 620,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "A001-0008/confirm",
+      "unit_id": "A001-0008",
+      "sku": "A001",
+      "resource": "confirm",
+      "preferred_load_rank": 21,
+      "requires": [
+        "A001-0008/robot"
+      ]
+    },
+    {
+      "task_id": "A001-0009/pick",
+      "unit_id": "A001-0009",
+      "sku": "A001",
+      "resource": "pick",
+      "preferred_load_rank": 22,
+      "requires": []
+    },
+    {
+      "task_id": "A001-0009/agv",
+      "unit_id": "A001-0009",
+      "sku": "A001",
+      "resource": "agv",
+      "preferred_load_rank": 22,
+      "requires": [
+        "A001-0009/pick"
+      ]
+    },
+    {
+      "task_id": "A001-0009/handoff",
+      "unit_id": "A001-0009",
+      "sku": "A001",
+      "resource": "handoff",
+      "preferred_load_rank": 22,
+      "requires": [
+        "A001-0009/agv"
+      ]
+    },
+    {
+      "task_id": "A001-0009/robot",
+      "unit_id": "A001-0009",
+      "sku": "A001",
+      "resource": "robot",
+      "preferred_load_rank": 22,
+      "requires": [
+        "A001-0009/handoff",
+        "A001-0003/confirm"
+      ],
+      "target_mm": {
+        "id": "A001-0009",
+        "x": 30,
+        "y": 1060,
+        "z": 640,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "A001-0009/confirm",
+      "unit_id": "A001-0009",
+      "sku": "A001",
+      "resource": "confirm",
+      "preferred_load_rank": 22,
+      "requires": [
+        "A001-0009/robot"
+      ]
+    },
+    {
+      "task_id": "A001-0010/pick",
+      "unit_id": "A001-0010",
+      "sku": "A001",
+      "resource": "pick",
+      "preferred_load_rank": 23,
+      "requires": []
+    },
+    {
+      "task_id": "A001-0010/agv",
+      "unit_id": "A001-0010",
+      "sku": "A001",
+      "resource": "agv",
+      "preferred_load_rank": 23,
+      "requires": [
+        "A001-0010/pick"
+      ]
+    },
+    {
+      "task_id": "A001-0010/handoff",
+      "unit_id": "A001-0010",
+      "sku": "A001",
+      "resource": "handoff",
+      "preferred_load_rank": 23,
+      "requires": [
+        "A001-0010/agv"
+      ]
+    },
+    {
+      "task_id": "A001-0010/robot",
+      "unit_id": "A001-0010",
+      "sku": "A001",
+      "resource": "robot",
+      "preferred_load_rank": 23,
+      "requires": [
+        "A001-0010/handoff",
+        "B002-0008/confirm"
+      ],
+      "target_mm": {
+        "id": "A001-0010",
+        "x": 30,
+        "y": 1290,
+        "z": 650,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "A001-0010/confirm",
+      "unit_id": "A001-0010",
+      "sku": "A001",
+      "resource": "confirm",
+      "preferred_load_rank": 23,
+      "requires": [
+        "A001-0010/robot"
+      ]
+    },
+    {
+      "task_id": "A001-0011/pick",
+      "unit_id": "A001-0011",
+      "sku": "A001",
+      "resource": "pick",
+      "preferred_load_rank": 24,
+      "requires": []
+    },
+    {
+      "task_id": "A001-0011/agv",
+      "unit_id": "A001-0011",
+      "sku": "A001",
+      "resource": "agv",
+      "preferred_load_rank": 24,
+      "requires": [
+        "A001-0011/pick"
+      ]
+    },
+    {
+      "task_id": "A001-0011/handoff",
+      "unit_id": "A001-0011",
+      "sku": "A001",
+      "resource": "handoff",
+      "preferred_load_rank": 24,
+      "requires": [
+        "A001-0011/agv"
+      ]
+    },
+    {
+      "task_id": "A001-0011/robot",
+      "unit_id": "A001-0011",
+      "sku": "A001",
+      "resource": "robot",
+      "preferred_load_rank": 24,
+      "requires": [
+        "A001-0011/handoff",
+        "A001-0004/confirm"
+      ],
+      "target_mm": {
+        "id": "A001-0011",
+        "x": 30,
+        "y": 70,
+        "z": 670,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "A001-0011/confirm",
+      "unit_id": "A001-0011",
+      "sku": "A001",
+      "resource": "confirm",
+      "preferred_load_rank": 24,
+      "requires": [
+        "A001-0011/robot"
+      ]
+    },
+    {
+      "task_id": "A001-0012/pick",
+      "unit_id": "A001-0012",
+      "sku": "A001",
+      "resource": "pick",
+      "preferred_load_rank": 25,
+      "requires": []
+    },
+    {
+      "task_id": "A001-0012/agv",
+      "unit_id": "A001-0012",
+      "sku": "A001",
+      "resource": "agv",
+      "preferred_load_rank": 25,
+      "requires": [
+        "A001-0012/pick"
+      ]
+    },
+    {
+      "task_id": "A001-0012/handoff",
+      "unit_id": "A001-0012",
+      "sku": "A001",
+      "resource": "handoff",
+      "preferred_load_rank": 25,
+      "requires": [
+        "A001-0012/agv"
+      ]
+    },
+    {
+      "task_id": "A001-0012/robot",
+      "unit_id": "A001-0012",
+      "sku": "A001",
+      "resource": "robot",
+      "preferred_load_rank": 25,
+      "requires": [
+        "A001-0012/handoff",
+        "A001-0005/confirm"
+      ],
+      "target_mm": {
+        "id": "A001-0012",
+        "x": 30,
+        "y": 300,
+        "z": 670,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      }
+    },
+    {
+      "task_id": "A001-0012/confirm",
+      "unit_id": "A001-0012",
+      "sku": "A001",
+      "resource": "confirm",
+      "preferred_load_rank": 25,
+      "requires": [
+        "A001-0012/robot"
+      ]
+    }
+  ],
+  "nominal_loading_order": [
+    "C003-0001",
+    "C003-0002",
+    "C003-0003",
+    "C003-0004",
+    "C003-0005",
+    "B002-0001",
+    "B002-0002",
+    "B002-0003",
+    "B002-0004",
+    "B002-0005",
+    "B002-0006",
+    "B002-0007",
+    "B002-0008",
+    "A001-0001",
+    "A001-0002",
+    "A001-0003",
+    "A001-0004",
+    "A001-0005",
+    "A001-0006",
+    "A001-0007",
+    "A001-0008",
+    "A001-0009",
+    "A001-0010",
+    "A001-0011",
+    "A001-0012"
+  ],
+  "nominal_unloading_order": [
+    "A001-0012",
+    "A001-0011",
+    "A001-0010",
+    "A001-0009",
+    "A001-0008",
+    "A001-0007",
+    "A001-0006",
+    "A001-0005",
+    "A001-0004",
+    "A001-0003",
+    "A001-0002",
+    "A001-0001",
+    "B002-0008",
+    "B002-0007",
+    "B002-0006",
+    "B002-0005",
+    "B002-0004",
+    "B002-0003",
+    "B002-0002",
+    "B002-0001",
+    "C003-0005",
+    "C003-0004",
+    "C003-0003",
+    "C003-0002",
+    "C003-0001"
+  ],
+  "replay": {
+    "source_trace_sha256": "c785ea1e69e0485130031377d47b9ed4ce5013ce0fe3c327eb6d92d980adc988",
+    "policy": "hybrid",
+    "side_buffer": 0,
+    "status": "complete",
+    "actual_loaded_order": [
+      "C003-0001",
+      "C003-0002",
+      "C003-0003",
+      "C003-0004",
+      "C003-0005",
+      "B002-0001",
+      "B002-0002",
+      "B002-0003",
+      "B002-0004",
+      "B002-0005",
+      "B002-0006",
+      "B002-0007",
+      "B002-0008",
+      "A001-0001",
+      "A001-0002",
+      "A001-0003",
+      "A001-0004",
+      "A001-0005",
+      "A001-0006",
+      "A001-0008",
+      "A001-0007",
+      "A001-0009",
+      "A001-0010",
+      "A001-0011",
+      "A001-0012"
+    ],
+    "confirmed_placements": [
+      {
+        "id": "C003-0001",
+        "x": 30,
+        "y": 70,
+        "z": 0,
+        "dx": 400,
+        "dy": 600,
+        "dz": 200,
+        "orientation": "YXZ"
+      },
+      {
+        "id": "C003-0002",
+        "x": 30,
+        "y": 700,
+        "z": 0,
+        "dx": 400,
+        "dy": 600,
+        "dz": 200,
+        "orientation": "YXZ"
+      },
+      {
+        "id": "C003-0003",
+        "x": 30,
+        "y": 1330,
+        "z": 0,
+        "dx": 400,
+        "dy": 600,
+        "dz": 200,
+        "orientation": "YXZ"
+      },
+      {
+        "id": "C003-0004",
+        "x": 30,
+        "y": 70,
+        "z": 200,
+        "dx": 400,
+        "dy": 600,
+        "dz": 200,
+        "orientation": "YXZ"
+      },
+      {
+        "id": "C003-0005",
+        "x": 30,
+        "y": 700,
+        "z": 200,
+        "dx": 400,
+        "dy": 600,
+        "dz": 200,
+        "orientation": "YXZ"
+      },
+      {
+        "id": "B002-0001",
+        "x": 30,
+        "y": 1330,
+        "z": 200,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "B002-0002",
+        "x": 30,
+        "y": 1660,
+        "z": 200,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "B002-0003",
+        "x": 30,
+        "y": 1330,
+        "z": 350,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "B002-0004",
+        "x": 30,
+        "y": 1660,
+        "z": 350,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "B002-0005",
+        "x": 30,
+        "y": 70,
+        "z": 400,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "B002-0006",
+        "x": 30,
+        "y": 400,
+        "z": 400,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "B002-0007",
+        "x": 30,
+        "y": 730,
+        "z": 400,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "B002-0008",
+        "x": 30,
+        "y": 1330,
+        "z": 500,
+        "dx": 400,
+        "dy": 300,
+        "dz": 150,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "A001-0001",
+        "x": 30,
+        "y": 1060,
+        "z": 400,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "A001-0002",
+        "x": 30,
+        "y": 1660,
+        "z": 500,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "A001-0003",
+        "x": 30,
+        "y": 1060,
+        "z": 520,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "A001-0004",
+        "x": 30,
+        "y": 70,
+        "z": 550,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "A001-0005",
+        "x": 30,
+        "y": 300,
+        "z": 550,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "A001-0006",
+        "x": 30,
+        "y": 530,
+        "z": 550,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "A001-0008",
+        "x": 30,
+        "y": 1660,
+        "z": 620,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "A001-0007",
+        "x": 30,
+        "y": 760,
+        "z": 550,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "A001-0009",
+        "x": 30,
+        "y": 1060,
+        "z": 640,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "A001-0010",
+        "x": 30,
+        "y": 1290,
+        "z": 650,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "A001-0011",
+        "x": 30,
+        "y": 70,
+        "z": 670,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      },
+      {
+        "id": "A001-0012",
+        "x": 30,
+        "y": 300,
+        "z": 670,
+        "dx": 300,
+        "dy": 200,
+        "dz": 120,
+        "orientation": "XYZ"
+      }
+    ],
+    "executed_resource_queues": {
+      "pick": [
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "C003-0001",
+          "start_s": 0.0,
+          "end_s": 8.0,
+          "time_s": 8.0,
+          "resource": "pick",
+          "queued_s": 0.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "C003-0002",
+          "start_s": 8.0,
+          "end_s": 16.0,
+          "time_s": 16.0,
+          "resource": "pick",
+          "queued_s": 3.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "C003-0003",
+          "start_s": 16.0,
+          "end_s": 24.0,
+          "time_s": 24.0,
+          "resource": "pick",
+          "queued_s": 6.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "C003-0004",
+          "start_s": 24.0,
+          "end_s": 32.0,
+          "time_s": 32.0,
+          "resource": "pick",
+          "queued_s": 9.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "C003-0005",
+          "start_s": 32.0,
+          "end_s": 40.0,
+          "time_s": 40.0,
+          "resource": "pick",
+          "queued_s": 12.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "B002-0001",
+          "start_s": 40.0,
+          "end_s": 48.0,
+          "time_s": 48.0,
+          "resource": "pick",
+          "queued_s": 15.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "B002-0002",
+          "start_s": 48.0,
+          "end_s": 56.0,
+          "time_s": 56.0,
+          "resource": "pick",
+          "queued_s": 18.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "B002-0003",
+          "start_s": 56.0,
+          "end_s": 64.0,
+          "time_s": 64.0,
+          "resource": "pick",
+          "queued_s": 21.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "B002-0004",
+          "start_s": 64.0,
+          "end_s": 72.0,
+          "time_s": 72.0,
+          "resource": "pick",
+          "queued_s": 24.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "B002-0005",
+          "start_s": 72.0,
+          "end_s": 80.0,
+          "time_s": 80.0,
+          "resource": "pick",
+          "queued_s": 27.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "B002-0006",
+          "start_s": 80.0,
+          "end_s": 88.0,
+          "time_s": 88.0,
+          "resource": "pick",
+          "queued_s": 30.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "B002-0007",
+          "start_s": 88.0,
+          "end_s": 96.0,
+          "time_s": 96.0,
+          "resource": "pick",
+          "queued_s": 33.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "B002-0008",
+          "start_s": 96.0,
+          "end_s": 104.0,
+          "time_s": 104.0,
+          "resource": "pick",
+          "queued_s": 36.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "A001-0001",
+          "start_s": 104.0,
+          "end_s": 112.0,
+          "time_s": 112.0,
+          "resource": "pick",
+          "queued_s": 39.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "A001-0002",
+          "start_s": 112.0,
+          "end_s": 120.0,
+          "time_s": 120.0,
+          "resource": "pick",
+          "queued_s": 42.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "A001-0003",
+          "start_s": 120.0,
+          "end_s": 128.0,
+          "time_s": 128.0,
+          "resource": "pick",
+          "queued_s": 45.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "A001-0004",
+          "start_s": 128.0,
+          "end_s": 136.0,
+          "time_s": 136.0,
+          "resource": "pick",
+          "queued_s": 48.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "A001-0005",
+          "start_s": 136.0,
+          "end_s": 144.0,
+          "time_s": 144.0,
+          "resource": "pick",
+          "queued_s": 51.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "A001-0006",
+          "start_s": 144.0,
+          "end_s": 152.0,
+          "time_s": 152.0,
+          "resource": "pick",
+          "queued_s": 54.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "A001-0008",
+          "start_s": 152.0,
+          "end_s": 160.0,
+          "time_s": 160.0,
+          "resource": "pick",
+          "queued_s": 57.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "A001-0007",
+          "start_s": 160.0,
+          "end_s": 168.0,
+          "time_s": 168.0,
+          "resource": "pick",
+          "queued_s": 58.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "A001-0009",
+          "start_s": 168.0,
+          "end_s": 176.0,
+          "time_s": 176.0,
+          "resource": "pick",
+          "queued_s": 63.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "A001-0010",
+          "start_s": 176.0,
+          "end_s": 184.0,
+          "time_s": 184.0,
+          "resource": "pick",
+          "queued_s": 66.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "A001-0011",
+          "start_s": 184.0,
+          "end_s": 192.0,
+          "time_s": 192.0,
+          "resource": "pick",
+          "queued_s": 69.0
+        },
+        {
+          "type": "pick",
+          "stage": "pick",
+          "id": "A001-0012",
+          "start_s": 192.0,
+          "end_s": 200.0,
+          "time_s": 200.0,
+          "resource": "pick",
+          "queued_s": 72.0
+        }
+      ],
+      "assemble": [],
+      "agv": [
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "C003-0001",
+          "start_s": 8.0,
+          "end_s": 26.0,
+          "time_s": 26.0,
+          "resource": "agv",
+          "queued_s": 0.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "C003-0002",
+          "start_s": 26.0,
+          "end_s": 44.0,
+          "time_s": 44.0,
+          "resource": "agv",
+          "queued_s": 10.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "C003-0003",
+          "start_s": 44.0,
+          "end_s": 62.0,
+          "time_s": 62.0,
+          "resource": "agv",
+          "queued_s": 20.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "C003-0004",
+          "start_s": 62.0,
+          "end_s": 80.0,
+          "time_s": 80.0,
+          "resource": "agv",
+          "queued_s": 30.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "C003-0005",
+          "start_s": 80.0,
+          "end_s": 98.0,
+          "time_s": 98.0,
+          "resource": "agv",
+          "queued_s": 40.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "B002-0001",
+          "start_s": 98.0,
+          "end_s": 116.0,
+          "time_s": 116.0,
+          "resource": "agv",
+          "queued_s": 50.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "B002-0002",
+          "start_s": 116.0,
+          "end_s": 134.0,
+          "time_s": 134.0,
+          "resource": "agv",
+          "queued_s": 60.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "B002-0003",
+          "start_s": 134.0,
+          "end_s": 152.0,
+          "time_s": 152.0,
+          "resource": "agv",
+          "queued_s": 70.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "B002-0004",
+          "start_s": 152.0,
+          "end_s": 170.0,
+          "time_s": 170.0,
+          "resource": "agv",
+          "queued_s": 80.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "B002-0005",
+          "start_s": 170.0,
+          "end_s": 188.0,
+          "time_s": 188.0,
+          "resource": "agv",
+          "queued_s": 90.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "B002-0006",
+          "start_s": 188.0,
+          "end_s": 206.0,
+          "time_s": 206.0,
+          "resource": "agv",
+          "queued_s": 100.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "B002-0007",
+          "start_s": 206.0,
+          "end_s": 224.0,
+          "time_s": 224.0,
+          "resource": "agv",
+          "queued_s": 110.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "B002-0008",
+          "start_s": 224.0,
+          "end_s": 242.0,
+          "time_s": 242.0,
+          "resource": "agv",
+          "queued_s": 120.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "A001-0001",
+          "start_s": 242.0,
+          "end_s": 260.0,
+          "time_s": 260.0,
+          "resource": "agv",
+          "queued_s": 130.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "A001-0002",
+          "start_s": 260.0,
+          "end_s": 278.0,
+          "time_s": 278.0,
+          "resource": "agv",
+          "queued_s": 140.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "A001-0003",
+          "start_s": 278.0,
+          "end_s": 296.0,
+          "time_s": 296.0,
+          "resource": "agv",
+          "queued_s": 150.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "A001-0004",
+          "start_s": 296.0,
+          "end_s": 314.0,
+          "time_s": 314.0,
+          "resource": "agv",
+          "queued_s": 160.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "A001-0005",
+          "start_s": 314.0,
+          "end_s": 332.0,
+          "time_s": 332.0,
+          "resource": "agv",
+          "queued_s": 170.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "A001-0006",
+          "start_s": 332.0,
+          "end_s": 350.0,
+          "time_s": 350.0,
+          "resource": "agv",
+          "queued_s": 180.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "A001-0008",
+          "start_s": 350.0,
+          "end_s": 368.0,
+          "time_s": 368.0,
+          "resource": "agv",
+          "queued_s": 190.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "A001-0007",
+          "start_s": 368.0,
+          "end_s": 386.0,
+          "time_s": 386.0,
+          "resource": "agv",
+          "queued_s": 200.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "A001-0009",
+          "start_s": 386.0,
+          "end_s": 404.0,
+          "time_s": 404.0,
+          "resource": "agv",
+          "queued_s": 210.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "A001-0010",
+          "start_s": 404.0,
+          "end_s": 422.0,
+          "time_s": 422.0,
+          "resource": "agv",
+          "queued_s": 220.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "A001-0011",
+          "start_s": 422.0,
+          "end_s": 440.0,
+          "time_s": 440.0,
+          "resource": "agv",
+          "queued_s": 230.0
+        },
+        {
+          "type": "agv",
+          "stage": "agv",
+          "id": "A001-0012",
+          "start_s": 440.0,
+          "end_s": 458.0,
+          "time_s": 458.0,
+          "resource": "agv",
+          "queued_s": 240.0
+        }
+      ],
+      "handoff": [
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "C003-0001",
+          "start_s": 26.0,
+          "end_s": 30.0,
+          "time_s": 30.0,
+          "resource": "handoff",
+          "slot_id": "C003-0001",
+          "version": 0
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "C003-0002",
+          "start_s": 44.0,
+          "end_s": 48.0,
+          "time_s": 48.0,
+          "resource": "handoff",
+          "slot_id": "C003-0002",
+          "version": 1
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "C003-0003",
+          "start_s": 62.0,
+          "end_s": 66.0,
+          "time_s": 66.0,
+          "resource": "handoff",
+          "slot_id": "C003-0003",
+          "version": 2
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "C003-0004",
+          "start_s": 80.0,
+          "end_s": 84.0,
+          "time_s": 84.0,
+          "resource": "handoff",
+          "slot_id": "C003-0004",
+          "version": 3
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "C003-0005",
+          "start_s": 98.0,
+          "end_s": 102.0,
+          "time_s": 102.0,
+          "resource": "handoff",
+          "slot_id": "C003-0005",
+          "version": 4
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "B002-0001",
+          "start_s": 116.0,
+          "end_s": 120.0,
+          "time_s": 120.0,
+          "resource": "handoff",
+          "slot_id": "B002-0001",
+          "version": 5
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "B002-0002",
+          "start_s": 134.0,
+          "end_s": 138.0,
+          "time_s": 138.0,
+          "resource": "handoff",
+          "slot_id": "B002-0002",
+          "version": 6
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "B002-0003",
+          "start_s": 152.0,
+          "end_s": 156.0,
+          "time_s": 156.0,
+          "resource": "handoff",
+          "slot_id": "B002-0003",
+          "version": 7
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "B002-0004",
+          "start_s": 170.0,
+          "end_s": 174.0,
+          "time_s": 174.0,
+          "resource": "handoff",
+          "slot_id": "B002-0004",
+          "version": 8
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "B002-0005",
+          "start_s": 188.0,
+          "end_s": 192.0,
+          "time_s": 192.0,
+          "resource": "handoff",
+          "slot_id": "B002-0005",
+          "version": 9
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "B002-0006",
+          "start_s": 206.0,
+          "end_s": 210.0,
+          "time_s": 210.0,
+          "resource": "handoff",
+          "slot_id": "B002-0006",
+          "version": 10
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "B002-0007",
+          "start_s": 224.0,
+          "end_s": 228.0,
+          "time_s": 228.0,
+          "resource": "handoff",
+          "slot_id": "B002-0007",
+          "version": 11
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "B002-0008",
+          "start_s": 242.0,
+          "end_s": 246.0,
+          "time_s": 246.0,
+          "resource": "handoff",
+          "slot_id": "B002-0008",
+          "version": 12
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "A001-0001",
+          "start_s": 260.0,
+          "end_s": 264.0,
+          "time_s": 264.0,
+          "resource": "handoff",
+          "slot_id": "A001-0001",
+          "version": 13
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "A001-0002",
+          "start_s": 278.0,
+          "end_s": 282.0,
+          "time_s": 282.0,
+          "resource": "handoff",
+          "slot_id": "A001-0002",
+          "version": 14
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "A001-0003",
+          "start_s": 296.0,
+          "end_s": 300.0,
+          "time_s": 300.0,
+          "resource": "handoff",
+          "slot_id": "A001-0003",
+          "version": 15
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "A001-0004",
+          "start_s": 314.0,
+          "end_s": 318.0,
+          "time_s": 318.0,
+          "resource": "handoff",
+          "slot_id": "A001-0004",
+          "version": 16
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "A001-0005",
+          "start_s": 332.0,
+          "end_s": 336.0,
+          "time_s": 336.0,
+          "resource": "handoff",
+          "slot_id": "A001-0005",
+          "version": 17
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "A001-0006",
+          "start_s": 350.0,
+          "end_s": 354.0,
+          "time_s": 354.0,
+          "resource": "handoff",
+          "slot_id": "A001-0006",
+          "version": 18
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "A001-0008",
+          "start_s": 368.0,
+          "end_s": 372.0,
+          "time_s": 372.0,
+          "resource": "handoff",
+          "slot_id": "A001-0008",
+          "version": 19
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "A001-0007",
+          "start_s": 386.0,
+          "end_s": 390.0,
+          "time_s": 390.0,
+          "resource": "handoff",
+          "slot_id": "A001-0007",
+          "version": 20
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "A001-0009",
+          "start_s": 404.0,
+          "end_s": 408.0,
+          "time_s": 408.0,
+          "resource": "handoff",
+          "slot_id": "A001-0009",
+          "version": 21
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "A001-0010",
+          "start_s": 422.0,
+          "end_s": 426.0,
+          "time_s": 426.0,
+          "resource": "handoff",
+          "slot_id": "A001-0010",
+          "version": 22
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "A001-0011",
+          "start_s": 440.0,
+          "end_s": 444.0,
+          "time_s": 444.0,
+          "resource": "handoff",
+          "slot_id": "A001-0011",
+          "version": 23
+        },
+        {
+          "type": "handoff",
+          "stage": "handoff",
+          "id": "A001-0012",
+          "start_s": 458.0,
+          "end_s": 462.0,
+          "time_s": 462.0,
+          "resource": "handoff",
+          "slot_id": "A001-0012",
+          "version": 24
+        }
+      ],
+      "robot": [
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "C003-0001",
+          "start_s": 30.0,
+          "end_s": 40.0,
+          "time_s": 40.0,
+          "resource": "robot",
+          "slot_id": "C003-0001",
+          "version": 0
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "C003-0002",
+          "start_s": 48.0,
+          "end_s": 58.0,
+          "time_s": 58.0,
+          "resource": "robot",
+          "slot_id": "C003-0002",
+          "version": 1
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "C003-0003",
+          "start_s": 66.0,
+          "end_s": 76.0,
+          "time_s": 76.0,
+          "resource": "robot",
+          "slot_id": "C003-0003",
+          "version": 2
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "C003-0004",
+          "start_s": 84.0,
+          "end_s": 94.0,
+          "time_s": 94.0,
+          "resource": "robot",
+          "slot_id": "C003-0004",
+          "version": 3
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "C003-0005",
+          "start_s": 102.0,
+          "end_s": 112.0,
+          "time_s": 112.0,
+          "resource": "robot",
+          "slot_id": "C003-0005",
+          "version": 4
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "B002-0001",
+          "start_s": 120.0,
+          "end_s": 130.0,
+          "time_s": 130.0,
+          "resource": "robot",
+          "slot_id": "B002-0001",
+          "version": 5
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "B002-0002",
+          "start_s": 138.0,
+          "end_s": 148.0,
+          "time_s": 148.0,
+          "resource": "robot",
+          "slot_id": "B002-0002",
+          "version": 6
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "B002-0003",
+          "start_s": 156.0,
+          "end_s": 166.0,
+          "time_s": 166.0,
+          "resource": "robot",
+          "slot_id": "B002-0003",
+          "version": 7
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "B002-0004",
+          "start_s": 174.0,
+          "end_s": 184.0,
+          "time_s": 184.0,
+          "resource": "robot",
+          "slot_id": "B002-0004",
+          "version": 8
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "B002-0005",
+          "start_s": 192.0,
+          "end_s": 202.0,
+          "time_s": 202.0,
+          "resource": "robot",
+          "slot_id": "B002-0005",
+          "version": 9
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "B002-0006",
+          "start_s": 210.0,
+          "end_s": 220.0,
+          "time_s": 220.0,
+          "resource": "robot",
+          "slot_id": "B002-0006",
+          "version": 10
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "B002-0007",
+          "start_s": 228.0,
+          "end_s": 238.0,
+          "time_s": 238.0,
+          "resource": "robot",
+          "slot_id": "B002-0007",
+          "version": 11
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "B002-0008",
+          "start_s": 246.0,
+          "end_s": 256.0,
+          "time_s": 256.0,
+          "resource": "robot",
+          "slot_id": "B002-0008",
+          "version": 12
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "A001-0001",
+          "start_s": 264.0,
+          "end_s": 274.0,
+          "time_s": 274.0,
+          "resource": "robot",
+          "slot_id": "A001-0001",
+          "version": 13
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "A001-0002",
+          "start_s": 282.0,
+          "end_s": 292.0,
+          "time_s": 292.0,
+          "resource": "robot",
+          "slot_id": "A001-0002",
+          "version": 14
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "A001-0003",
+          "start_s": 300.0,
+          "end_s": 310.0,
+          "time_s": 310.0,
+          "resource": "robot",
+          "slot_id": "A001-0003",
+          "version": 15
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "A001-0004",
+          "start_s": 318.0,
+          "end_s": 328.0,
+          "time_s": 328.0,
+          "resource": "robot",
+          "slot_id": "A001-0004",
+          "version": 16
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "A001-0005",
+          "start_s": 336.0,
+          "end_s": 346.0,
+          "time_s": 346.0,
+          "resource": "robot",
+          "slot_id": "A001-0005",
+          "version": 17
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "A001-0006",
+          "start_s": 354.0,
+          "end_s": 364.0,
+          "time_s": 364.0,
+          "resource": "robot",
+          "slot_id": "A001-0006",
+          "version": 18
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "A001-0008",
+          "start_s": 372.0,
+          "end_s": 382.0,
+          "time_s": 382.0,
+          "resource": "robot",
+          "slot_id": "A001-0008",
+          "version": 19
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "A001-0007",
+          "start_s": 390.0,
+          "end_s": 400.0,
+          "time_s": 400.0,
+          "resource": "robot",
+          "slot_id": "A001-0007",
+          "version": 20
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "A001-0009",
+          "start_s": 408.0,
+          "end_s": 418.0,
+          "time_s": 418.0,
+          "resource": "robot",
+          "slot_id": "A001-0009",
+          "version": 21
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "A001-0010",
+          "start_s": 426.0,
+          "end_s": 436.0,
+          "time_s": 436.0,
+          "resource": "robot",
+          "slot_id": "A001-0010",
+          "version": 22
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "A001-0011",
+          "start_s": 444.0,
+          "end_s": 454.0,
+          "time_s": 454.0,
+          "resource": "robot",
+          "slot_id": "A001-0011",
+          "version": 23
+        },
+        {
+          "type": "robot",
+          "stage": "robot",
+          "id": "A001-0012",
+          "start_s": 462.0,
+          "end_s": 472.0,
+          "time_s": 472.0,
+          "resource": "robot",
+          "slot_id": "A001-0012",
+          "version": 24
+        }
+      ],
+      "confirm": [
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "C003-0001",
+          "start_s": 40.0,
+          "end_s": 42.0,
+          "time_s": 42.0,
+          "resource": "confirm",
+          "slot_id": "C003-0001",
+          "version": 0
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "C003-0002",
+          "start_s": 58.0,
+          "end_s": 60.0,
+          "time_s": 60.0,
+          "resource": "confirm",
+          "slot_id": "C003-0002",
+          "version": 1
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "C003-0003",
+          "start_s": 76.0,
+          "end_s": 78.0,
+          "time_s": 78.0,
+          "resource": "confirm",
+          "slot_id": "C003-0003",
+          "version": 2
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "C003-0004",
+          "start_s": 94.0,
+          "end_s": 96.0,
+          "time_s": 96.0,
+          "resource": "confirm",
+          "slot_id": "C003-0004",
+          "version": 3
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "C003-0005",
+          "start_s": 112.0,
+          "end_s": 114.0,
+          "time_s": 114.0,
+          "resource": "confirm",
+          "slot_id": "C003-0005",
+          "version": 4
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "B002-0001",
+          "start_s": 130.0,
+          "end_s": 132.0,
+          "time_s": 132.0,
+          "resource": "confirm",
+          "slot_id": "B002-0001",
+          "version": 5
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "B002-0002",
+          "start_s": 148.0,
+          "end_s": 150.0,
+          "time_s": 150.0,
+          "resource": "confirm",
+          "slot_id": "B002-0002",
+          "version": 6
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "B002-0003",
+          "start_s": 166.0,
+          "end_s": 168.0,
+          "time_s": 168.0,
+          "resource": "confirm",
+          "slot_id": "B002-0003",
+          "version": 7
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "B002-0004",
+          "start_s": 184.0,
+          "end_s": 186.0,
+          "time_s": 186.0,
+          "resource": "confirm",
+          "slot_id": "B002-0004",
+          "version": 8
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "B002-0005",
+          "start_s": 202.0,
+          "end_s": 204.0,
+          "time_s": 204.0,
+          "resource": "confirm",
+          "slot_id": "B002-0005",
+          "version": 9
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "B002-0006",
+          "start_s": 220.0,
+          "end_s": 222.0,
+          "time_s": 222.0,
+          "resource": "confirm",
+          "slot_id": "B002-0006",
+          "version": 10
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "B002-0007",
+          "start_s": 238.0,
+          "end_s": 240.0,
+          "time_s": 240.0,
+          "resource": "confirm",
+          "slot_id": "B002-0007",
+          "version": 11
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "B002-0008",
+          "start_s": 256.0,
+          "end_s": 258.0,
+          "time_s": 258.0,
+          "resource": "confirm",
+          "slot_id": "B002-0008",
+          "version": 12
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "A001-0001",
+          "start_s": 274.0,
+          "end_s": 276.0,
+          "time_s": 276.0,
+          "resource": "confirm",
+          "slot_id": "A001-0001",
+          "version": 13
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "A001-0002",
+          "start_s": 292.0,
+          "end_s": 294.0,
+          "time_s": 294.0,
+          "resource": "confirm",
+          "slot_id": "A001-0002",
+          "version": 14
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "A001-0003",
+          "start_s": 310.0,
+          "end_s": 312.0,
+          "time_s": 312.0,
+          "resource": "confirm",
+          "slot_id": "A001-0003",
+          "version": 15
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "A001-0004",
+          "start_s": 328.0,
+          "end_s": 330.0,
+          "time_s": 330.0,
+          "resource": "confirm",
+          "slot_id": "A001-0004",
+          "version": 16
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "A001-0005",
+          "start_s": 346.0,
+          "end_s": 348.0,
+          "time_s": 348.0,
+          "resource": "confirm",
+          "slot_id": "A001-0005",
+          "version": 17
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "A001-0006",
+          "start_s": 364.0,
+          "end_s": 366.0,
+          "time_s": 366.0,
+          "resource": "confirm",
+          "slot_id": "A001-0006",
+          "version": 18
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "A001-0008",
+          "start_s": 382.0,
+          "end_s": 384.0,
+          "time_s": 384.0,
+          "resource": "confirm",
+          "slot_id": "A001-0008",
+          "version": 19
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "A001-0007",
+          "start_s": 400.0,
+          "end_s": 402.0,
+          "time_s": 402.0,
+          "resource": "confirm",
+          "slot_id": "A001-0007",
+          "version": 20
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "A001-0009",
+          "start_s": 418.0,
+          "end_s": 420.0,
+          "time_s": 420.0,
+          "resource": "confirm",
+          "slot_id": "A001-0009",
+          "version": 21
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "A001-0010",
+          "start_s": 436.0,
+          "end_s": 438.0,
+          "time_s": 438.0,
+          "resource": "confirm",
+          "slot_id": "A001-0010",
+          "version": 22
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "A001-0011",
+          "start_s": 454.0,
+          "end_s": 456.0,
+          "time_s": 456.0,
+          "resource": "confirm",
+          "slot_id": "A001-0011",
+          "version": 23
+        },
+        {
+          "type": "confirm",
+          "stage": "confirm",
+          "id": "A001-0012",
+          "start_s": 472.0,
+          "end_s": 474.0,
+          "time_s": 474.0,
+          "resource": "confirm",
+          "slot_id": "A001-0012",
+          "version": 24
+        }
+      ]
+    }
+  }
+}

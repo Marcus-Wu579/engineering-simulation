@@ -1,0 +1,52 @@
+{
+  "counts": {
+    "glb": 22,
+    "vehicles": 4,
+    "maps": 3,
+    "cargo": 15,
+    "wav": 8
+  },
+  "bytes": {
+    "glb": 197048300,
+    "directory": 201892478,
+    "cargo": 26068160,
+    "audio": 1186070
+  },
+  "browser": {
+    "loaded": 22,
+    "errors": [],
+    "external": []
+  },
+  "mapDrawCalls": {
+    "Warehouse_1": 49,
+    "Factory_1": 57,
+    "Ship_Port_1": 54
+  },
+  "screenshots": [
+    "work/challenge-assets/Factory_1.png",
+    "work/challenge-assets/Pallet_Big_7.png",
+    "work/challenge-assets/Pallet_Big_6.png",
+    "work/challenge-assets/Forklift_04_Game.png",
+    "work/challenge-assets/Forklift_05_Game.png",
+    "work/challenge-assets/Pallet_Big_4.png",
+    "work/challenge-assets/Pallet_Big_5.png",
+    "work/challenge-assets/Ship_Port_1.png",
+    "work/challenge-assets/Pallet_Big_1.png",
+    "work/challenge-assets/Pallet_Big_2.png",
+    "work/challenge-assets/Pallet_Big_3.png",
+    "work/challenge-assets/Pallet_6.png",
+    "work/challenge-assets/Pallet_7.png",
+    "work/challenge-assets/Pallet_5.png",
+    "work/challenge-assets/Pallet_4.png",
+    "work/challenge-assets/Pallet_1.png",
+    "work/challenge-assets/Warehouse_1-close.png",
+    "work/challenge-assets/Forklift_03_Game.png",
+    "work/challenge-assets/Forklift_02_Game.png",
+    "work/challenge-assets/Pallet_3.png",
+    "work/challenge-assets/Pallet_2.png",
+    "work/challenge-assets/Warehouse_1.png",
+    "work/challenge-assets/Pallet_8.png",
+    "work/challenge-assets/Ship_Port_1-close.png",
+    "work/challenge-assets/Factory_1-close.png"
+  ]
+}

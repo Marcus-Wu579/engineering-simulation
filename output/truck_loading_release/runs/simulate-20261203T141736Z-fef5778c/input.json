@@ -1,0 +1,116 @@
+{
+  "metadata": {
+    "case_name": "老师领料单｜整单单车装运仿真",
+    "source_kind": "教学样例 + 显式仿真假设",
+    "teacher_provided": "车厢内尺寸、额定载重、四周各30mm，以及三类物料的数量、尺寸、单重、倒置许可和顶部承重。",
+    "simulation_assumptions": {
+      "orientation": "尺寸按长、宽、高录入，原始正Z面朝上；三种货物只试水平0°/90°。B002允许倒置，但缺少抓面和侧放承压数据，首版不执行倒置与侧放。",
+      "loading": "一箱一装运单元，AGV一次运一箱；装车坐标X为纵向、Y为横向、Z向上；四周30mm按水平四壁解释，额外箱间净隙30mm。",
+      "door": "车门净宽2000、高2000mm，居中，无门槛与障碍；装载载具自重设为零。",
+      "equipment": "机器人有效抓取载荷15kg、允许货箱轴向尺寸800/600/400mm，夹具每侧额外20mm、顶部40mm；AGV载荷100kg，随行载具质量0kg。",
+      "timing": "以下六段节拍均为演示估值（秒），未经现场测量。",
+      "workflow": "默认单卸货站点，A/B/C为发料批次；本样例均使用现成包装，无组装需求。",
+      "buffer": "入口试验分别配置 0 个或 1 个实体旁路位。每次缓存移入或取出用 2 秒，等待再评估窗口 18 秒，均为仿真假设。"
+    },
+    "measured_fields": []
+  },
+  "truck": {
+    "length_mm": 4100,
+    "width_mm": 2100,
+    "height_mm": 2100,
+    "payload_kg": 2500,
+    "wall_mm": 30,
+    "gap_mm": 30,
+    "door_width_mm": 2000,
+    "door_height_mm": 2000,
+    "carrier_kg": 50,
+    "obstacles": []
+  },
+  "equipment": {
+    "grip_side_mm": 20,
+    "grip_top_mm": 40,
+    "robot_max_kg": 15,
+    "robot_max_dims_mm": [
+      800,
+      600,
+      400
+    ],
+    "agv_max_kg": 100,
+    "agv_carrier_kg": 2
+  },
+  "timing": {
+    "pick_s": 8,
+    "assemble_s": 12,
+    "agv_s": 18,
+    "handoff_s": 4,
+    "robot_s": 10,
+    "confirm_s": 2,
+    "buffer_move_s": 2,
+    "buffer_wait_s": 18
+  },
+  "materials": [
+    {
+      "sku": "A001",
+      "name": "壳体盒",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ]
+    },
+    {
+      "sku": "B002",
+      "name": "配件周转箱",
+      "dims_mm": [
+        400,
+        300,
+        150
+      ],
+      "weight_kg": 4.5,
+      "top_load_kg": 25,
+      "invertible": true,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ]
+    },
+    {
+      "sku": "C003",
+      "name": "模组包装箱",
+      "dims_mm": [
+        600,
+        400,
+        200
+      ],
+      "weight_kg": 8,
+      "top_load_kg": 40,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ]
+    }
+  ],
+  "manifest": [
+    {
+      "sku": "A001",
+      "quantity": 1,
+      "assemble": true,
+      "batch": "QA",
+      "stop": 1
+    }
+  ]
+}

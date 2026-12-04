@@ -1,0 +1,73 @@
+{
+  "repository": "https://github.com/splargdotcom/forklift",
+  "commit": "364ce55a0fe7d35284530a0ce88532246b384b0e",
+  "version": "v1.41",
+  "license": "MIT",
+  "sourceBlob": "eb83794c55c5638e71931feba7ae51ff920a67d1",
+  "sourceSha256": "471862bc5063983d4412ffa9fa016067897f1f2ace369ab7b7eaa5a05ee8a074",
+  "downloadDate": "2026-12-01",
+  "downloadMethod": "GitHub connector text snapshots; archive download timed out",
+  "includedUpstreamFiles": [
+    "index.html",
+    "README.md",
+    "LICENSE"
+  ],
+  "localChanges": [
+    "Local Three.js r128 dependency",
+    "Chinese entry and operation guide",
+    "Separate local save key",
+    "Local launch scripts",
+    "Previous MIT driving page retained as legacy.html",
+    "Teacher asset/source-level reconstruction for new Three.js challenge mode; see teacherChallenge",
+    "Compact desktop HUD and collapsible tools; scene assets, rendering, physics and rules unchanged from v0.2."
+  ],
+  "notIntegrated": [
+    "packing optimization",
+    "MuJoCo",
+    "real hardware",
+    "custom sandbox layout editor"
+  ],
+  "legacyEntry": "game/legacy.html",
+  "currentEntry": "game/index.html",
+  "teacherChallenge": {
+    "sourceArchive": "Forklift Simulator 2023.zip",
+    "sourceArchiveSha256": "ae34be80ec7372831e1c043294ada2d01f81192cf1378d29763dc7feeaded999",
+    "authorization": "用户确认作者为指导老师之一，允许团队复用素材与代码。",
+    "date": "2026-12-02",
+    "method": "Static Unity serialized mesh/material/hierarchy and MonoBehaviour/IL metadata recovery; original EXE/DLL not executed.",
+    "assets": "game/assets/teacher/challenge/asset-manifest.json",
+    "catalog": "game/data/challenge-catalog.json",
+    "sourceEvidence": "game/data/challenge-source.json",
+    "counts": {
+      "maps": 3,
+      "vehicles": 4,
+      "cargoModels": 15,
+      "audioClips": 8,
+      "originalLevels": 90,
+      "cargoTargetPairs": 537
+    },
+    "adaptation": [
+      "Three.js 0.187.0 renderer",
+      "Rapier 0.21.0 raycast vehicle and simplified cargo cuboids",
+      "New Chinese UI, mission lifecycle and one-pallet training level",
+      "Confirmed source target orientation/height and trailer checks",
+      "Two-second settled completion confirmation",
+      "Game-tuned dynamics; not exact Unity WheelCollider equivalence"
+    ]
+  },
+  "libraries": [
+    {
+      "name": "Three.js",
+      "version": "0.187.0",
+      "license": "MIT",
+      "path": "game/vendor/three-187"
+    },
+    {
+      "name": "Rapier3D compat",
+      "version": "0.21.0",
+      "license": "Apache-2.0",
+      "path": "game/vendor/rapier-0.21.0"
+    }
+  ],
+  "interfaceRevision": "0.3"
+}

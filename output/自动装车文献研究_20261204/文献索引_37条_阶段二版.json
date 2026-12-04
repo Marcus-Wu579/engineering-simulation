@@ -1,0 +1,1093 @@
+{
+  "项目": "Engineering Simulation 自动装车",
+  "整理日期": "2026-12-04",
+  "记录数": 37,
+  "核心范围": 18,
+  "精读篇数": 9,
+  "说明": "沿用阶段一编号。未确认的会议 DOI 用 null。会议和期刊扩展分别建档；链接只记录已确认来源，未列出的代码或开放全文不代表不存在。",
+  "文献": [
+    {
+      "编号": "01",
+      "出版题名": "Constraints in container loading – A state-of-the-art review",
+      "中文原题": null,
+      "作者": [
+        "A. Bortfeldt",
+        "G. Wäscher"
+      ],
+      "年份与版本": "2013",
+      "出版来源": "European Journal of Operational Research",
+      "DOI": "10.1016/j.ejor.2012.12.006",
+      "是否预印本DOI": false,
+      "主题": "几何、物理顺序与装车",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "先用约束分类核对“现场到底要求什么”。正文，公开工作论文版。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1016/j.ejor.2012.12.006",
+          "地址": "https://doi.org/10.1016/j.ejor.2012.12.006"
+        },
+        {
+          "标签": "公开稿",
+          "地址": "https://journals.ub.ovgu.de/FEMM-WPS/de/article/download/331/325"
+        }
+      ]
+    },
+    {
+      "编号": "02",
+      "出版题名": "Extreme Point-Based Heuristics for Three-Dimensional Bin Packing",
+      "中文原题": null,
+      "作者": [
+        "T. G. Crainic",
+        "G. Perboli",
+        "R. Tadei"
+      ],
+      "年份与版本": "2008",
+      "出版来源": "INFORMS Journal on Computing",
+      "DOI": "10.1287/ijoc.1070.0250",
+      "是否预印本DOI": false,
+      "主题": "几何、物理顺序与装车",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "精读",
+      "摘要与引用边界": "极点候选与剩余空间，适合作为几何基线。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1287/ijoc.1070.0250",
+          "地址": "https://doi.org/10.1287/ijoc.1070.0250"
+        },
+        {
+          "标签": "机构全文",
+          "地址": "https://www.cirrelt.ca/documentstravail/cirrelt-2007-41.pdf"
+        }
+      ]
+    },
+    {
+      "编号": "03",
+      "出版题名": "A Maximal-Space Algorithm for the Container Loading Problem",
+      "中文原题": null,
+      "作者": [
+        "F. Parreño",
+        "R. Alvarez-Valdes",
+        "J. M. Tamarit",
+        "J. F. Oliveira"
+      ],
+      "年份与版本": "2008",
+      "出版来源": "INFORMS Journal on Computing",
+      "DOI": "10.1287/ijoc.1070.0254",
+      "是否预印本DOI": false,
+      "主题": "几何、物理顺序与装车",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "用最大空闲空间表示可用体积，可对照高度图对侧向空腔的表达。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1287/ijoc.1070.0254",
+          "地址": "https://doi.org/10.1287/ijoc.1070.0254"
+        },
+        {
+          "标签": "作者稿",
+          "地址": "https://www.uv.es/sestio/TechRep/tr03-07.pdf"
+        }
+      ]
+    },
+    {
+      "编号": "04",
+      "出版题名": "Three-dimensional container loading models with cargo stability and load bearing constraints",
+      "中文原题": null,
+      "作者": [
+        "L. Junqueira",
+        "R. Morabito",
+        "D. S. Yamashita"
+      ],
+      "年份与版本": "2012",
+      "出版来源": "Computers & Operations Research",
+      "DOI": "10.1016/j.cor.2010.07.017",
+      "是否预印本DOI": false,
+      "主题": "几何、物理顺序与装车",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "摘要或公开节选",
+      "阶段二层级": "核心参照",
+      "摘要与引用边界": "用数学规划区分支撑与承载，适合构造小规模正确性对照。摘要。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1016/j.cor.2010.07.017",
+          "地址": "https://doi.org/10.1016/j.cor.2010.07.017"
+        }
+      ]
+    },
+    {
+      "编号": "05",
+      "出版题名": "A physical packing sequence algorithm for the container loading problem with static mechanical equilibrium conditions",
+      "中文原题": null,
+      "作者": [
+        "A. G. Ramos",
+        "J. F. Oliveira",
+        "M. P. Lopes"
+      ],
+      "年份与版本": "2016",
+      "出版来源": "International Transactions in Operational Research",
+      "DOI": "10.1111/itor.12124",
+      "是否预印本DOI": false,
+      "主题": "几何、物理顺序与装车",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "精读",
+      "摘要与引用边界": "从既定布局寻找逐步可装且静稳的物理顺序，直接对应装卸证书。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1111/itor.12124",
+          "地址": "https://doi.org/10.1111/itor.12124"
+        },
+        {
+          "标签": "机构全文",
+          "地址": "https://recipp.ipp.pt/server/api/core/bitstreams/1a4c810d-dcaa-4204-be55-0118c1fa916a/content"
+        }
+      ]
+    },
+    {
+      "编号": "06",
+      "出版题名": "Container loading problem based on robotic loader system: An optimization approach",
+      "中文原题": null,
+      "作者": [
+        "G. Jiao",
+        "M. Huang",
+        "Y. Song",
+        "H. Li",
+        "X. Wang"
+      ],
+      "年份与版本": "2024",
+      "出版来源": "Expert Systems with Applications",
+      "DOI": "10.1016/j.eswa.2023.121222",
+      "是否预印本DOI": false,
+      "主题": "几何、物理顺序与装车",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "摘要或公开节选",
+      "阶段二层级": "核心参照",
+      "摘要与引用边界": "拆垛、伸缩滚筒线、进车机器人共同决定托盘连续性和筑墙顺序；目标包括压缩占用车长。摘要及章节预览。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1016/j.eswa.2023.121222",
+          "地址": "https://doi.org/10.1016/j.eswa.2023.121222"
+        }
+      ]
+    },
+    {
+      "编号": "07",
+      "出版题名": "Solving a large-scale 3D packing problem with robot constraints",
+      "中文原题": null,
+      "作者": [
+        "L. Chen",
+        "S. Zhang",
+        "M. Ding",
+        "H. Chen",
+        "J. Ren",
+        "X. Yue"
+      ],
+      "年份与版本": "2026",
+      "出版来源": "Computers & Operations Research",
+      "DOI": "10.1016/j.cor.2025.107373",
+      "是否预印本DOI": false,
+      "主题": "几何、物理顺序与装车",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "摘要或公开节选",
+      "阶段二层级": "核心参照",
+      "摘要与引用边界": "列构造、机器人工作范围、末端跨入深度。在箱型少且重复度高时，提供逐件搜位以外的路线。摘要及章节预览。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1016/j.cor.2025.107373",
+          "地址": "https://doi.org/10.1016/j.cor.2025.107373"
+        }
+      ]
+    },
+    {
+      "编号": "08",
+      "出版题名": "Stable Bin Packing of Non-convex 3D Objects with a Robot Manipulator",
+      "中文原题": null,
+      "作者": [
+        "F. Wang",
+        "K. Hauser"
+      ],
+      "年份与版本": "2019",
+      "出版来源": "IEEE International Conference on Robotics and Automation",
+      "DOI": "10.1109/ICRA.2019.8794049",
+      "是否预印本DOI": false,
+      "主题": "几何、物理顺序与装车",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "精读",
+      "摘要与引用边界": "把放置、静稳与操作条件结合；也是后续乱序论文调用的离线求解器。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1109/ICRA.2019.8794049",
+          "地址": "https://doi.org/10.1109/ICRA.2019.8794049"
+        },
+        {
+          "标签": "作者稿",
+          "地址": "https://arxiv.org/pdf/1812.04093"
+        }
+      ]
+    },
+    {
+      "编号": "09",
+      "出版题名": "Robot Packing with Known Items and Nondeterministic Arrival Order",
+      "中文原题": null,
+      "作者": [
+        "F. Wang",
+        "K. Hauser"
+      ],
+      "年份与版本": "2019",
+      "出版来源": "Robotics: Science and Systems",
+      "DOI": "10.15607/RSS.2019.XV.035",
+      "是否预印本DOI": false,
+      "主题": "来货、抓取、运动与并行",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "锚点会议版；用于追踪原始问题定义。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.15607/RSS.2019.XV.035／会议全文",
+          "地址": "https://www.roboticsproceedings.org/rss15/p35.html"
+        }
+      ]
+    },
+    {
+      "编号": "10",
+      "出版题名": "Robot Packing With Known Items and Nondeterministic Arrival Order",
+      "中文原题": null,
+      "作者": [
+        "F. Wang",
+        "K. Hauser"
+      ],
+      "年份与版本": "2021 卷、2020 在线",
+      "出版来源": "IEEE Transactions on Automation Science and Engineering",
+      "DOI": "10.1109/TASE.2020.3024291",
+      "是否预印本DOI": false,
+      "主题": "来货、抓取、运动与并行",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "精读",
+      "摘要与引用边界": "锚点期刊版；依赖、排列覆盖、等价件、固定容量缓冲。其顶入抓取假设和本项目后门装入不同。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1109/TASE.2020.3024291",
+          "地址": "https://doi.org/10.1109/TASE.2020.3024291"
+        },
+        {
+          "标签": "作者全文",
+          "地址": "https://motion.cs.illinois.edu/papers/TASE2020-Wang-RobotPackingNondeterministic-preprint.pdf"
+        }
+      ]
+    },
+    {
+      "编号": "11",
+      "出版题名": "Towards Robust Product Packing with a Minimalistic End-Effector",
+      "中文原题": null,
+      "作者": [
+        "R. Shome",
+        "W. N. Tang",
+        "C. Song",
+        "C. Mitash",
+        "H. Kourtev",
+        "J. Yu",
+        "A. Boularias",
+        "K. E. Bekris"
+      ],
+      "年份与版本": "2019",
+      "出版来源": "IEEE ICRA",
+      "DOI": "10.1109/ICRA.2019.8793966",
+      "是否预印本DOI": false,
+      "主题": "来货、抓取、运动与并行",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "吸取、推挤和感知纠偏说明抓取误差会改变可执行性。正文，链接指向与会议同题的早版。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1109/ICRA.2019.8793966",
+          "地址": "https://doi.org/10.1109/ICRA.2019.8793966"
+        },
+        {
+          "标签": "作者稿 v1",
+          "地址": "https://arxiv.org/pdf/1903.00984v1"
+        }
+      ]
+    },
+    {
+      "编号": "12",
+      "出版题名": "Dynamic mosaic planning for a robotic bin-packing system based on picked part and target box monitoring",
+      "中文原题": null,
+      "作者": [
+        "A. Iriondo",
+        "E. Lazkano",
+        "A. Ansuategi",
+        "A. Fernandez",
+        "I. Maurtua"
+      ],
+      "年份与版本": "2023",
+      "出版来源": "International Journal of Advanced Manufacturing Technology",
+      "DOI": "10.1007/s00170-022-10601-9",
+      "是否预印本DOI": false,
+      "主题": "来货、抓取、运动与并行",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "精读",
+      "摘要与引用边界": "监测抓起件及目标箱实际状态后更新布局；对应“指令成功、实际落位有误”的恢复问题。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1007/s00170-022-10601-9／全文",
+          "地址": "https://link.springer.com/article/10.1007/s00170-022-10601-9"
+        }
+      ]
+    },
+    {
+      "编号": "13",
+      "出版题名": "TAP-Net: Transport-and-Pack using Reinforcement Learning",
+      "中文原题": null,
+      "作者": [
+        "R. Hu",
+        "J. Xu",
+        "B. Chen",
+        "M. Gong",
+        "H. Zhang",
+        "H. Huang"
+      ],
+      "年份与版本": "2020",
+      "出版来源": "ACM Transactions on Graphics",
+      "DOI": "10.1145/3414685.3417796",
+      "是否预印本DOI": false,
+      "主题": "来货、抓取、运动与并行",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "源端能取哪件，与目标端该放哪件相互约束；对上游可控叫料很有启发。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1145/3414685.3417796",
+          "地址": "https://doi.org/10.1145/3414685.3417796"
+        },
+        {
+          "标签": "全文",
+          "地址": "https://arxiv.org/pdf/2009.01469"
+        },
+        {
+          "标签": "代码",
+          "地址": "https://github.com/Juzhan/TAP-Net"
+        }
+      ]
+    },
+    {
+      "编号": "14",
+      "出版题名": "Learning Efficient Online 3D Bin Packing on Packing Configuration Trees",
+      "中文原题": null,
+      "作者": [
+        "H. Zhao",
+        "Y. Yu",
+        "K. Xu"
+      ],
+      "年份与版本": "2022",
+      "出版来源": "International Conference on Learning Representations",
+      "DOI": null,
+      "是否预印本DOI": false,
+      "主题": "来货、抓取、运动与并行",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "装箱配置树表达候选状态和动作；项目历史参考了其中的空间表示。正文；未核到会议 DOI。",
+      "原文与相关链接": [
+        {
+          "标签": "会议全文",
+          "地址": "https://openreview.net/pdf?id=bfuGjlCwAq"
+        },
+        {
+          "标签": "对应代码",
+          "地址": "https://github.com/alexfrom0815/Online-3D-BPP-PCT"
+        }
+      ]
+    },
+    {
+      "编号": "15",
+      "出版题名": "Effective Online 3D Bin Packing with Lookahead Parcels Using Monte Carlo Tree Search",
+      "中文原题": null,
+      "作者": [
+        "J. Fang",
+        "B. Zhou",
+        "H. Wang",
+        "X. Zhu",
+        "L. Wang"
+      ],
+      "年份与版本": "2026",
+      "出版来源": "ACM SIGKDD",
+      "DOI": "10.1145/3770854.3783946",
+      "是否预印本DOI": false,
+      "主题": "来货、抓取、运动与并行",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "有限前视加蒙特卡洛树搜索，可用于比较“预知下几件”值多少钱。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1145/3770854.3783946",
+          "地址": "https://doi.org/10.1145/3770854.3783946"
+        },
+        {
+          "标签": "作者全文",
+          "地址": "https://arxiv.org/html/2601.02649v1"
+        }
+      ]
+    },
+    {
+      "编号": "16",
+      "出版题名": "CuRobo: Parallelized Collision-Free Robot Motion Generation",
+      "中文原题": null,
+      "作者": [
+        "B. Sundaralingam",
+        "S. K. S. Hari",
+        "A. Fishman",
+        "C. Garrett",
+        "K. Van Wyk",
+        "V. Blukis",
+        "A. Millane",
+        "H. Oleynikova",
+        "A. Handa",
+        "F. Ramos",
+        "N. Ratliff",
+        "D. Fox"
+      ],
+      "年份与版本": "2023",
+      "出版来源": "IEEE ICRA",
+      "DOI": "10.1109/ICRA48891.2023.10160765",
+      "是否预印本DOI": false,
+      "主题": "来货、抓取、运动与并行",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "摘要或公开节选",
+      "阶段二层级": "核心参照",
+      "摘要与引用边界": "GPU 批量运动生成；本轮依据会议题录和作者方法页。同年含 *Minimum-Jerk* 的技术报告是另一版本。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1109/ICRA48891.2023.10160765",
+          "地址": "https://doi.org/10.1109/ICRA48891.2023.10160765"
+        },
+        {
+          "标签": "作者页",
+          "地址": "https://research.nvidia.com/publication/2023-05_curobo-parallelized-collision-free-robot-motion-generation"
+        },
+        {
+          "标签": "代码",
+          "地址": "https://github.com/NVlabs/curobo"
+        }
+      ]
+    },
+    {
+      "编号": "17",
+      "出版题名": "Differentiable GPU-Parallelized Task and Motion Planning",
+      "中文原题": null,
+      "作者": [
+        "W. Shen",
+        "C. R. Garrett",
+        "N. Kumar",
+        "A. Goyal",
+        "T. Hermans",
+        "L. P. Kaelbling",
+        "T. Lozano-Pérez",
+        "F. Ramos"
+      ],
+      "年份与版本": "2025",
+      "出版来源": "Robotics: Science and Systems",
+      "DOI": "10.15607/RSS.2025.XXI.050",
+      "是否预印本DOI": false,
+      "主题": "来货、抓取、运动与并行",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "版本对读",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "任务与运动规划（Task and Motion Planning，TAMP）同时绑定抓姿、放置和轨迹。分版：核了正式题录、作者方法页及早稿正文，正式 PDF 文本层提取受限。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.15607/RSS.2025.XXI.050／会议版",
+          "地址": "https://www.roboticsproceedings.org/rss21/p050.html"
+        },
+        {
+          "标签": "项目及代码",
+          "地址": "https://cutamp.github.io/"
+        }
+      ]
+    },
+    {
+      "编号": "18",
+      "出版题名": "Deliberate planning of 3D bin packing on packing configuration trees",
+      "中文原题": null,
+      "作者": [
+        "H. Zhao",
+        "J. Xu",
+        "K. Yu",
+        "R. Hu",
+        "C. Zhu",
+        "B. Du",
+        "K. Xu"
+      ],
+      "年份与版本": "2026 卷、2025 在线",
+      "出版来源": "International Journal of Robotics Research",
+      "DOI": "10.1177/02783649251380619",
+      "是否预印本DOI": false,
+      "主题": "来货、抓取、运动与并行",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "版本对读",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "配置树扩展到前视、缓冲等信息结构；适合与排列覆盖方法对读。分版：期刊题录及引文、公开早稿正文；早稿作者名单与正式版有差异。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1177/02783649251380619",
+          "地址": "https://doi.org/10.1177/02783649251380619"
+        },
+        {
+          "标签": "早稿全文",
+          "地址": "https://arxiv.org/html/2504.04421v1"
+        }
+      ]
+    },
+    {
+      "编号": "19",
+      "出版题名": "Dynamic stability metrics for the container loading problem",
+      "中文原题": null,
+      "作者": [
+        "A. G. Ramos",
+        "J. F. Oliveira",
+        "J. F. Gonçalves",
+        "M. P. Lopes"
+      ],
+      "年份与版本": "2015",
+      "出版来源": "Transportation Research Part C",
+      "DOI": "10.1016/j.trc.2015.09.012",
+      "是否预印本DOI": false,
+      "主题": "运输稳定、轴荷与固定",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "摘要或公开节选",
+      "阶段二层级": "核心参照",
+      "摘要与引用边界": "用运输仿真评价既有布局，区分倒落和潜在损伤；文中数据来自仿真。摘要及预览。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1016/j.trc.2015.09.012",
+          "地址": "https://doi.org/10.1016/j.trc.2015.09.012"
+        },
+        {
+          "标签": "机构记录",
+          "地址": "https://recipp.ipp.pt/entities/publication/104ca62d-c446-4337-a875-5968febf3ce1"
+        }
+      ]
+    },
+    {
+      "编号": "20",
+      "出版题名": "A Hybrid Approach for the Container Loading Problem for Enhancing the Dynamic Stability Representation",
+      "中文原题": null,
+      "作者": [
+        "A. M. Montes-Franco",
+        "J. C. Martinez-Franco",
+        "A. Tabares",
+        "D. Álvarez-Martínez"
+      ],
+      "年份与版本": "2025",
+      "出版来源": "Mathematics",
+      "DOI": "10.3390/math13050869",
+      "是否预印本DOI": false,
+      "主题": "运输稳定、轴荷与固定",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "精读",
+      "摘要与引用边界": "明列摩擦、加速度、作用时间和质心几何；适合反推企业需提供的字段。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.3390/math13050869／全文",
+          "地址": "https://www.mdpi.com/2227-7390/13/5/869"
+        },
+        {
+          "标签": "作者仓库",
+          "地址": "https://github.com/Anamontesf/CLPwithDynamicStablity"
+        }
+      ]
+    },
+    {
+      "编号": "21",
+      "出版题名": "Capacitated vehicle routing problem with sequence-based pallet loading and axle weight constraints",
+      "中文原题": null,
+      "作者": [
+        "H. Pollaris",
+        "K. Braekers",
+        "A. Caris",
+        "G. K. Janssens",
+        "S. Limbourg"
+      ],
+      "年份与版本": "2016",
+      "出版来源": "EURO Journal on Transportation and Logistics",
+      "DOI": "10.1007/s13676-014-0064-2",
+      "是否预印本DOI": false,
+      "主题": "运输稳定、轴荷与固定",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "核心参照",
+      "摘要与引用边界": "每站卸货后按力矩重算轴荷；多站场景优先读。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1007/s13676-014-0064-2",
+          "地址": "https://doi.org/10.1007/s13676-014-0064-2"
+        },
+        {
+          "标签": "机构全文入口",
+          "地址": "https://orbi.uliege.be/handle/2268/172904"
+        }
+      ]
+    },
+    {
+      "编号": "22",
+      "出版题名": "Cargo securing under multi-drop and axle weight constraints",
+      "中文原题": null,
+      "作者": [
+        "H. Çalık",
+        "M. Juwet",
+        "H. Yaman",
+        "G. Vanden Berghe"
+      ],
+      "年份与版本": "2023",
+      "出版来源": "European Journal of Operational Research",
+      "DOI": "10.1016/j.ejor.2022.08.031",
+      "是否预印本DOI": false,
+      "主题": "运输稳定、轴荷与固定",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "摘要或公开节选",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "将间隙、货物固定和轴荷一起考虑；研究尺度主要是托盘平面布局。摘要及预览。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1016/j.ejor.2022.08.031",
+          "地址": "https://doi.org/10.1016/j.ejor.2022.08.031"
+        }
+      ]
+    },
+    {
+      "编号": "23",
+      "出版题名": "Loading optimization of container semi-trailer trucks considering load stability",
+      "中文原题": "《考虑装载稳定性的集装箱半挂车配载优化》",
+      "作者": [
+        "徐翔斌",
+        "欧阳浩星",
+        "朱永明",
+        "白晓松"
+      ],
+      "年份与版本": "2026",
+      "出版来源": "《公路交通科技》",
+      "DOI": "10.3969/j.issn.1002-0268.2026.04.022",
+      "是否预印本DOI": false,
+      "主题": "运输稳定、轴荷与固定",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "国内筑墙、墙单元指派与纵向重心偏移对照。车型、轴距和固定方式需重新标定。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.3969/j.issn.1002-0268.2026.04.022／期刊",
+          "地址": "https://www.gljtkj.com/CN/abstract/article/1002-0268/10795"
+        },
+        {
+          "标签": "全文",
+          "地址": "https://www.sciengine.com/cfs/files/pdfs/view/1002-0268/4D39574493784392925427B99DEF04FD.pdf"
+        }
+      ]
+    },
+    {
+      "编号": "24",
+      "出版题名": "Rescheduling Manufacturing Systems: A Framework of Strategies, Policies, and Methods",
+      "中文原题": null,
+      "作者": [
+        "G. E. Vieira",
+        "J. W. Herrmann",
+        "E. Lin"
+      ],
+      "年份与版本": "2003",
+      "出版来源": "Journal of Scheduling",
+      "DOI": "10.1023/A:1022235519958",
+      "是否预印本DOI": false,
+      "主题": "重调度、暂存与上游",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "核心参照",
+      "摘要与引用边界": "区分何时触发、修复多少和是否重建。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1023/A:1022235519958",
+          "地址": "https://doi.org/10.1023/A:1022235519958"
+        },
+        {
+          "标签": "公开全文",
+          "地址": "https://cepac.cheme.cmu.edu/pasi2011/library/henning/ReschedulingFramework-VieiraHerrmannLin.pdf"
+        }
+      ]
+    },
+    {
+      "编号": "25",
+      "出版题名": "Rescheduling job shops under random disruptions",
+      "中文原题": null,
+      "作者": [
+        "R. J. Abumaizar",
+        "J. A. Svestka"
+      ],
+      "年份与版本": "1997",
+      "出版来源": "International Journal of Production Research",
+      "DOI": "10.1080/002075497195074",
+      "是否预印本DOI": false,
+      "主题": "重调度、暂存与上游",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "摘要或公开节选",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "比较顺延、局部修复与全重排，并考虑计划改动程度。摘要。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1080/002075497195074",
+          "地址": "https://doi.org/10.1080/002075497195074"
+        }
+      ]
+    },
+    {
+      "编号": "26",
+      "出版题名": "An Adaptive Large Neighborhood Search Heuristic for the Pickup and Delivery Problem with Time Windows",
+      "中文原题": null,
+      "作者": [
+        "S. Ropke",
+        "D. Pisinger"
+      ],
+      "年份与版本": "2006",
+      "出版来源": "Transportation Science",
+      "DOI": "10.1287/trsc.1050.0135",
+      "是否预印本DOI": false,
+      "主题": "重调度、暂存与上游",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "自适应大邻域搜索通过移除、重插和算子选择扩大修复范围；现有固定范围修复没有因此自动成为该算法。正文，作者稿。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1287/trsc.1050.0135",
+          "地址": "https://doi.org/10.1287/trsc.1050.0135"
+        },
+        {
+          "标签": "公开稿",
+          "地址": "https://citeseerx.ist.psu.edu/document?doi=6f58ca3b2e368be530341f2e72953af7fe74b2d8&repid=rep1&type=pdf"
+        }
+      ]
+    },
+    {
+      "编号": "27",
+      "出版题名": "Scheduling of truck arrivals, truck departures and shop-floor operation in a cross-dock platform, based on trucks loading plans",
+      "中文原题": null,
+      "作者": [
+        "C. Serrano",
+        "X. Delorme",
+        "A. Dolgui"
+      ],
+      "年份与版本": "2017",
+      "出版来源": "International Journal of Production Economics",
+      "DOI": "10.1016/j.ijpe.2017.09.008",
+      "是否预印本DOI": false,
+      "主题": "重调度、暂存与上游",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "摘要或公开节选",
+      "阶段二层级": "核心参照",
+      "摘要与引用边界": "工业案例把到车、再包装、有限暂存和发车联排；其三维装载计划是输入。摘要及章节预览。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1016/j.ijpe.2017.09.008",
+          "地址": "https://doi.org/10.1016/j.ijpe.2017.09.008"
+        }
+      ]
+    },
+    {
+      "编号": "28",
+      "出版题名": "Dynamics between warehouse operations and vehicle routing",
+      "中文原题": null,
+      "作者": [
+        "A. Rijal",
+        "M. Bijvank",
+        "R. de Koster"
+      ],
+      "年份与版本": "2023",
+      "出版来源": "Production and Operations Management",
+      "DOI": "10.1111/poms.14051",
+      "是否预印本DOI": false,
+      "主题": "重调度、暂存与上游",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "精读",
+      "摘要与引用边界": "暂存容量与何时释放可明确建模；其同车货齐后装载的假设须和本项目逐件流程分开。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1111/poms.14051／全文",
+          "地址": "https://journals.sagepub.com/doi/10.1111/poms.14051"
+        }
+      ]
+    },
+    {
+      "编号": "29",
+      "出版题名": "AGV Scheduling Algorithm of Intelligent Workshop Considering Limited Logistics Transportation Capacity",
+      "中文原题": "《考虑有限物流运输能力的智能车间AGV调度算法研究》",
+      "作者": [
+        "陈敏",
+        "黎展滔",
+        "陈庆新",
+        "彭乘风"
+      ],
+      "年份与版本": "2019",
+      "出版来源": "《工业工程》",
+      "DOI": "10.3969/j.issn.1007-7375.2019.04.008",
+      "是否预印本DOI": false,
+      "主题": "重调度、暂存与上游",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "单环多车运输仿真比较多种调度机制；适合借用等待、逾期指标。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.3969/j.issn.1007-7375.2019.04.008／全文",
+          "地址": "https://iej.gdut.edu.cn/cn/article/pdf/preview/10.3969/j.issn.1007-7375.2019.04.008.pdf"
+        }
+      ]
+    },
+    {
+      "编号": "30",
+      "出版题名": "Research on Flexible Job Shop Scheduling Problems Considering Limited AGV Transportation Resources",
+      "中文原题": "《考虑有限AGV运输资源的柔性作业车间调度研究》",
+      "作者": [
+        "张国辉",
+        "蔡翌豪",
+        "李志霄",
+        "郭胜会",
+        "张海军"
+      ],
+      "年份与版本": "2025",
+      "出版来源": "《中国机械工程》",
+      "DOI": "10.3969/j.issn.1004-132X.2025.08.016",
+      "是否预印本DOI": false,
+      "主题": "重调度、暂存与上游",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "摘要或公开节选",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "把运输和工序共同排程；现场确认存在多设备争用后再考虑其复杂度。摘要及公开图表。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.3969/j.issn.1004-132X.2025.08.016／期刊",
+          "地址": "https://www.cmemo.org.cn/CN/10.3969/j.issn.1004-132X.2025.08.016"
+        }
+      ]
+    },
+    {
+      "编号": "31",
+      "出版题名": "Verification and validation of simulation models",
+      "中文原题": null,
+      "作者": [
+        "R. G. Sargent"
+      ],
+      "年份与版本": "2013",
+      "出版来源": "Journal of Simulation",
+      "DOI": "10.1057/jos.2012.20",
+      "是否预印本DOI": false,
+      "主题": "基准、增量、鲁棒性与接口",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "核心参照",
+      "摘要与引用边界": "区分程序是否按模型工作、模型是否代表现场，以及输入数据是否可信。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1057/jos.2012.20",
+          "地址": "https://doi.org/10.1057/jos.2012.20"
+        },
+        {
+          "标签": "公开全文",
+          "地址": "https://ics-websites.science.uu.nl/docs/vakken/msosi/VerificationValidationSargent.pdf"
+        }
+      ]
+    },
+    {
+      "编号": "32",
+      "出版题名": "BED-BPP: Benchmarking dataset for robotic bin packing problems",
+      "中文原题": null,
+      "作者": [
+        "F. Kagerer",
+        "M. Beinhofer",
+        "S. Stricker",
+        "A. Nüchter"
+      ],
+      "年份与版本": "2023",
+      "出版来源": "International Journal of Robotics Research",
+      "DOI": "10.1177/02783649231193048",
+      "是否预印本DOI": false,
+      "主题": "基准、增量、鲁棒性与接口",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "作者数据含 10,003 张订单，可扩展尺寸与订单分布测试；车门、设备和运输约束需要另配。正文及作者数据说明。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1177/02783649231193048",
+          "地址": "https://doi.org/10.1177/02783649231193048"
+        },
+        {
+          "标签": "数据及全文入口",
+          "地址": "https://floriankagerer.github.io/dataset/"
+        },
+        {
+          "标签": "评测环境",
+          "地址": "https://github.com/floriankagerer/bed-bpp-env"
+        }
+      ]
+    },
+    {
+      "编号": "33",
+      "出版题名": "RoboBPP: Benchmarking Robotic Online Bin Packing with Physics-based Simulation",
+      "中文原题": null,
+      "作者": [
+        "Z. Wang",
+        "H. Zhao",
+        "J. Xu",
+        "S. Zhang",
+        "R. Hu",
+        "C. Zhu",
+        "Z. Zeng",
+        "W. Zhu",
+        "Z. Xiong",
+        "H. Yu",
+        "K. Xu"
+      ],
+      "年份与版本": "2025 预印、2026 作者公布获接收",
+      "出版来源": "International Journal of Robotics Research",
+      "DOI": "10.48550/arXiv.2512.04415",
+      "是否预印本DOI": true,
+      "主题": "基准、增量、鲁棒性与接口",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "期刊接收信息与预印正文",
+      "阶段二层级": "精读",
+      "摘要与引用边界": "几何、物理、机器人执行分层评价，适合构造比赛演示的证据层次。正文为公开 v4；下列 DOI 属于预印本。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.48550/arXiv.2512.04415／全文",
+          "地址": "https://arxiv.org/html/2512.04415v4"
+        },
+        {
+          "标签": "接收与项目说明",
+          "地址": "https://robot-bin-packing-benchmark.github.io/"
+        },
+        {
+          "标签": "代码",
+          "地址": "https://github.com/zhoufeng9/RoboBPP"
+        }
+      ]
+    },
+    {
+      "编号": "34",
+      "出版题名": "Lifelong Planning A*",
+      "中文原题": null,
+      "作者": [
+        "S. Koenig",
+        "M. Likhachev",
+        "D. Furcy"
+      ],
+      "年份与版本": "2004",
+      "出版来源": "Artificial Intelligence",
+      "DOI": "10.1016/j.artint.2003.12.001",
+      "是否预印本DOI": false,
+      "主题": "基准、增量、鲁棒性与接口",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "摘要或公开节选",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "提供严格的增量计算参照：图局部变化时复用先前搜索树。可迁移的是依赖与失效思路，论文求解的是最短路。摘要及原文页。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1016/j.artint.2003.12.001",
+          "地址": "https://doi.org/10.1016/j.artint.2003.12.001"
+        }
+      ]
+    },
+    {
+      "编号": "35",
+      "出版题名": "Requirements for the automated loading and unloading of autonomous trucks: an interoperability perspective",
+      "中文原题": null,
+      "作者": [
+        "N. Thylén",
+        "J. Flodén",
+        "M. I. Johansson",
+        "R. Hanson"
+      ],
+      "年份与版本": "2025 卷",
+      "出版来源": "International Journal of Physical Distribution & Logistics Management",
+      "DOI": "10.1108/IJPDLM-02-2024-0092",
+      "是否预印本DOI": false,
+      "主题": "基准、增量、鲁棒性与接口",
+      "阶段一阅读优先级": "A",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "对接、状态交换、放行与参与方责任会影响可执行性。适合用于企业访谈。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1108/IJPDLM-02-2024-0092",
+          "地址": "https://doi.org/10.1108/IJPDLM-02-2024-0092"
+        },
+        {
+          "标签": "机构全文",
+          "地址": "https://research.chalmers.se/publication/545006/file/545006_Fulltext.pdf"
+        }
+      ]
+    },
+    {
+      "编号": "36",
+      "出版题名": "The Price of Robustness",
+      "中文原题": null,
+      "作者": [
+        "D. Bertsimas",
+        "M. Sim"
+      ],
+      "年份与版本": "2004",
+      "出版来源": "Operations Research",
+      "DOI": "10.1287/opre.1030.0065",
+      "是否预印本DOI": false,
+      "主题": "基准、增量、鲁棒性与接口",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "背景",
+      "摘要与引用边界": "用不确定性预算调节保守程度。适用于可标定范围的参数；随机打乱几条来货轨迹本身不足以形成鲁棒优化模型。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1287/opre.1030.0065",
+          "地址": "https://doi.org/10.1287/opre.1030.0065"
+        },
+        {
+          "标签": "作者全文",
+          "地址": "https://web.mit.edu/~dbertsim/www/papers/melvyn/The-Price-Of-Robustness-OR52.pdf"
+        }
+      ]
+    },
+    {
+      "编号": "37",
+      "出版题名": "Balancing picking and outbound loading efficiency in an SBS/RS through a digital twin",
+      "中文原题": null,
+      "作者": [
+        "E. Guerrazzi",
+        "V. Mininno",
+        "D. Aloini"
+      ],
+      "年份与版本": "2024 在线",
+      "出版来源": "Flexible Services and Manufacturing Journal",
+      "DOI": "10.1007/s10696-024-09554-w",
+      "是否预印本DOI": false,
+      "主题": "基准、增量、鲁棒性与接口",
+      "阶段一阅读优先级": "B",
+      "阶段一证据层级": "公开正文或作者稿",
+      "阶段二层级": "精读",
+      "摘要与引用边界": "用现场设备运动学、布局和订单建立仿真，比较拣选效率与出库表现；能帮助界定数字孪生需要哪些测量数据。正文。",
+      "原文与相关链接": [
+        {
+          "标签": "DOI 10.1007/s10696-024-09554-w／全文",
+          "地址": "https://link.springer.com/article/10.1007/s10696-024-09554-w"
+        }
+      ]
+    }
+  ]
+}

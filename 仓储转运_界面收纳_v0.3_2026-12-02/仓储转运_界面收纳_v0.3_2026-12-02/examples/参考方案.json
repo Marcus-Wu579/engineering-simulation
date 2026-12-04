@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "packing-plan/1",
+  "layout": "open-floor/1",
+  "caseId": "open-42-12-2.4x2.4x3",
+  "stateVersion": 0,
+  "planId": "open-42-12-2.4x2.4x3-reference-greedy",
+  "source": "reference-greedy",
+  "placements": [
+    {
+      "boxId": "BOX-002",
+      "position": {
+        "x": -0.6,
+        "y": 0,
+        "z": -0.8
+      },
+      "rotationY": 0
+    },
+    {
+      "boxId": "BOX-004",
+      "position": {
+        "x": -0.6,
+        "y": 0,
+        "z": 0
+      },
+      "rotationY": 0
+    },
+    {
+      "boxId": "BOX-006",
+      "position": {
+        "x": -0.6,
+        "y": 0,
+        "z": 0.8
+      },
+      "rotationY": 0
+    },
+    {
+      "boxId": "BOX-008",
+      "position": {
+        "x": 0.4,
+        "y": 0,
+        "z": -0.6
+      },
+      "rotationY": 90
+    },
+    {
+      "boxId": "BOX-009",
+      "position": {
+        "x": 0.3,
+        "y": 0,
+        "z": 0.7
+      },
+      "rotationY": 90
+    },
+    {
+      "boxId": "BOX-010",
+      "position": {
+        "x": 0.9,
+        "y": 0,
+        "z": 0.7
+      },
+      "rotationY": 90
+    },
+    {
+      "boxId": "BOX-011",
+      "position": {
+        "x": 0.7,
+        "y": 0.5,
+        "z": 0.9
+      },
+      "rotationY": 0
+    },
+    {
+      "boxId": "BOX-001",
+      "position": {
+        "x": -0.8,
+        "y": 0.6,
+        "z": -0.9
+      },
+      "rotationY": 0
+    },
+    {
+      "boxId": "BOX-005",
+      "position": {
+        "x": -0.8,
+        "y": 0.6,
+        "z": 0.9
+      },
+      "rotationY": 0
+    },
+    {
+      "boxId": "BOX-007",
+      "position": {
+        "x": -0.8,
+        "y": 0.6,
+        "z": -0.1
+      },
+      "rotationY": 0
+    },
+    {
+      "boxId": "BOX-012",
+      "position": {
+        "x": 0.4,
+        "y": 0.6,
+        "z": -0.9
+      },
+      "rotationY": 0
+    },
+    {
+      "boxId": "BOX-003",
+      "position": {
+        "x": 0.3,
+        "y": 0.6,
+        "z": -0.3
+      },
+      "rotationY": 0
+    }
+  ],
+  "unplaced": []
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "packing-plan/1",
+  "caseId": "demo-tight-10-42",
+  "stateVersion": 0,
+  "planId": "example-tight-workspace-10-42",
+  "source": "fixed-demo",
+  "placements": [
+    {
+      "boxId": "IN-001",
+      "position": {
+        "x": -1.0315,
+        "y": 1.5,
+        "z": -0.639
+      },
+      "rotationY": 0,
+      "supportRatio": 1.0,
+      "supports": [
+        "EX-025"
+      ],
+      "motion": {
+        "carryBottom": 1.68
+      }
+    },
+    {
+      "boxId": "IN-002",
+      "position": {
+        "x": -1.0315,
+        "y": 1.5,
+        "z": -0.317
+      },
+      "rotationY": 0,
+      "supportRatio": 1.0,
+      "supports": [
+        "EX-025"
+      ],
+      "motion": {
+        "carryBottom": 1.86
+      }
+    },
+    {
+      "boxId": "IN-004",
+      "position": {
+        "x": -0.6945,
+        "y": 1.5,
+        "z": -0.639
+      },
+      "rotationY": 0,
+      "supportRatio": 1.0,
+      "supports": [
+        "EX-025"
+      ],
+      "motion": {
+        "carryBottom": 1.86
+      }
+    },
+    {
+      "boxId": "IN-006",
+      "position": {
+        "x": -1.0315,
+        "y": 1.5,
+        "z": 0.005
+      },
+      "rotationY": 0,
+      "supportRatio": 1.0,
+      "supports": [
+        "EX-025",
+        "EX-026"
+      ],
+      "motion": {
+        "carryBottom": 1.86
+      }
+    },
+    {
+      "boxId": "IN-008",
+      "position": {
+        "x": -0.6945,
+        "y": 1.5,
+        "z": -0.317
+      },
+      "rotationY": 0,
+      "supportRatio": 1.0,
+      "supports": [
+        "EX-025"
+      ],
+      "motion": {
+        "carryBottom": 1.86
+      }
+    }
+  ],
+  "unplaced": [
+    {
+      "boxId": "IN-003",
+      "reason": "已搜索的候选位受现有箱体或堆高限制。"
+    },
+    {
+      "boxId": "IN-005",
+      "reason": "已搜索的候选位受现有箱体或堆高限制。"
+    },
+    {
+      "boxId": "IN-007",
+      "reason": "已搜索的候选位受现有箱体或堆高限制。"
+    },
+    {
+      "boxId": "IN-009",
+      "reason": "已搜索的候选位受现有箱体或堆高限制。"
+    },
+    {
+      "boxId": "IN-010",
+      "reason": "已搜索的候选位受现有箱体或堆高限制。"
+    }
+  ],
+  "motionProfile": "local-demo-arm/1"
+}

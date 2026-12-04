@@ -1,0 +1,654 @@
+{
+  "schemaVersion": "packing-case/1",
+  "caseId": "demo-tight-10-42",
+  "source": "synthetic-demo",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "up": "Y"
+  },
+  "stackArea": {
+    "x": 4.1,
+    "z": 1.2,
+    "length": 6.2,
+    "width": 1.6,
+    "maxHeight": 1.8
+  },
+  "generation": {
+    "count": 10,
+    "seed": 42,
+    "boxModels": [
+      "DHL Box 4",
+      "DHL Box 5",
+      "DHL Box 6"
+    ]
+  },
+  "actualState": {
+    "version": 0,
+    "boxes": [
+      {
+        "id": "TA-0--2.34--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -2.34,
+          "y": 0,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-0--2.34-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -2.34,
+          "y": 0,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-0--0.78--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.78,
+          "y": 0,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-0--0.78-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.78,
+          "y": 0,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-0-0.78--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.78,
+          "y": 0,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-0-0.78-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.78,
+          "y": 0,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-0-2.34--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 2.34,
+          "y": 0,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-0-2.34-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 2.34,
+          "y": 0,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-1--2.34--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -2.34,
+          "y": 0.39,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-1--2.34-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -2.34,
+          "y": 0.39,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-1--0.78--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.78,
+          "y": 0.39,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-1--0.78-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.78,
+          "y": 0.39,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-1-0.78--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.78,
+          "y": 0.39,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-1-0.78-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.78,
+          "y": 0.39,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-1-2.34--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 2.34,
+          "y": 0.39,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-1-2.34-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 2.34,
+          "y": 0.39,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-2--2.34--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -2.34,
+          "y": 0.78,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-2--2.34-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -2.34,
+          "y": 0.78,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-2--0.78--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.78,
+          "y": 0.78,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-2--0.78-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.78,
+          "y": 0.78,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-2-0.78--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.78,
+          "y": 0.78,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-2-0.78-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.78,
+          "y": 0.78,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-2-2.34--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 2.34,
+          "y": 0.78,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-2-2.34-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 2.34,
+          "y": 0.78,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-3--2.34--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -2.34,
+          "y": 1.17,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-3--2.34-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -2.34,
+          "y": 1.17,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-3--0.78--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.78,
+          "y": 1.17,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-3--0.78-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.78,
+          "y": 1.17,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-3-0.78--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.78,
+          "y": 1.17,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-3-0.78-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.78,
+          "y": 1.17,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-3-2.34--0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 2.34,
+          "y": 1.17,
+          "z": -0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      },
+      {
+        "id": "TA-3-2.34-0.4",
+        "length": 1.52,
+        "width": 0.8,
+        "height": 0.39,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 2.34,
+          "y": 1.17,
+          "z": 0.4
+        },
+        "source": "synthetic-demo",
+        "zoneId": "A"
+      }
+    ]
+  },
+  "incomingBoxes": [
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-001",
+      "weight": 2.62,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 外尺寸 · 模拟质量",
+      "outlet": "A"
+    },
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-002",
+      "weight": 3.46,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 外尺寸 · 模拟质量",
+      "outlet": "B"
+    },
+    {
+      "model": "DHL Box 5",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.345,
+      "id": "IN-003",
+      "weight": 5.09,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 外尺寸 · 模拟质量",
+      "outlet": "C"
+    },
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-004",
+      "weight": 3.22,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 外尺寸 · 模拟质量",
+      "outlet": "A"
+    },
+    {
+      "model": "DHL Box 5",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.345,
+      "id": "IN-005",
+      "weight": 5.73,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 外尺寸 · 模拟质量",
+      "outlet": "B"
+    },
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-006",
+      "weight": 3.69,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 外尺寸 · 模拟质量",
+      "outlet": "C"
+    },
+    {
+      "model": "DHL Box 5",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.345,
+      "id": "IN-007",
+      "weight": 3.41,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 外尺寸 · 模拟质量",
+      "outlet": "A"
+    },
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-008",
+      "weight": 3.63,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 外尺寸 · 模拟质量",
+      "outlet": "B"
+    },
+    {
+      "model": "DHL Box 6",
+      "length": 0.417,
+      "width": 0.359,
+      "height": 0.369,
+      "id": "IN-009",
+      "weight": 8.29,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 外尺寸 · 模拟质量",
+      "outlet": "C"
+    },
+    {
+      "model": "DHL Box 6",
+      "length": 0.417,
+      "width": 0.359,
+      "height": 0.369,
+      "id": "IN-010",
+      "weight": 9.67,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 外尺寸 · 模拟质量",
+      "outlet": "A"
+    }
+  ],
+  "layout": "rail-rows/3"
+}

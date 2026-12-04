@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-24",
+  "scope": "第一项任务 场景资料与交互准备",
+  "automatedTests": {
+    "total": 11,
+    "passed": 11,
+    "handoffTests": 4,
+    "legacyTests": 7
+  },
+  "build": "passed; shared Three.js chunk size advisory only",
+  "browserRecord": "交互浏览器检查记录.json",
+  "documentReview": "2 pages rendered and visually inspected",
+  "excluded": [
+    "已否决花园视觉稿",
+    "node_modules",
+    "历史Unity参考FBX"
+  ],
+  "remaining": [
+    "真实场地数据",
+    "实例质量及抗压",
+    "设备集成与可达性",
+    "算法与MuJoCo联调"
+  ]
+}

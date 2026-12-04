@@ -1,0 +1,23 @@
+{
+  "checks": [
+    "老师原场景选关与30关目录",
+    "三章节共90关可选择",
+    "四款老师原车辆可选择",
+    "远距离不能吸取货物",
+    "实际驾驶插叉并举升原托盘货物",
+    "暂停冻结计时并可继续",
+    "暂停打开帮助后恢复暂停菜单",
+    "实际运输、降低、释放、承托并完整结算教学关",
+    "原仓库关卡正确出生、货物和高位货位载入",
+    "原关驾驶与存档恢复",
+    "单次复位仅计一次记录",
+    "工厂原地图物理与任务载入",
+    "港口原地图物理与任务载入",
+    "窄屏选关与导航无横向溢出",
+    "开放叠放模式及放箱未受破坏",
+    "零页面异常、零外网请求"
+  ],
+  "errors": [],
+  "external": [],
+  "method": "Shipped controls and keyboard only; no game-state hooks or injected placements. Representative tutorial completed; original90 levels statically verified, not all played through."
+}

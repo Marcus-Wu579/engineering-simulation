@@ -1,0 +1,207 @@
+{
+  "schemaVersion": "packing-case/1",
+  "caseId": "demo-invalid-10-42",
+  "source": "synthetic-demo",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "up": "Y"
+  },
+  "stackArea": {
+    "x": 5,
+    "z": 1.2,
+    "length": 2.4,
+    "width": 1.6,
+    "maxHeight": 1.8,
+    "source": "design-assumption"
+  },
+  "generation": {
+    "count": 10,
+    "seed": 42,
+    "boxModels": [
+      "DHL Box 4",
+      "DHL Box 5",
+      "DHL Box 6"
+    ]
+  },
+  "actualState": {
+    "version": 0,
+    "boxes": [
+      {
+        "length": 0.55,
+        "width": 0.38,
+        "height": 0.26,
+        "weight": null,
+        "rotationY": 0,
+        "source": "synthetic-demo",
+        "id": "EX-001",
+        "position": {
+          "x": -0.79,
+          "y": 0,
+          "z": -0.43
+        }
+      },
+      {
+        "length": 0.55,
+        "width": 0.38,
+        "height": 0.26,
+        "weight": null,
+        "rotationY": 0,
+        "source": "synthetic-demo",
+        "id": "EX-002",
+        "position": {
+          "x": -0.79,
+          "y": 0,
+          "z": -0.43
+        }
+      },
+      {
+        "length": 0.55,
+        "width": 0.38,
+        "height": 0.26,
+        "weight": null,
+        "rotationY": 0,
+        "source": "synthetic-demo",
+        "id": "EX-003",
+        "position": {
+          "x": -0.79,
+          "y": 0.26,
+          "z": -0.43
+        }
+      }
+    ]
+  },
+  "incomingBoxes": [
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-001",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-002",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 5",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.345,
+      "id": "IN-003",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-004",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 5",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.345,
+      "id": "IN-005",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-006",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 5",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.345,
+      "id": "IN-007",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-008",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 6",
+      "length": 0.417,
+      "width": 0.359,
+      "height": 0.369,
+      "id": "IN-009",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 6",
+      "length": 0.417,
+      "width": 0.359,
+      "height": 0.369,
+      "id": "IN-010",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    }
+  ],
+  "motionProfile": "local-demo-arm/1"
+}

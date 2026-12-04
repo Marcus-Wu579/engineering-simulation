@@ -1,0 +1,13 @@
+{
+  "purpose": "interface-draft-not-an-executed-event",
+  "eventType": null,
+  "eventId": null,
+  "stateVersion": null,
+  "timestamp": null,
+  "source": null,
+  "boxId": null,
+  "confirmedPose": null,
+  "inTransit": null,
+  "planId": null,
+  "validationStatus": "unagreed"
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "repo": "Unity-Technologies/Robotics-Warehouse",
+    "commit": "4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f",
+    "path": "LICENSE",
+    "url": "https://raw.githubusercontent.com/Unity-Technologies/Robotics-Warehouse/4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f/LICENSE",
+    "sha256": "357cbf08e6a3e41ca989d52a34fca5eff29f50bfd2d16c589263b530d7dde5d1",
+    "bytes": 10762
+  },
+  {
+    "repo": "Unity-Technologies/Robotics-Warehouse",
+    "commit": "4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f",
+    "path": "README.md",
+    "url": "https://raw.githubusercontent.com/Unity-Technologies/Robotics-Warehouse/4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f/README.md",
+    "sha256": "95bdd5b5ec5473f0ed6c17ac83477cfa3f87f6c72f10d59db38759833f0f878e",
+    "bytes": 1819
+  },
+  {
+    "repo": "Unity-Technologies/Robotics-Warehouse",
+    "commit": "4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f",
+    "path": "com.unity.robotics.warehouse.hdrp/Meshes/ShelvingRackA.fbx",
+    "url": "https://raw.githubusercontent.com/Unity-Technologies/Robotics-Warehouse/4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f/com.unity.robotics.warehouse.hdrp/Meshes/ShelvingRackA.fbx",
+    "sha256": "a7d3711623860974754d4a25e96f53eaac454dce216a2b74c34c926e880c5241",
+    "bytes": 405088
+  },
+  {
+    "repo": "Unity-Technologies/Robotics-Warehouse",
+    "commit": "4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f",
+    "path": "com.unity.robotics.warehouse.hdrp/Meshes/Warehouse.fbx",
+    "url": "https://raw.githubusercontent.com/Unity-Technologies/Robotics-Warehouse/4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f/com.unity.robotics.warehouse.hdrp/Meshes/Warehouse.fbx",
+    "sha256": "b7ec262e8f30f5eb3951e00e8d3aecb77cf4406a2cdb5608ea594a56fe77baae",
+    "bytes": 2098544
+  }
+]

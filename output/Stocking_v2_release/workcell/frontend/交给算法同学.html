@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>补垛执行台交接</title>
+<style>
+  :root{font:16px/1.7 "Microsoft YaHei",system-ui,sans-serif;color:#18352e;background:#f1f5f2}
+  body{max-width:860px;margin:36px auto;padding:0 20px}
+  h1{font-size:28px;line-height:1.25;margin:0 0 12px}h2{font-size:18px;margin:0 0 8px}
+  p,ol,ul{margin:0 0 10px}section{background:#fff;border:1px solid #d3e0d8;border-radius:10px;padding:18px 20px;margin:14px 0}
+  a{color:#126254;text-underline-offset:3px}code{overflow-wrap:anywhere;background:#e9f1ed;padding:2px 4px;border-radius:4px;font-size:.86em}
+  .links{display:flex;flex-wrap:wrap;gap:8px 19px}summary{cursor:pointer;color:#126254}
+</style>
+<main>
+  <h1>补垛执行台交接</h1>
+  <p>执行台已接入本地几何基线，可从卸货演示到落位。用下面这对 JSON 可复现固定样例，也可以点击「生成算法方案」获取本次计算结果。</p>
+  <p class="links"><a href="./execution.html" id="workbench">打开补垛执行台</a>
+    <a data-example="case.json" href="./integration/case.json">示例工况 JSON</a>
+    <a data-example="plan.json" href="./integration/plan.json">示例方案 JSON</a></p>
+  <section>
+    <h2>张馨予负责算位置和校验</h2>
+    <p>读当前旧垛和本批来料。旧箱先按已有位置占位。给出每件新箱的目标位置、朝向、支撑比例和承托来源，放不下的单独说明原因。放置列表按执行顺序给出。</p>
+    <p>当前基线复用了 Stocking 的底部支撑计算，新增已有货垛、水平朝向和未放置原因。团队的正式求解器可替换基线。网页用米、Y 向上，算法内部坐标有显式转换。</p>
+  </section>
+  <section>
+    <h2>吴秋澄负责传数据和对版本</h2>
+    <p>把 <code>packing-case/1</code> 交给求解器，把 <code>packing-plan/1</code> 返回前端。当前打包服务用 <code>POST /api/solve</code>，本机地址 <code>启动窗口打印的本机地址 + /api/solve</code>，请求为 JSON。成功返回方案，无效工况返回 HTTP 422 和 <code>{ "error": "具体原因" }</code>。仍支持文件导入导出。返回方案要带当前工况 ID 和状态版本。</p>
+    <p>「生成算法方案」完成求解并显示结果。「播放全流程」演示从进料到码放，支持暂停、进度回看和取消。浏览器在箱底接触支撑面后更新仿真垛态。「导入与导出 JSON」内的「模拟箱高修正」保留已落位箱，按照修正后的尺寸重算剩余箱。实机落位确认与在途状态同步仍待接入。</p>
+  </section>
+  <section>
+    <h2>先用同一组数据对接</h2>
+    <ol>
+      <li>导入示例工况，再导入同版本的示例方案。</li>
+      <li>点「单步放一件」。旧箱坐标保持原位。限高样例里，能放的箱子按方案落位，可输送的未放置箱经一条短支线到复核台。含台面最多 4 箱，复核后逐件送入旁边的周转笼，腾位后继续放行。</li>
+      <li>落位后导出状态，检查已放箱进入旧垛，版本加一，剩余来料如实保留。再点「模拟箱高修正」，核对已放箱保留、新方案版本增加。正式算法接替 <code>solver.py</code>的 <code>solve_case(data)</code>，保持响应协议即可。</li>
+    </ol>
+    <details id="contract" open><summary>字段和坐标</summary>
+      <p>工况含 <code>caseId</code>、<code>stackArea</code>、<code>actualState.version</code>、已有箱 <code>actualState.boxes</code> 和 <code>incomingBoxes</code>。方案含 <code>caseId</code>、<code>stateVersion</code>、<code>planId</code>、<code>source</code>、<code>placements</code> 与 <code>unplaced</code>。</p>
+      <p>本版添加 <code>layout: rail-rows/3</code>。来料以 <code>outlet</code> 指定 A、B、C，旧箱和放置项以 <code>zoneId</code> 指定 A、B、C。位置是所属列的局部箱底中心，Y 从托盘顶面起算。同支线放置顺序须符合 FIFO。X 长、Z 宽、Y 高，长度单位米，重量千克。水平朝向用度，首版支持 0° 和 90°。承托来源用箱号，托盘面用 <code>floor</code>。每列垛区为 6.2 × 1.6 m，四块托盘的尺寸和中心见 <code>workcell-motion.json</code>。箱底不得跨缝，含托盘限高 1.8 m。旧工况按托盘规则校验，旧方案需重算。</p>
+    </details>
+  </section>
+  <p>现有基线检查垛位边界、箱体重叠、支撑与示意侧夹轨迹。三支线模式返回 <code>motionProfile: rail-rows/3</code>。真实关节限位、夹紧力、承压和整垛动力学需另行验证。</p>
+</main>
+<script>
+  if (location.protocol === 'file:' && !location.pathname.includes('/dist/')) {
+    document.querySelectorAll('[data-example]').forEach(link => {
+      link.href = './public/integration/' + link.dataset.example;
+    });
+    const app = document.querySelector('#workbench');
+    app.removeAttribute('href');
+    app.textContent = '双击 01_可运行程序中的启动脚本打开执行台';
+  }
+</script>
+</html>
+
+
+

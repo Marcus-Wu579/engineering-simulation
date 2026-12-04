@@ -1,0 +1,45 @@
+{
+  "shoulder": {
+    "x": 5,
+    "y": 0.58,
+    "z": 0
+  },
+  "links": [
+    1.16,
+    1.12
+  ],
+  "minWristDistance": 0.24,
+  "reserve": 0.035,
+  "toolHeight": 0.12,
+  "handoff": {
+    "x": 4.05,
+    "z": -0.28,
+    "deckHeight": 0.3
+  },
+  "ready": { "x": 4.05, "y": 1.42, "z": -0.28, "rotationY": 0 },
+  "clamp": {
+    "restGap": 0.34,
+    "openExtra": 0.032,
+    "jawThickness": 0.016,
+    "jawLength": 0.12,
+    "jawDrop": 0.09
+  },
+  "transport": {
+    "length": [0.24, 0.60],
+    "width": [0.17, 0.43],
+    "height": [0.12, 0.54]
+  },
+  "liftClearance": 0.18,
+  "railRows": {
+    "lanes": [{"id":"A","z":-4.7},{"id":"B","z":0},{"id":"C","z":4.7}],
+    "stops": [2.2,6]
+  },
+  "flowRows": {
+    "lanes": [{"id":"A","z":-4.7},{"id":"B","z":0},{"id":"C","z":4.7}],
+    "area": {"x":4.1,"z":1.2,"length":6.2,"width":1.6,"maxHeight":1.8},
+    "pallet": {"height": 0.14, "length": 1.52, "centers": [-2.34, -0.78, 0.78, 2.34]},
+    "dockZ": -1.12,
+    "toolOffsetX": 0.30,
+    "fold": {"x":5,"y":1.18,"z":-1.35,"rotationY":0}
+  }
+}

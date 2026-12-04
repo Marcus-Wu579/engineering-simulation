@@ -1,0 +1,1 @@
+当前交付入口为handoff.html。VS Code打开本文件夹，在终端按package-lock安装依赖并运行npm run dev，访问终端地址下的/handoff.html。根index.html、旧启动场景.command及早期文档保留历史演示，不作为本轮企业参数依据。

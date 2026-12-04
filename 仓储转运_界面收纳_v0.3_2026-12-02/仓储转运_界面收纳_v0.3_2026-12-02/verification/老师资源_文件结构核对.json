@@ -1,0 +1,217 @@
+{
+  "assets": [
+    {
+      "file": "Factory_1.glb",
+      "bytes": 63428388,
+      "sha256": "2542ffc14e0a0d49d656966f66fb14b5a04cbedc50751fefe6eb857d9edb1e78",
+      "accessors": 220,
+      "meshes": 55
+    },
+    {
+      "file": "Forklift_02_Game.glb",
+      "bytes": 1393068,
+      "sha256": "0cd7821491d55041c717cebd0b470cb4c800845370296bba2a52fe2cf489cedf",
+      "accessors": 70,
+      "meshes": 15
+    },
+    {
+      "file": "Forklift_03_Game.glb",
+      "bytes": 1518372,
+      "sha256": "dfe9c1ee2fa60797225e4c9f50bb87d302d21da83ceb854bf7469316fba88f9a",
+      "accessors": 72,
+      "meshes": 16
+    },
+    {
+      "file": "Forklift_04_Game.glb",
+      "bytes": 1796196,
+      "sha256": "2a32b9050565ca139e939ad52f986e1fcfc5069ec78555bde87f119984907797",
+      "accessors": 76,
+      "meshes": 16
+    },
+    {
+      "file": "Forklift_05_Game.glb",
+      "bytes": 2081036,
+      "sha256": "82bcc0268b06b01b638a55bb694827cf176bcf66cf9976c3b6933e6956377241",
+      "accessors": 75,
+      "meshes": 16
+    },
+    {
+      "file": "Pallet_1.glb",
+      "bytes": 1581928,
+      "sha256": "d96268de12afa172e6df67187713d3396a65260604e7b62cfb800f2b33a69843",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Pallet_2.glb",
+      "bytes": 1329120,
+      "sha256": "e26a8d5508df269cadd634c1a004fb7704f58f9bab53fb5115f4ad2df248c5aa",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Pallet_3.glb",
+      "bytes": 1328940,
+      "sha256": "5d3b9b9ddfe4e58602de47a785fa94ff46021a7c5ca862a8f25e723c4ee7d1e7",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Pallet_4.glb",
+      "bytes": 1899520,
+      "sha256": "cf54fb105d93797e17759e0a1f92d37740785b6e16497bf4599e288ccce173f3",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Pallet_5.glb",
+      "bytes": 1899528,
+      "sha256": "979a3f6d7f72ac5d011036d8e3e11177993b55fdb8e42cb6c9c6fced065f6b02",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Pallet_6.glb",
+      "bytes": 2334640,
+      "sha256": "b076e3adbdbfc7d6cc07547ca60e43cd0489dd0d4404c75e65c6f9f05f176d69",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Pallet_7.glb",
+      "bytes": 1914032,
+      "sha256": "65b17972c36662a081db83f98342befdab6720b8a0f4d442db4a1d5dd0334d78",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Pallet_8.glb",
+      "bytes": 1611412,
+      "sha256": "2569c6af05ddf61a7a061f6fc318caea8a5a2b2f349d033be857156551b2cb55",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Pallet_Big_1.glb",
+      "bytes": 1740480,
+      "sha256": "55f21a31acc40750f1f7eee345aff7cc352e9a614bcd9b88bcbc1209f2b83452",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Pallet_Big_2.glb",
+      "bytes": 1710860,
+      "sha256": "5f9815b557085421c3a4cdc09e1b9f1e7b216031116893d0d04d64214d3fdacf",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Pallet_Big_3.glb",
+      "bytes": 1458608,
+      "sha256": "64268e17f8e4ee4878060a9e2f05331fcfd2de0c10f7139611046963f342b5e3",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Pallet_Big_4.glb",
+      "bytes": 1457716,
+      "sha256": "953223c4b25058dcfa0203139577ed6bfd71421899b10afb1a4a374a2338f399",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Pallet_Big_5.glb",
+      "bytes": 2028112,
+      "sha256": "26dcd49129783cdecf2ac68fca9491a1cddffda2216a254ee840abb690666952",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Pallet_Big_6.glb",
+      "bytes": 2028132,
+      "sha256": "037f4c205ae834bda9cb1e4b08af481f19daa6ff78520cd167a89350cb65bbc9",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Pallet_Big_7.glb",
+      "bytes": 1745132,
+      "sha256": "6f6c28329dfba18bfa88d07de9327a4bd4ad4b62f953882c342a1cc7bcc608f5",
+      "accessors": 8,
+      "meshes": 2
+    },
+    {
+      "file": "Ship_Port_1.glb",
+      "bytes": 57703324,
+      "sha256": "7d39c3507293d041d40e435fad626640cd2aa1299584954cfcaaa182a8c9013b",
+      "accessors": 204,
+      "meshes": 51
+    },
+    {
+      "file": "Warehouse_1.glb",
+      "bytes": 43059756,
+      "sha256": "0424f9bc9c178c2c38ab873f0e31dc1ca71422bd0aa23541cef98c86c0276ac9",
+      "accessors": 192,
+      "meshes": 48
+    }
+  ],
+  "audio": [
+    {
+      "file": "ForksMovingLoop_01.wav",
+      "channels": 2,
+      "rate": 24000,
+      "frames": 140788,
+      "seconds": 5.8661666666666665
+    },
+    {
+      "file": "BackUpBeeper_01.wav",
+      "channels": 2,
+      "rate": 44100,
+      "frames": 34982,
+      "seconds": 0.7932426303854875
+    },
+    {
+      "file": "StartEngine_01.wav",
+      "channels": 1,
+      "rate": 44100,
+      "frames": 32278,
+      "seconds": 0.7319274376417234
+    },
+    {
+      "file": "Car_Hit.wav",
+      "channels": 2,
+      "rate": 44100,
+      "frames": 52992,
+      "seconds": 1.2016326530612245
+    },
+    {
+      "file": "ForksStartMoving_01.wav",
+      "channels": 2,
+      "rate": 24000,
+      "frames": 9296,
+      "seconds": 0.3873333333333333
+    },
+    {
+      "file": "ForksStopMoving_01.wav",
+      "channels": 2,
+      "rate": 24000,
+      "frames": 10063,
+      "seconds": 0.4192916666666667
+    },
+    {
+      "file": "CarHorn_01.wav",
+      "channels": 1,
+      "rate": 48000,
+      "frames": 14911,
+      "seconds": 0.31064583333333334
+    },
+    {
+      "file": "EngineLoop_01.wav",
+      "channels": 1,
+      "rate": 44100,
+      "frames": 49428,
+      "seconds": 1.1208163265306121
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "case_name": "单通道构造反例",
+    "source_kind": "人工构造仿真",
+    "assumptions": "两件、单列、无叠层空间。设备节拍沿用企业教学样例中的假设。"
+  },
+  "truck": {
+    "length_mm": 710,
+    "width_mm": 320,
+    "height_mm": 180,
+    "payload_kg": 2500,
+    "wall_mm": 30,
+    "gap_mm": 30,
+    "door_width_mm": 320,
+    "door_height_mm": 180,
+    "carrier_kg": 0,
+    "obstacles": []
+  },
+  "equipment": {
+    "grip_side_mm": 5,
+    "grip_top_mm": 5,
+    "robot_max_kg": 15,
+    "robot_max_dims_mm": [
+      800,
+      600,
+      400
+    ],
+    "agv_max_kg": 100,
+    "agv_carrier_kg": 0
+  },
+  "timing": {
+    "pick_s": 8,
+    "assemble_s": 12,
+    "agv_s": 18,
+    "handoff_s": 4,
+    "robot_s": 10,
+    "confirm_s": 2,
+    "buffer_move_s": 2,
+    "buffer_wait_s": 18
+  },
+  "materials": [
+    {
+      "sku": "DEEP",
+      "name": "深位试件",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ"
+      ]
+    },
+    {
+      "sku": "NEAR",
+      "name": "近门试件",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ"
+      ]
+    }
+  ],
+  "manifest": [
+    {
+      "sku": "DEEP",
+      "quantity": 1
+    },
+    {
+      "sku": "NEAR",
+      "quantity": 1
+    }
+  ]
+}

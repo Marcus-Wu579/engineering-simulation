@@ -1,0 +1,177 @@
+{
+  "policy": "hybrid",
+  "boundary": "upstream",
+  "buffer": 1,
+  "repair_budget_ms": 200.0,
+  "arrivals": [
+    [
+      0.0,
+      "A001-0001"
+    ]
+  ],
+  "result": {
+    "status": "complete",
+    "reason": "",
+    "reason_code": "complete",
+    "policy": "hybrid",
+    "version": 1,
+    "loaded_ids": [
+      "A001-0001"
+    ],
+    "placements": [
+      {
+        "id": "A001-0001",
+        "x": 30,
+        "y": 70,
+        "z": 0,
+        "dx": 200,
+        "dy": 300,
+        "dz": 120,
+        "orientation": "YXZ"
+      }
+    ],
+    "remaining_ids": [],
+    "events": [
+      {
+        "type": "pick",
+        "stage": "pick",
+        "id": "A001-0001",
+        "start_s": 0.0,
+        "end_s": 8.0,
+        "time_s": 8.0,
+        "resource": "pick",
+        "queued_s": 0.0
+      },
+      {
+        "type": "wait_arrival",
+        "stage": "wait_arrival",
+        "id": null,
+        "start_s": 0.0,
+        "end_s": 38.0,
+        "time_s": 38.0,
+        "resource": "loader",
+        "version": 0
+      },
+      {
+        "type": "assemble",
+        "stage": "assemble",
+        "id": "A001-0001",
+        "start_s": 8.0,
+        "end_s": 20.0,
+        "time_s": 20.0,
+        "resource": "assemble",
+        "queued_s": 0.0
+      },
+      {
+        "type": "agv",
+        "stage": "agv",
+        "id": "A001-0001",
+        "start_s": 20.0,
+        "end_s": 38.0,
+        "time_s": 38.0,
+        "resource": "agv",
+        "queued_s": 0.0
+      },
+      {
+        "type": "arrive_gate",
+        "stage": "arrive_gate",
+        "id": "A001-0001",
+        "start_s": 38.0,
+        "end_s": 38.0,
+        "time_s": 38.0,
+        "resource": "gate"
+      },
+      {
+        "type": "dispatch",
+        "stage": "dispatch",
+        "id": "A001-0001",
+        "start_s": 38.0,
+        "end_s": 38.0,
+        "time_s": 38.0,
+        "resource": null,
+        "slot_id": "A001-0001",
+        "version": 0,
+        "gate_wait_s": 0.0,
+        "pose": {
+          "id": "A001-0001",
+          "x": 30,
+          "y": 70,
+          "z": 0,
+          "dx": 200,
+          "dy": 300,
+          "dz": 120,
+          "orientation": "YXZ"
+        }
+      },
+      {
+        "type": "handoff",
+        "stage": "handoff",
+        "id": "A001-0001",
+        "start_s": 38.0,
+        "end_s": 42.0,
+        "time_s": 42.0,
+        "resource": "handoff",
+        "slot_id": "A001-0001",
+        "version": 0
+      },
+      {
+        "type": "robot",
+        "stage": "robot",
+        "id": "A001-0001",
+        "start_s": 42.0,
+        "end_s": 52.0,
+        "time_s": 52.0,
+        "resource": "robot",
+        "slot_id": "A001-0001",
+        "version": 0
+      },
+      {
+        "type": "confirm",
+        "stage": "confirm",
+        "id": "A001-0001",
+        "start_s": 52.0,
+        "end_s": 54.0,
+        "time_s": 54.0,
+        "resource": "confirm",
+        "slot_id": "A001-0001",
+        "version": 0
+      },
+      {
+        "type": "loaded",
+        "stage": "loaded",
+        "id": "A001-0001",
+        "start_s": 54.0,
+        "end_s": 54.0,
+        "time_s": 54.0,
+        "resource": null,
+        "slot_id": "A001-0001",
+        "previous_version": 0,
+        "version": 1
+      }
+    ],
+    "metrics": {
+      "makespan_s": 54.0,
+      "loaded_count": 1,
+      "repairs": 0,
+      "repair_attempts": 0,
+      "repair_timeouts": 0,
+      "reorder_only": 0,
+      "equivalent_swaps": 0,
+      "waits": 1,
+      "wait_s": 38.0,
+      "buffer_peak": 0,
+      "fifo_peak": 1,
+      "buffer_moves": 0,
+      "decision_ms": [
+        0.030399998649954796
+      ],
+      "loaded_volume_mm3": 7200000,
+      "clock_s": 54.0,
+      "arrival_boundary": "upstream",
+      "neighborhood_limit": 6,
+      "buffer_wait_s": 18,
+      "timed_buffer_waits": 0,
+      "missing_ids": []
+    }
+  }
+}

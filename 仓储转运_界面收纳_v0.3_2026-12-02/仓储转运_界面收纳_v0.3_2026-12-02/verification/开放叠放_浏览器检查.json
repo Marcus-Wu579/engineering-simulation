@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "离线模型与页面启动",
+    "旋转与越界拒绝",
+    "真实按钮完成两层叠放与支撑检查",
+    "键盘放置与撤销",
+    "真实下载导出可被统一核心读取",
+    "无效脚本整单拒绝且当前进度保留",
+    "算法方案导入与撤销恢复人工方案",
+    "同货单参考比较与一键载入",
+    "刷新恢复手动方案",
+    "新工况和清空均可撤销",
+    "现有驾驶玩法与移动仍可用",
+    "窄屏无横向溢出且可选箱摆放",
+    "窄屏可直接导出算法工况",
+    "无页面异常、无外网依赖、无测试钩子"
+  ],
+  "errors": [],
+  "external": [],
+  "notes": "All actions used shipped controls, JSON imports, downloads and localStorage. No game-state hooks or position fixtures injected."
+}

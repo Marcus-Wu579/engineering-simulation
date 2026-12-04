@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第二项任务交接 · 补垛执行台</title>
+<style>
+:root { color-scheme: light; font: 16px/1.7 "Microsoft YaHei", system-ui, sans-serif; color: #1c3028; background: #eef3ef; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1060px; margin: auto; padding: 32px 20px 40px; }
+header { background: #173d33; color: #f8fff9; padding: 30px 34px; border-radius: 18px; }
+header p { color: #d7e8dc; }
+h1 { font-size: clamp(25px, 5vw, 38px); line-height: 1.24; margin: 6px 0 12px; }
+h2 { font-size: 21px; }
+h3 { font-size: 17px; margin: 0 0 5px; }
+p { margin: 7px 0; }
+section { background: #fff; border: 1px solid #d3ded5; border-radius: 14px; padding: 18px 24px; margin-top: 16px; }
+section > h2 { margin: 0 0 8px; }
+a { color: #156350; text-underline-offset: 3px; }
+.link-row { display: flex; flex-wrap: wrap; gap: 5px 20px; margin-top: 10px; }
+.people { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
+article { background: #f4f8f4; border-radius: 10px; padding: 14px; }
+ol, ul { margin: 6px 0 0; padding-left: 23px; }
+li + li { margin-top: 6px; }
+code { font: .92em Consolas, monospace; background: #e8f1eb; border-radius: 4px; padding: .12em .3em; overflow-wrap: anywhere; }
+small { font-size: .86em; }
+@media (max-width: 625px) { header { padding: 22px; } section { padding: 16px; } .people { grid-template-columns: 1fr; gap: 10px; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <small>樊振雄 · 第二项任务 · 2026-11-24 · v1.0</small>
+  <h1>补垛执行台交接</h1>
+  <p>场上有旧货，再来一批新箱。旧箱保持原位，系统算出新箱怎么放。评委可以点箱子查朝向和支撑，也能看哪些箱没放下、为什么。</p>
+</header>
+<section>
+  <h2>先把演示跑起来</h2>
+  <ol>
+    <li>完整解压后，到 <code>01_可运行程序</code> 双击 <code>双击启动演示.bat</code>。需要 Python 3.9 或以上，无需联网或安装 Node.js。启动后保持命令窗口打开；浏览器没自动开时，复制窗口里打印的地址。每次启动的端口可以不同。macOS 或 Linux 可以在同一目录运行 <code>python3 serve_execution.py</code>。</li>
+    <li>打开后选「已有垛补货」，点「运行并演示」。也可以点下方工序按钮分段看，或单步、暂停后继续。点箱子看朝向、支撑和承托箱号。求解结果显示在页面侧边，可收起再打开。</li>
+    <li>切到限高工况看部分未放的原因，再切到旧垛重叠工况看整单报错。需要脱离求解器检查动画时，点「载入离线样例」。</li>
+  </ol>
+</section>
+<section>
+  <h2>今天完成了什么</h2>
+  <ul>
+    <li><strong>接了第一位同学的场景。</strong>沿用开放堆垛工位、区位和设备参照，补上卸货、测量、输送、缓存、小车交接、机械臂码放及保存垛态的页面演示。小车每趟停靠同一交接位，机械臂从交接位把箱子搬到各自目标。机械臂按固定臂长示意动作，小车的轮子贴地、箱子贴合车板。</li>
+    <li><strong>演示数据能重复生成。</strong>默认 10 箱，件数可调 1–30，相同种子生成相同一批模拟来料。第一位同学整理了 DHL Box 4、5、6 的公开外尺寸。本页用这些尺寸生成箱单，重量未知时保留为空。</li>
+    <li><strong>网页已连到本地 Python 算法。</strong>基线复用 Stocking 的几何支撑逻辑，加上已有货垛、水平朝向、未放原因、示意机械臂可达性和两种摆放策略对照。正式算法与设备执行仍待联调。</li>
+    <li><strong>放一箱就更新一次演示垛态。</strong>可以导出当前垛态和剩余来料。准备好方案后，可在没有在途箱时点「模拟箱高修正」触发一次重新求解。已经落位的箱子会带进下一轮旧垛。</li>
+  </ul>
+</section>
+<section>
+  <h2>后续两位同学怎么接</h2>
+  <div class="people">
+    <article>
+      <h3>张馨予 · 算每件箱放哪</h3>
+      <p>起点在 <code>03_项目源码/solver.py</code> 的 <code>solve_case(data)</code>。先跑下方三组样例，再接正式求解器。输入包含已有箱和新箱。旧箱按原位占住空间。每件新箱要么给位置、角度、支撑比例和承托箱号，要么给未放原因。按可执行顺序返回。</p>
+      <p><strong>交回来</strong>　可调用的求解器、约束规则、三组样例结果。有策略对照时，同一工况记录放入件数、包络体积、高度和用时。</p>
+    </article>
+    <article>
+      <h3>吴秋澄 · 把网页、求解和执行接起来</h3>
+      <p>起点在 <code>03_项目源码/serve_execution.py</code> 的 <code>POST /api/solve</code>。先用现成基线试通收发，再换成正式算法。对好箱号、工况 ID、状态版本和错误返回。落位确认后再把箱子写进当前垛态，按最新版本重算剩余箱。</p>
+      <p><strong>交回来</strong>　可跑的接口、一次成功和一次报错的请求与响应、一次状态更新和重算记录。后续由团队确认真实落位反馈的来源及对接人。</p>
+    </article>
+  </div>
+  <p>两位可以并行。张馨予先用样例文件跑求解，吴秋澄先用现成基线联调 HTTP。第一轮只要能把替换后的结果接回页面，并显示同样的逐箱详情和异常原因。</p>
+  <p class="link-row"><a href="./03_项目源码/交给算法同学.html#contract">查看字段、坐标和联调步骤</a><a href="./02_接口与联调样例/01_已有垛补货_10件全放/case.json">正常工况</a><a href="./02_接口与联调样例/02_限高_5放5未放/case.json">限高工况</a><a href="./02_接口与联调样例/03_旧垛重叠_HTTP422/error.json">异常返回</a></p>
+</section>
+<section>
+  <h2>文件放哪</h2>
+  <ul>
+    <li><code>01_可运行程序</code>　给演示和验收用。里面是启动脚本、编译后的网页、本地算法服务。</li>
+    <li><code>02_接口与联调样例</code>　给两位同学共用。每组含 <code>case.json</code>，并附对应的 <code>plan.json</code> 或 <code>error.json</code>。文件夹名写了预期结果。</li>
+    <li><code>03_项目源码</code>　修改代码用。按 <a href="./03_项目源码/README.md">源码说明</a> 构建。第一位同学的原始工程依据可在工作台右上角打开。</li>
+  </ul>
+  <p><strong>本次验收</strong>　19 项 JavaScript 测试、5 项 Python 测试通过，打包版已验证动态端口启动和三组 HTTP 样例。以默认 10 箱为例，两种策略都放进同样的 10 箱，紧凑优先的外接包络约 0.787 m³，首次可放策略约 1.845 m³。该次紧凑优先用时更久。</p><p><strong>联调边界</strong>　仓库与设备位置采用演示尺寸。机械臂目前做简化可达性筛查。正式关节限位、扫掠碰撞、吸附承载、整垛物理稳定性、MuJoCo 与实机落位反馈待接入。</p>
+</section>
+</main>
+</body>
+</html>
+

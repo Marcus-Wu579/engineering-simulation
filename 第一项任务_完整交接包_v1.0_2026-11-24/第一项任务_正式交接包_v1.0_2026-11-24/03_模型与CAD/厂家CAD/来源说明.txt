@@ -1,0 +1,6 @@
+OnRobot VGP20官方公开STEP
+来源 https://onrobot.com/storage/315_vgp20_tool.step
+下载日期 2026-11-24
+SHA256 7e62598503232bc00606da7cbec97c77f150ec4f85925caca0adfccdba8c29fb
+已验证STEP文件头。未转换或核对装配、活动部件、碰撞几何和MuJoCo物理参数。
+厂家公开CAD供集成参考；未发现独立开源许可证，使用与发布时保留来源并核对适用条款。

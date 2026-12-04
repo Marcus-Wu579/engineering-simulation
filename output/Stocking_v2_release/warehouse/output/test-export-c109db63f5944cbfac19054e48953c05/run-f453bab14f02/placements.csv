@@ -1,0 +1,3 @@
+﻿parcel_id,original_length_mm,original_width_mm,original_height_mm,x_mm,y_mm,z_mm,placed_dx_mm,placed_dy_mm,placed_dz_mm,support_ratio,weight_kg,max_load_kg,effective_weight_kg,weight_source
+bottom,60,70,10,0,0,0,60,70,10,1.0,2,5,2,provided
+top,70,70,10,0,0,10,70,70,10,0.8571428571428571,,,0.00784,density_estimate

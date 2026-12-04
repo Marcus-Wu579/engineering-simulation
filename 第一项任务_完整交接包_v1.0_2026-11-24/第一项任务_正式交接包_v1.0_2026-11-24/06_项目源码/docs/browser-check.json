@@ -1,0 +1,23 @@
+{
+  "desktop": [
+    1440,
+    1000
+  ],
+  "mobile": [
+    390,
+    844
+  ],
+  "tests": [
+    "initial-load",
+    "seed-reproduction",
+    "stocked-scene",
+    "30-cartons",
+    "invalid-input-retains-case",
+    "click-inspection",
+    "json-download",
+    "camera-switches",
+    "narrow-screen-no-overflow",
+    "glb-export"
+  ],
+  "pageErrors": []
+}

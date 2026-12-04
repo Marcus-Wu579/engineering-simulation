@@ -1,0 +1,647 @@
+[
+  {
+    "path": "00_从这里开始.html",
+    "bytes": 1926,
+    "sha256": "04fc23b96c3e8db2c00d69c2a52d46516c645ba2c93a8a265b3fcff09b0aeb8a"
+  },
+  {
+    "path": "00_目录与打开方法.txt",
+    "bytes": 574,
+    "sha256": "9973d4f3b0ac6700dc9c62bf69486e6c3551246315a541b09abef06927cf68d4"
+  },
+  {
+    "path": "00_第一项任务交接说明.docx",
+    "bytes": 40738,
+    "sha256": "bcd2d4d30bfb67a7f51d658ed7cd3b5c2c926c32850d28c4c127182beeac0443"
+  },
+  {
+    "path": "01_场景与问题/尺寸与设备建模参照.png",
+    "bytes": 235029,
+    "sha256": "35b14c336fd040ff1e76d0ab7c6e9688469e51f137d2e085cb0d75d993a7d1d5"
+  },
+  {
+    "path": "01_场景与问题/尺寸与设备建模参照.svg",
+    "bytes": 5777,
+    "sha256": "08457680d739f4221453208b17096aeb5b0ceb29c4ae4ec7084695adbef3c8c1"
+  },
+  {
+    "path": "01_场景与问题/现实案例证据表.csv",
+    "bytes": 2543,
+    "sha256": "2668b7be950caef8b2e1ff8de75cac414efaf8dc7b619a3371daf2a4d938ff9f"
+  },
+  {
+    "path": "01_场景与问题/现实痛点与尺寸选型交接.docx",
+    "bytes": 42631,
+    "sha256": "80b66afd28a9d8f405b862009175a747a6c13b9e744fdbd4d74366e4a1b8b858"
+  },
+  {
+    "path": "01_场景与问题/痛点与项目任务对照.csv",
+    "bytes": 2764,
+    "sha256": "92b618053159af929cc50a9f3781b99d0526e842949b22e0523523dc95bbd400"
+  },
+  {
+    "path": "01_场景与问题/真实场景痛点与参照选型.json",
+    "bytes": 12442,
+    "sha256": "7f5cb105cc7011101cd363439b72a72c1128944c721f22ff0df6a78de4cb096a"
+  },
+  {
+    "path": "01_场景与问题/首版建模参照选型.csv",
+    "bytes": 2754,
+    "sha256": "51272c38d3f47002bbbe34e0f9ce08069a144c6f5bb9db466c7f633e9229814b"
+  },
+  {
+    "path": "02_尺寸与来源/公开参数与工序候选.json",
+    "bytes": 46123,
+    "sha256": "65f205ff87b86df984aa096a6c2c19d20938ef02d76342453151e231211144da"
+  },
+  {
+    "path": "02_尺寸与来源/公开参数目录_附来源.xlsx",
+    "bytes": 14021,
+    "sha256": "59ab39f3e462fef3f7d9c02a321cf7de1cc6d97f016e2d9940e0c4559ad39807"
+  },
+  {
+    "path": "02_尺寸与来源/官方规格原件/ABB_IRB460_官方规格.pdf",
+    "bytes": 465589,
+    "sha256": "7d5bb1258fa54372fda4ffcce145cdc18f71377418080b0f69fc23124d611201"
+  },
+  {
+    "path": "02_尺寸与来源/官方规格原件/ABB_IRB660_备选规格.pdf",
+    "bytes": 422112,
+    "sha256": "109ec7730966d96be4388770b85c0270c8cbe3ec681a752deb07ece1f9f7aebb"
+  },
+  {
+    "path": "02_尺寸与来源/官方规格原件/OnRobot_VGP20_v1.7_官方规格.pdf",
+    "bytes": 3149907,
+    "sha256": "84667ade7a0fcc1abf5d3f11a23bf02bbbdf4dbc2edc6f3c7d2bc59408e880f7"
+  },
+  {
+    "path": "02_尺寸与来源/官方规格原件/原件与范围说明.txt",
+    "bytes": 378,
+    "sha256": "c6bcec644d4569812a925299e506f0f4b67585d3c7fe60f5af7d9f32f9106bb3"
+  },
+  {
+    "path": "02_尺寸与来源/托盘规格.csv",
+    "bytes": 736,
+    "sha256": "69b9150969cf3e6873e742addb577f4c12c93c2342fe768c7ebcc5113d599144"
+  },
+  {
+    "path": "02_尺寸与来源/来源与采集记录.json",
+    "bytes": 2218,
+    "sha256": "cb79d1233580a3ea03baa1ef19039e348a754fe1d4c4ec57ecb538854d08b4f9"
+  },
+  {
+    "path": "02_尺寸与来源/测量输送抓取设备补充.csv",
+    "bytes": 2632,
+    "sha256": "cd7f2f4cb7ee440aa37b242413b7e0a281acebd2836195b524da41b83cc4c2b1"
+  },
+  {
+    "path": "02_尺寸与来源/箱型目录.csv",
+    "bytes": 9994,
+    "sha256": "c649a080fa90703c37d79f85c5c2443d8e3a7ed5e85bf962f9cd94baac929403"
+  },
+  {
+    "path": "02_尺寸与来源/设备参数.csv",
+    "bytes": 1644,
+    "sha256": "b021c4f7bd41783c024130780b7c0a85dbf9e0abf23e1523e37012fa77aa8e7f"
+  },
+  {
+    "path": "03_模型与CAD/agv-demo.glb",
+    "bytes": 31584,
+    "sha256": "0abb7e2986acaa5814ef64d849651950216050a7528f2dfe4f3c5b28df38153d"
+  },
+  {
+    "path": "03_模型与CAD/box-unit.glb",
+    "bytes": 2120,
+    "sha256": "ccacf303cf8ff147fcc9fb3dd958e2469f673c304fc3375d4176d1f1840da2ea"
+  },
+  {
+    "path": "03_模型与CAD/palletizer-demo.glb",
+    "bytes": 58968,
+    "sha256": "5f256fc24cd805f3ed48b446a9cb14afdd0e8c2223d057c59a07d602047ae652"
+  },
+  {
+    "path": "03_模型与CAD/vgp20-envelope.glb",
+    "bytes": 2328,
+    "sha256": "45cb239eeabe536c654684947f148e5879f609649c057c3ee66aa4f5bc0b546c"
+  },
+  {
+    "path": "03_模型与CAD/warehouse-shell.glb",
+    "bytes": 21748,
+    "sha256": "6e5268479193de5b5129aa71b90f628e6d12de99e9a6ddfdb37dd9d85750615f"
+  },
+  {
+    "path": "03_模型与CAD/厂家CAD/OnRobot_VGP20_官方STEP.step",
+    "bytes": 70313284,
+    "sha256": "7e62598503232bc00606da7cbec97c77f150ec4f85925caca0adfccdba8c29fb"
+  },
+  {
+    "path": "03_模型与CAD/厂家CAD/来源说明.txt",
+    "bytes": 406,
+    "sha256": "27ad5d09ad8426ab073429d45fe22a3cc39ccc3e4b567b81760098986506ca02"
+  },
+  {
+    "path": "03_模型与CAD/基础模型接手表.csv",
+    "bytes": 584,
+    "sha256": "90aeda948aa06b2966ab2ed3d89c787d4fa986d08eb315c1e404e5de77d2ab1c"
+  },
+  {
+    "path": "03_模型与CAD/模型接入要求.txt",
+    "bytes": 393,
+    "sha256": "01702cb6dcacf72e1f66449fe80d2620239f3bc587d22a922ad8b8c8cb14ac9d"
+  },
+  {
+    "path": "04_页面与操作/视觉风格参考_非尺寸依据.png",
+    "bytes": 1795909,
+    "sha256": "bb907d3f1b0b4e009ed322d814c88ecc601a47ff0843086bcf6e6becb07c11d8"
+  },
+  {
+    "path": "04_页面与操作/评委操作步骤.txt",
+    "bytes": 624,
+    "sha256": "1d034e88092bed9d5a24e10fc4511d8d0c944846cce6aa252dacfe3a2c6210cb"
+  },
+  {
+    "path": "04_页面与操作/页面草图_交接桌面.png",
+    "bytes": 503357,
+    "sha256": "061784b3fe63d100225386b0bc62fd43b0d6a099aaa6451889483abfd51367d5"
+  },
+  {
+    "path": "04_页面与操作/页面草图_工程依据.png",
+    "bytes": 305563,
+    "sha256": "56a363eec4e4c2466298b151e45dd2dd5670e110264638913181fef79ce74d08"
+  },
+  {
+    "path": "04_页面与操作/页面草图_工程窄屏.png",
+    "bytes": 188291,
+    "sha256": "bc94e8e0b0fa0acb32c9587bffd8596e5352e0bf3bac70f1a90b112a78edc6b0"
+  },
+  {
+    "path": "04_页面与操作/页面草图_流程桌面.png",
+    "bytes": 289647,
+    "sha256": "9bd75cb2d12103e26f6721d416b9cecb13a8141df5004a49797f928969050c7a"
+  },
+  {
+    "path": "04_页面与操作/页面草图_流程窄屏.png",
+    "bytes": 278717,
+    "sha256": "e7ea881d6c6c495a65b2bad2c050e5ff9ef24de23a41f04a388c2f7121f198f0"
+  },
+  {
+    "path": "04_页面与操作/页面草图_规格桌面.png",
+    "bytes": 490888,
+    "sha256": "39aadda7b1713c6f29e3cba6bbaef93dd6f6661f5ca51e881b69cde872e79578"
+  },
+  {
+    "path": "04_页面与操作/页面草图_规格窄屏.png",
+    "bytes": 218835,
+    "sha256": "bb439624efcc1d099dd1e9f4acde7a46cd3b07bf999e7a2c828b49160daf32e9"
+  },
+  {
+    "path": "05_接口草案/场景研究交接_页面导出样例.json",
+    "bytes": 30206,
+    "sha256": "7171152c6efe56b3bea43187b0ee30a5ac0ab0856e2ba96955a7f8c9dbd05f31"
+  },
+  {
+    "path": "05_接口草案/实例输入模板.json",
+    "bytes": 452,
+    "sha256": "e251ed4c6cc2fde891d0427ab28ae240c102105df037bc5d09f993a545cd6bbf"
+  },
+  {
+    "path": "05_接口草案/状态事件模板.json",
+    "bytes": 274,
+    "sha256": "6f22c375dffcd694dc7d0694bbf0e25a8caae64312a279f519b08b1f30ff963b"
+  },
+  {
+    "path": "06_项目源码/.gitignore",
+    "bytes": 36,
+    "sha256": "bfa5f8365a7772ac194672c136ef9187d729bc5008ae858106307be49d390578"
+  },
+  {
+    "path": "06_项目源码/.vscode/launch.json",
+    "bytes": 244,
+    "sha256": "081bbd21902568a9766f8059b9f495ecb21761ea13961523a625ca60ac85a587"
+  },
+  {
+    "path": "06_项目源码/.vscode/settings.json",
+    "bytes": 467,
+    "sha256": "83c9f8f431c1374c2f0fa19ea9d2b6c9ae85f68b48b1b4665e38ca93545e19a1"
+  },
+  {
+    "path": "06_项目源码/.vscode/tasks.json",
+    "bytes": 700,
+    "sha256": "f885255b3af468b4fa1583243d292264e8291c02abce71bc616cf6199382e5c7"
+  },
+  {
+    "path": "06_项目源码/00_当前开发入口.txt",
+    "bytes": 275,
+    "sha256": "0a65c507d6b1a522042453c92ec8b07626e319c4d6103889b87c269218c05520"
+  },
+  {
+    "path": "06_项目源码/AGENTS.md",
+    "bytes": 921,
+    "sha256": "0b0a6cfad54c79859ac513baf2c109de6f5db136c02a86780d500085aa029f7a"
+  },
+  {
+    "path": "06_项目源码/DESIGN.md",
+    "bytes": 917,
+    "sha256": "05f1ae3e1dcec4268a56611a6e656e5c43e472abb22fa88861f53d391c115201"
+  },
+  {
+    "path": "06_项目源码/PRODUCT.md",
+    "bytes": 2863,
+    "sha256": "44c895b83e17525903301300ce657333f4312a1d7c3cd0b30ed396c80031bb42"
+  },
+  {
+    "path": "06_项目源码/README.md",
+    "bytes": 2162,
+    "sha256": "cc72a0da33df67c91bd9017dfe6865437c307fb98ff1844c387a88b20dc9bc25"
+  },
+  {
+    "path": "06_项目源码/docs/browser-check.json",
+    "bytes": 351,
+    "sha256": "c81e2796be9e338a93a0dc7b3bcd3107f92816ed99fd28ba789be030d4f04fc4"
+  },
+  {
+    "path": "06_项目源码/docs/case-seed42.json",
+    "bytes": 5654,
+    "sha256": "1e4502d4e45ae59957ecd780b30e5e45331776cff3d3ae6d94bd2a4a18dc1e75"
+  },
+  {
+    "path": "06_项目源码/docs/implementation-plan.md",
+    "bytes": 3098,
+    "sha256": "ab5bfec3e25a792e15796ac336a92285ae122464a2d2118491704f59f4df85e5"
+  },
+  {
+    "path": "06_项目源码/docs/model-audit.json",
+    "bytes": 1002,
+    "sha256": "ef6dde4d29ae4a141541bbd238205e440faaff9a6ac013719cd35bf090c6f7c4"
+  },
+  {
+    "path": "06_项目源码/docs/previews/场景布置_俯视.png",
+    "bytes": 46976,
+    "sha256": "b1496bdc6628f0da3d3b0051105dd0b80d8fc78f8481e246d2c3e3f0e556a738"
+  },
+  {
+    "path": "06_项目源码/docs/previews/场景布置_尺寸草案.png",
+    "bytes": 106441,
+    "sha256": "297c6915fb8eda1e85445db7b2e4b5bc1b509749c5df9a3053021ab0c57f1477"
+  },
+  {
+    "path": "06_项目源码/docs/previews/机械臂工位_三维示意.png",
+    "bytes": 51214,
+    "sha256": "f81da5efcf0983a49fcc3b4b1df6a38768a5fbb05bd9142d8d01c41448015cb1"
+  },
+  {
+    "path": "06_项目源码/docs/previews/页面草图_桌面.png",
+    "bytes": 194615,
+    "sha256": "96aeb47dd2bf3d4307d0dec9c16daf19fca12f9cfaa9a31b60a0fe5fc77fb513"
+  },
+  {
+    "path": "06_项目源码/docs/previews/页面草图_窄屏.png",
+    "bytes": 159629,
+    "sha256": "8a050b50a39af7711d52422346f2a290da1e207f05ea7fed9f5fe0433b613bcc"
+  },
+  {
+    "path": "06_项目源码/docs/superpowers/plans/2026-11-24-handoff-workbench.md",
+    "bytes": 4684,
+    "sha256": "4ce62b61e9d9e3409b6a13c62e7eca4feacccb070124b5846097dc23ab0aad50"
+  },
+  {
+    "path": "06_项目源码/docs/全流程页面交接设计.md",
+    "bytes": 3605,
+    "sha256": "16b0a79920988882e58000db6a4e684badd52aa3ad0575584f46c8406c7e1cfa"
+  },
+  {
+    "path": "06_项目源码/docs/前端B接手说明.md",
+    "bytes": 1700,
+    "sha256": "68b327ef6a7378f9edc32700f5d60408d2540a04b0c8664be73ad7d4108d2cec"
+  },
+  {
+    "path": "06_项目源码/docs/启动计划与知识地图.md",
+    "bytes": 7210,
+    "sha256": "67e110c2f398fb9516581e4b024283fc01311dac83264ed02aeb6d0702ec27ac"
+  },
+  {
+    "path": "06_项目源码/docs/封景皓_场景任务启动说明.docx",
+    "bytes": 233341,
+    "sha256": "f420e9e1fc01e0dd9a5bcb82bdae2044240f61f6633255c9a2cc63aa7d526789"
+  },
+  {
+    "path": "06_项目源码/docs/尺寸与来源.md",
+    "bytes": 2986,
+    "sha256": "cb8f8f8a75a43d8f59c04a3f3aa5bd52035881b778e8ede43de1f4a7229ff367"
+  },
+  {
+    "path": "06_项目源码/docs/尺寸资料.csv",
+    "bytes": 1096,
+    "sha256": "31e87cfed307c994c6da00fb3d8e43df71c9dc1859ef5fcad3f2a8615abfaa8f"
+  },
+  {
+    "path": "06_项目源码/docs/环境与验收记录.md",
+    "bytes": 2163,
+    "sha256": "e21b98e86e6d20983575141318b1cec32191381c9587b82141c52f2a73536b62"
+  },
+  {
+    "path": "06_项目源码/handoff.html",
+    "bytes": 9907,
+    "sha256": "54ec9a298d81ea7dc9a99160d56ef760f568e52ac2c5ec5197414db1c82f2c7b"
+  },
+  {
+    "path": "06_项目源码/index.html",
+    "bytes": 4538,
+    "sha256": "284fabf04825bf960c06ba511c28721850a65043c3a1f9c137c4381f56de66b7"
+  },
+  {
+    "path": "06_项目源码/package-lock.json",
+    "bytes": 29249,
+    "sha256": "7f12fba4fe0fee63a38abaff7242385d1cb9a31c5d8fab2c6a4548bf14da8772"
+  },
+  {
+    "path": "06_项目源码/package.json",
+    "bytes": 436,
+    "sha256": "e0bf241939403372c85cd4582e1d9b3ea89c70ca2c0088d9f8f9f795839fb559"
+  },
+  {
+    "path": "06_项目源码/public/assets/models/agv-demo.glb",
+    "bytes": 31584,
+    "sha256": "0abb7e2986acaa5814ef64d849651950216050a7528f2dfe4f3c5b28df38153d"
+  },
+  {
+    "path": "06_项目源码/public/assets/models/box-unit.glb",
+    "bytes": 2120,
+    "sha256": "ccacf303cf8ff147fcc9fb3dd958e2469f673c304fc3375d4176d1f1840da2ea"
+  },
+  {
+    "path": "06_项目源码/public/assets/models/manifest.json",
+    "bytes": 2371,
+    "sha256": "aab5420bfae05f8628a6275533e30911eb0c2f754eaa2addd39c1a10b0b92489"
+  },
+  {
+    "path": "06_项目源码/public/assets/models/palletizer-demo.glb",
+    "bytes": 58968,
+    "sha256": "5f256fc24cd805f3ed48b446a9cb14afdd0e8c2223d057c59a07d602047ae652"
+  },
+  {
+    "path": "06_项目源码/public/assets/models/warehouse-shell.glb",
+    "bytes": 21748,
+    "sha256": "6e5268479193de5b5129aa71b90f628e6d12de99e9a6ddfdb37dd9d85750615f"
+  },
+  {
+    "path": "06_项目源码/public/handoff-assets/dimensioned-reference.svg",
+    "bytes": 5777,
+    "sha256": "08457680d739f4221453208b17096aeb5b0ceb29c4ae4ec7084695adbef3c8c1"
+  },
+  {
+    "path": "06_项目源码/public/handoff-assets/liquid-glass-reference.png",
+    "bytes": 1795909,
+    "sha256": "bb907d3f1b0b4e009ed322d814c88ecc601a47ff0843086bcf6e6becb07c11d8"
+  },
+  {
+    "path": "06_项目源码/public/handoff-assets/vgp20-envelope.glb",
+    "bytes": 2328,
+    "sha256": "45cb239eeabe536c654684947f148e5879f609649c057c3ee66aa4f5bc0b546c"
+  },
+  {
+    "path": "06_项目源码/references/README.md",
+    "bytes": 292,
+    "sha256": "792be47e34f1eb3732b565fea35e5248205165417bb0c832758c3947e17f2fcf"
+  },
+  {
+    "path": "06_项目源码/references/Unity-Robotics-Warehouse_LICENSE",
+    "bytes": 10762,
+    "sha256": "357cbf08e6a3e41ca989d52a34fca5eff29f50bfd2d16c589263b530d7dde5d1"
+  },
+  {
+    "path": "06_项目源码/references/Unity-Robotics-Warehouse_README.md",
+    "bytes": 1819,
+    "sha256": "95bdd5b5ec5473f0ed6c17ac83477cfa3f87f6c72f10d59db38759833f0f878e"
+  },
+  {
+    "path": "06_项目源码/references/旧资产来源记录.json",
+    "bytes": 4143,
+    "sha256": "fda700a91f7dd8152d1ffb130cbede79d5792137fe16af4ca8cf0640fe44b5f3"
+  },
+  {
+    "path": "06_项目源码/src/cargo.js",
+    "bytes": 1992,
+    "sha256": "18f391a5c682c88fc2f8a8661611cee9d26c2a1c0d624d457898b729c4db8556"
+  },
+  {
+    "path": "06_项目源码/src/config.js",
+    "bytes": 937,
+    "sha256": "53d24741f860784105784b51e9401020eed078cc2f9193591bb82168974ef2d9"
+  },
+  {
+    "path": "06_项目源码/src/handoff/catalog.json",
+    "bytes": 33676,
+    "sha256": "8eb51b3b65399c563f7460259cb1fe65487c2ac5bcb6126184766b44db233e70"
+  },
+  {
+    "path": "06_项目源码/src/handoff/data.js",
+    "bytes": 6990,
+    "sha256": "b7212cf5b6399299c1a2b4bf734df979b402a1bb61d5d4e199bd95bcb1f2dd9d"
+  },
+  {
+    "path": "06_项目源码/src/handoff/main.js",
+    "bytes": 12127,
+    "sha256": "90736899fa14c88e52e85f5e5a34b8b3c871e8f42234eb6b24ff0320d07869ed"
+  },
+  {
+    "path": "06_项目源码/src/handoff/research.json",
+    "bytes": 12442,
+    "sha256": "7f5cb105cc7011101cd363439b72a72c1128944c721f22ff0df6a78de4cb096a"
+  },
+  {
+    "path": "06_项目源码/src/handoff/style.css",
+    "bytes": 17141,
+    "sha256": "edd77d2612f2612f47e640388d9ec6ab2d7035738e949ab50bfde3692d394ae7"
+  },
+  {
+    "path": "06_项目源码/src/handoff/viewer.js",
+    "bytes": 2027,
+    "sha256": "c8b11d189a497e89522fed1e8527eae37ef7a3abb4ffbd4148ff53e533f7c82d"
+  },
+  {
+    "path": "06_项目源码/src/main.js",
+    "bytes": 3557,
+    "sha256": "9def2ba70be20f9b54bb479049c4de0b830d79547db3a7639c5213c963d67e35"
+  },
+  {
+    "path": "06_项目源码/src/scene.js",
+    "bytes": 10737,
+    "sha256": "38af7f4b259b822f2aa4b08dfb6492c5d1f1db675d2299223b113dde9296b633"
+  },
+  {
+    "path": "06_项目源码/src/style.css",
+    "bytes": 6484,
+    "sha256": "c114a6d12267c33093de3fd574a42e7e86af01261de3567eb4989de74393e06a"
+  },
+  {
+    "path": "06_项目源码/tests/cargo.test.js",
+    "bytes": 2428,
+    "sha256": "940226eded6dfd9b404b1946414ec5049b70fa7eabc21e203127a5a07305c4ee"
+  },
+  {
+    "path": "06_项目源码/tests/handoff.test.js",
+    "bytes": 2946,
+    "sha256": "2b5967bf95f388bfa71cbf15c7416c0d4b27a52543363e69d649d0340f4f0a87"
+  },
+  {
+    "path": "06_项目源码/tests/layout.test.js",
+    "bytes": 626,
+    "sha256": "71e5f8ab1aa0090d653ac6b5e647d774eb22f0c7f69f90dc4f44a744bd34e1bd"
+  },
+  {
+    "path": "06_项目源码/tests/model.test.js",
+    "bytes": 1481,
+    "sha256": "9293636e37bb33d363f6a34d0f726aae84c800aa69c81e7a33b6f42b9f09afc6"
+  },
+  {
+    "path": "06_项目源码/vite.config.js",
+    "bytes": 244,
+    "sha256": "8f9d2111ff6960f0c741c975f620ea8fda593ebca3df38fc042da23118b19d5a"
+  },
+  {
+    "path": "06_项目源码/仓库场景.code-workspace",
+    "bytes": 41,
+    "sha256": "24a09956fe5639c4305bc1b97500249b943e9a9542538495e815aed5ae804c6a"
+  },
+  {
+    "path": "06_项目源码/启动场景.command",
+    "bytes": 421,
+    "sha256": "b7782e021b3ed9a9a14f44e7762bbccd8bad530e1ddea676ee598b821b4ffafc"
+  },
+  {
+    "path": "06_项目源码/打开工作区.command",
+    "bytes": 148,
+    "sha256": "074e35cbdbdaac3fde8743c1a9501c6ec1614bcecc3bbd4f8b5c2c6b8b5e55e6"
+  },
+  {
+    "path": "07_方法参考/warehouse-scene-evidence技能包.zip",
+    "bytes": 31227,
+    "sha256": "75cad8e70f55a05a9601a59853b4e4dfdfba8b8cdf9c3e7c26d8cfd6f370c866"
+  },
+  {
+    "path": "07_方法参考/书本方法与全流程任务调整.docx",
+    "bytes": 189542,
+    "sha256": "88f999dcd3a76b5521cebcec9e23112f7e87d42674c34a696f32303ceac48adc"
+  },
+  {
+    "path": "07_方法参考/教材方法提取_前半部.md",
+    "bytes": 26878,
+    "sha256": "a7f9dc91017393d8b1d7d9c4ab156803a698a1309e7fb1a03925508d3f077e6c"
+  },
+  {
+    "path": "07_方法参考/教材方法提取_后半部.md",
+    "bytes": 27136,
+    "sha256": "74709f43ed9669c18efc2a7cd6f3ae27442a90acc7a31d405065028e1c7b7323"
+  },
+  {
+    "path": "08_验证记录/交互浏览器检查记录.json",
+    "bytes": 614,
+    "sha256": "4c7e98493fc18244e4800b7ede74f534f38f3937892086551a188bc8d2f2f868"
+  },
+  {
+    "path": "08_验证记录/交付验证说明.json",
+    "bytes": 608,
+    "sha256": "e9375b0ebdceea89cbde0ae7bf7dad70729710a88fbbe5ec0a4c90e5cd388cef"
+  },
+  {
+    "path": "Windows打开工作台.bat",
+    "bytes": 54,
+    "sha256": "23eadd6450203bca13c2bdc6dc9d31cba522e16311f8e217b236f6f68eee2119"
+  },
+  {
+    "path": "启动预览.py",
+    "bytes": 611,
+    "sha256": "c78ea9462640e1287508f2cf68f0a1c9bc5ee15500f957162dfbe4f0028f397a"
+  },
+  {
+    "path": "打开工作台.command",
+    "bytes": 62,
+    "sha256": "5c33cef8fabae9d423f590beae557507ee1998c9a824674a7288b9dbe32a22a9"
+  },
+  {
+    "path": "网页预览/assets/OrbitControls-Cq4OkXll.js",
+    "bytes": 563138,
+    "sha256": "683306b38790b0607818ddec70dd85986201bb16c40f02423af58861b62a41fd"
+  },
+  {
+    "path": "网页预览/assets/handoff-BG_TWsFd.css",
+    "bytes": 17027,
+    "sha256": "16ef1ff2b75e3b54c8e482cac875d213ab76b6e0ed2f65f9eef05bab75849027"
+  },
+  {
+    "path": "网页预览/assets/handoff-DEV3s9kM.js",
+    "bytes": 54354,
+    "sha256": "db01f3bf9f5d714a43958411952f63fab0222e4af16897ff0e5bdbf1ea0ff3d4"
+  },
+  {
+    "path": "网页预览/assets/models/agv-demo.glb",
+    "bytes": 31584,
+    "sha256": "0abb7e2986acaa5814ef64d849651950216050a7528f2dfe4f3c5b28df38153d"
+  },
+  {
+    "path": "网页预览/assets/models/box-unit.glb",
+    "bytes": 2120,
+    "sha256": "ccacf303cf8ff147fcc9fb3dd958e2469f673c304fc3375d4176d1f1840da2ea"
+  },
+  {
+    "path": "网页预览/assets/models/manifest.json",
+    "bytes": 2371,
+    "sha256": "aab5420bfae05f8628a6275533e30911eb0c2f754eaa2addd39c1a10b0b92489"
+  },
+  {
+    "path": "网页预览/assets/models/palletizer-demo.glb",
+    "bytes": 58968,
+    "sha256": "5f256fc24cd805f3ed48b446a9cb14afdd0e8c2223d057c59a07d602047ae652"
+  },
+  {
+    "path": "网页预览/assets/models/warehouse-shell.glb",
+    "bytes": 21748,
+    "sha256": "6e5268479193de5b5129aa71b90f628e6d12de99e9a6ddfdb37dd9d85750615f"
+  },
+  {
+    "path": "网页预览/assets/modulepreload-polyfill-P2Xu9kJm.js",
+    "bytes": 670,
+    "sha256": "418c206484b89b68ef5f067277831e583fc9193a62aadf4de269acaaeb12a85f"
+  },
+  {
+    "path": "网页预览/assets/scene-Dpjdu5z1.js",
+    "bytes": 51554,
+    "sha256": "6c3cd63db3fd5bc601c5798e23672afd40c917dc110c01b73a163e391ccf17a7"
+  },
+  {
+    "path": "网页预览/assets/scene-eE--XW5x.css",
+    "bytes": 6420,
+    "sha256": "a9200afa283921346feb9ce38e42f8d9c2e493ff4bf049eac3c4ef96995e93a9"
+  },
+  {
+    "path": "网页预览/assets/viewer-CooBRDfY.js",
+    "bytes": 1308,
+    "sha256": "0e7e94ca092b015caca199be3a6381bf2a9d4a508a610d0aa184a3fe0385feec"
+  },
+  {
+    "path": "网页预览/handoff-assets/dimensioned-reference.svg",
+    "bytes": 5777,
+    "sha256": "08457680d739f4221453208b17096aeb5b0ceb29c4ae4ec7084695adbef3c8c1"
+  },
+  {
+    "path": "网页预览/handoff-assets/liquid-glass-reference.png",
+    "bytes": 1795909,
+    "sha256": "bb907d3f1b0b4e009ed322d814c88ecc601a47ff0843086bcf6e6becb07c11d8"
+  },
+  {
+    "path": "网页预览/handoff-assets/vgp20-envelope.glb",
+    "bytes": 2328,
+    "sha256": "45cb239eeabe536c654684947f148e5879f609649c057c3ee66aa4f5bc0b546c"
+  },
+  {
+    "path": "网页预览/handoff.html",
+    "bytes": 10094,
+    "sha256": "424707983609d25b1b6fcbcb7ab874b25610baaa03e36d2d18128ee0a37b5b1a"
+  },
+  {
+    "path": "网页预览/index.html",
+    "bytes": 207,
+    "sha256": "ea1eb3cb35badb7e0067e080953b579c17f574405d95e90cb42015f57fde0a83"
+  }
+]

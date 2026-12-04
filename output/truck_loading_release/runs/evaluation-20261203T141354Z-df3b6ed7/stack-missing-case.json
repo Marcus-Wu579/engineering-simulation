@@ -1,0 +1,2443 @@
+{
+  "arrival_boundary": "upstream",
+  "arrivals": [
+    [
+      0.0,
+      "DEEP-0002"
+    ],
+    [
+      5.0,
+      "NEAR-0001"
+    ]
+  ],
+  "comparisons": [
+    {
+      "policy": "fixed",
+      "buffer": 0,
+      "result": {
+        "status": "incomplete",
+        "reason": "no executable move at FIFO head or side buffer",
+        "reason_code": "missing_arrival",
+        "policy": "fixed",
+        "version": 0,
+        "loaded_ids": [],
+        "placements": [],
+        "remaining_ids": [
+          "DEEP-0001",
+          "DEEP-0002",
+          "NEAR-0001"
+        ],
+        "events": [
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "DEEP-0002",
+            "start_s": 0.0,
+            "end_s": 8.0,
+            "time_s": 8.0,
+            "resource": "pick",
+            "queued_s": 0.0
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 0.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "loader",
+            "version": 0
+          },
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "NEAR-0001",
+            "start_s": 8.0,
+            "end_s": 16.0,
+            "time_s": 16.0,
+            "resource": "pick",
+            "queued_s": 3.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "DEEP-0002",
+            "start_s": 8.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "agv",
+            "queued_s": 0.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "NEAR-0001",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "agv",
+            "queued_s": 10.0,
+            "scheduled_end_s": 44.0,
+            "interrupted": true
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "gate"
+          }
+        ],
+        "metrics": {
+          "makespan_s": null,
+          "loaded_count": 0,
+          "repairs": 0,
+          "repair_attempts": 0,
+          "repair_timeouts": 0,
+          "reorder_only": 0,
+          "equivalent_swaps": 0,
+          "waits": 1,
+          "wait_s": 26.0,
+          "buffer_peak": 0,
+          "fifo_peak": 1,
+          "buffer_moves": 0,
+          "decision_ms": [
+            0.00200001522898674
+          ],
+          "loaded_volume_mm3": 0,
+          "clock_s": 26.0,
+          "arrival_boundary": "upstream",
+          "neighborhood_limit": 6,
+          "buffer_wait_s": 18,
+          "timed_buffer_waits": 0,
+          "missing_ids": [
+            "DEEP-0001"
+          ],
+          "waiting_fifo": [
+            "DEEP-0002"
+          ],
+          "side_buffer": [],
+          "future_gate_arrivals": [
+            "NEAR-0001"
+          ],
+          "expected_slot": "DEEP-0001"
+        }
+      }
+    },
+    {
+      "policy": "online",
+      "buffer": 0,
+      "result": {
+        "status": "incomplete",
+        "reason": "manifest units never arrived",
+        "reason_code": "missing_arrival",
+        "policy": "online",
+        "version": 2,
+        "loaded_ids": [
+          "DEEP-0002",
+          "NEAR-0001"
+        ],
+        "placements": [
+          {
+            "id": "DEEP-0002",
+            "x": 30,
+            "y": 30,
+            "z": 0,
+            "dx": 300,
+            "dy": 200,
+            "dz": 120,
+            "orientation": "XYZ"
+          },
+          {
+            "id": "NEAR-0001",
+            "x": 30,
+            "y": 30,
+            "z": 120,
+            "dx": 300,
+            "dy": 200,
+            "dz": 120,
+            "orientation": "XYZ"
+          }
+        ],
+        "remaining_ids": [
+          "DEEP-0001"
+        ],
+        "events": [
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "DEEP-0002",
+            "start_s": 0.0,
+            "end_s": 8.0,
+            "time_s": 8.0,
+            "resource": "pick",
+            "queued_s": 0.0
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 0.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "loader",
+            "version": 0
+          },
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "NEAR-0001",
+            "start_s": 8.0,
+            "end_s": 16.0,
+            "time_s": 16.0,
+            "resource": "pick",
+            "queued_s": 3.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "DEEP-0002",
+            "start_s": 8.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "agv",
+            "queued_s": 0.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "NEAR-0001",
+            "start_s": 26.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "agv",
+            "queued_s": 10.0
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "gate"
+          },
+          {
+            "type": "dispatch",
+            "stage": "dispatch",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": null,
+            "slot_id": "DEEP-0002",
+            "version": 0,
+            "gate_wait_s": 0.0,
+            "pose": {
+              "id": "DEEP-0002",
+              "x": 30,
+              "y": 30,
+              "z": 0,
+              "dx": 300,
+              "dy": 200,
+              "dz": 120,
+              "orientation": "XYZ"
+            }
+          },
+          {
+            "type": "handoff",
+            "stage": "handoff",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 30.0,
+            "time_s": 30.0,
+            "resource": "handoff",
+            "slot_id": "DEEP-0002",
+            "version": 0
+          },
+          {
+            "type": "robot",
+            "stage": "robot",
+            "id": "DEEP-0002",
+            "start_s": 30.0,
+            "end_s": 40.0,
+            "time_s": 40.0,
+            "resource": "robot",
+            "slot_id": "DEEP-0002",
+            "version": 0
+          },
+          {
+            "type": "confirm",
+            "stage": "confirm",
+            "id": "DEEP-0002",
+            "start_s": 40.0,
+            "end_s": 42.0,
+            "time_s": 42.0,
+            "resource": "confirm",
+            "slot_id": "DEEP-0002",
+            "version": 0
+          },
+          {
+            "type": "loaded",
+            "stage": "loaded",
+            "id": "DEEP-0002",
+            "start_s": 42.0,
+            "end_s": 42.0,
+            "time_s": 42.0,
+            "resource": null,
+            "slot_id": "DEEP-0002",
+            "previous_version": 0,
+            "version": 1
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 42.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "loader",
+            "version": 1
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "gate"
+          },
+          {
+            "type": "dispatch",
+            "stage": "dispatch",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": null,
+            "slot_id": "NEAR-0001",
+            "version": 1,
+            "gate_wait_s": 0.0,
+            "pose": {
+              "id": "NEAR-0001",
+              "x": 30,
+              "y": 30,
+              "z": 120,
+              "dx": 300,
+              "dy": 200,
+              "dz": 120,
+              "orientation": "XYZ"
+            }
+          },
+          {
+            "type": "handoff",
+            "stage": "handoff",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 48.0,
+            "time_s": 48.0,
+            "resource": "handoff",
+            "slot_id": "NEAR-0001",
+            "version": 1
+          },
+          {
+            "type": "robot",
+            "stage": "robot",
+            "id": "NEAR-0001",
+            "start_s": 48.0,
+            "end_s": 58.0,
+            "time_s": 58.0,
+            "resource": "robot",
+            "slot_id": "NEAR-0001",
+            "version": 1
+          },
+          {
+            "type": "confirm",
+            "stage": "confirm",
+            "id": "NEAR-0001",
+            "start_s": 58.0,
+            "end_s": 60.0,
+            "time_s": 60.0,
+            "resource": "confirm",
+            "slot_id": "NEAR-0001",
+            "version": 1
+          },
+          {
+            "type": "loaded",
+            "stage": "loaded",
+            "id": "NEAR-0001",
+            "start_s": 60.0,
+            "end_s": 60.0,
+            "time_s": 60.0,
+            "resource": null,
+            "slot_id": "NEAR-0001",
+            "previous_version": 1,
+            "version": 2
+          }
+        ],
+        "metrics": {
+          "makespan_s": null,
+          "loaded_count": 2,
+          "repairs": 0,
+          "repair_attempts": 0,
+          "repair_timeouts": 0,
+          "reorder_only": 0,
+          "equivalent_swaps": 0,
+          "waits": 2,
+          "wait_s": 28.0,
+          "buffer_peak": 0,
+          "fifo_peak": 1,
+          "buffer_moves": 0,
+          "decision_ms": [
+            0.11909997556358576,
+            0.27930003125220537
+          ],
+          "loaded_volume_mm3": 14400000,
+          "clock_s": 60.0,
+          "arrival_boundary": "upstream",
+          "neighborhood_limit": 6,
+          "buffer_wait_s": 18,
+          "timed_buffer_waits": 0,
+          "missing_ids": [
+            "DEEP-0001"
+          ]
+        }
+      }
+    },
+    {
+      "policy": "repair",
+      "buffer": 0,
+      "result": {
+        "status": "incomplete",
+        "reason": "manifest units never arrived",
+        "reason_code": "missing_arrival",
+        "policy": "repair",
+        "version": 4,
+        "loaded_ids": [
+          "DEEP-0002",
+          "NEAR-0001"
+        ],
+        "placements": [
+          {
+            "id": "DEEP-0002",
+            "x": 30,
+            "y": 30,
+            "z": 0,
+            "dx": 300,
+            "dy": 200,
+            "dz": 120,
+            "orientation": "XYZ"
+          },
+          {
+            "id": "NEAR-0001",
+            "x": 30,
+            "y": 30,
+            "z": 120,
+            "dx": 300,
+            "dy": 200,
+            "dz": 120,
+            "orientation": "XYZ"
+          }
+        ],
+        "remaining_ids": [
+          "DEEP-0001"
+        ],
+        "events": [
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "DEEP-0002",
+            "start_s": 0.0,
+            "end_s": 8.0,
+            "time_s": 8.0,
+            "resource": "pick",
+            "queued_s": 0.0
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 0.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "loader",
+            "version": 0
+          },
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "NEAR-0001",
+            "start_s": 8.0,
+            "end_s": 16.0,
+            "time_s": 16.0,
+            "resource": "pick",
+            "queued_s": 3.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "DEEP-0002",
+            "start_s": 8.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "agv",
+            "queued_s": 0.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "NEAR-0001",
+            "start_s": 26.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "agv",
+            "queued_s": 10.0
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "gate"
+          },
+          {
+            "type": "repair_commit",
+            "stage": "repair_commit",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": null,
+            "previous_version": 0,
+            "version": 1,
+            "neighborhood_ids": [
+              "DEEP-0001",
+              "DEEP-0002"
+            ],
+            "frozen_unloaded_count": 1,
+            "frozen_loaded_count": 0,
+            "requested_id": "DEEP-0002",
+            "strategies_tried": [
+              "compact"
+            ],
+            "budget_ms": 150.0,
+            "moved_ids": [
+              "DEEP-0001",
+              "DEEP-0002"
+            ],
+            "elapsed_ms": 0.4675000673159957,
+            "moved_from": {
+              "DEEP-0001": {
+                "id": "DEEP-0001",
+                "x": 30,
+                "y": 30,
+                "z": 0,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              },
+              "DEEP-0002": {
+                "id": "DEEP-0002",
+                "x": 30,
+                "y": 30,
+                "z": 120,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              }
+            },
+            "moved_to": {
+              "DEEP-0001": {
+                "id": "DEEP-0001",
+                "x": 30,
+                "y": 30,
+                "z": 120,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              },
+              "DEEP-0002": {
+                "id": "DEEP-0002",
+                "x": 30,
+                "y": 30,
+                "z": 0,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              }
+            },
+            "reserved_ids": [
+              "NEAR-0001"
+            ],
+            "completed_prefix": []
+          },
+          {
+            "type": "dispatch",
+            "stage": "dispatch",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": null,
+            "slot_id": "DEEP-0002",
+            "version": 1,
+            "gate_wait_s": 0.0,
+            "pose": {
+              "id": "DEEP-0002",
+              "x": 30,
+              "y": 30,
+              "z": 0,
+              "dx": 300,
+              "dy": 200,
+              "dz": 120,
+              "orientation": "XYZ"
+            }
+          },
+          {
+            "type": "handoff",
+            "stage": "handoff",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 30.0,
+            "time_s": 30.0,
+            "resource": "handoff",
+            "slot_id": "DEEP-0002",
+            "version": 1
+          },
+          {
+            "type": "robot",
+            "stage": "robot",
+            "id": "DEEP-0002",
+            "start_s": 30.0,
+            "end_s": 40.0,
+            "time_s": 40.0,
+            "resource": "robot",
+            "slot_id": "DEEP-0002",
+            "version": 1
+          },
+          {
+            "type": "confirm",
+            "stage": "confirm",
+            "id": "DEEP-0002",
+            "start_s": 40.0,
+            "end_s": 42.0,
+            "time_s": 42.0,
+            "resource": "confirm",
+            "slot_id": "DEEP-0002",
+            "version": 1
+          },
+          {
+            "type": "loaded",
+            "stage": "loaded",
+            "id": "DEEP-0002",
+            "start_s": 42.0,
+            "end_s": 42.0,
+            "time_s": 42.0,
+            "resource": null,
+            "slot_id": "DEEP-0002",
+            "previous_version": 1,
+            "version": 2
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 42.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "loader",
+            "version": 2
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "gate"
+          },
+          {
+            "type": "repair_commit",
+            "stage": "repair_commit",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": null,
+            "previous_version": 2,
+            "version": 3,
+            "neighborhood_ids": [
+              "DEEP-0001",
+              "NEAR-0001"
+            ],
+            "frozen_unloaded_count": 0,
+            "frozen_loaded_count": 1,
+            "requested_id": "NEAR-0001",
+            "strategies_tried": [
+              "compact"
+            ],
+            "budget_ms": 150.0,
+            "moved_ids": [
+              "DEEP-0001",
+              "NEAR-0001"
+            ],
+            "elapsed_ms": 0.5541000282391906,
+            "moved_from": {
+              "DEEP-0001": {
+                "id": "DEEP-0001",
+                "x": 30,
+                "y": 30,
+                "z": 120,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              },
+              "NEAR-0001": {
+                "id": "NEAR-0001",
+                "x": 30,
+                "y": 30,
+                "z": 240,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              }
+            },
+            "moved_to": {
+              "DEEP-0001": {
+                "id": "DEEP-0001",
+                "x": 30,
+                "y": 30,
+                "z": 240,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              },
+              "NEAR-0001": {
+                "id": "NEAR-0001",
+                "x": 30,
+                "y": 30,
+                "z": 120,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              }
+            },
+            "reserved_ids": [],
+            "completed_prefix": [
+              "DEEP-0002"
+            ]
+          },
+          {
+            "type": "dispatch",
+            "stage": "dispatch",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": null,
+            "slot_id": "NEAR-0001",
+            "version": 3,
+            "gate_wait_s": 0.0,
+            "pose": {
+              "id": "NEAR-0001",
+              "x": 30,
+              "y": 30,
+              "z": 120,
+              "dx": 300,
+              "dy": 200,
+              "dz": 120,
+              "orientation": "XYZ"
+            }
+          },
+          {
+            "type": "handoff",
+            "stage": "handoff",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 48.0,
+            "time_s": 48.0,
+            "resource": "handoff",
+            "slot_id": "NEAR-0001",
+            "version": 3
+          },
+          {
+            "type": "robot",
+            "stage": "robot",
+            "id": "NEAR-0001",
+            "start_s": 48.0,
+            "end_s": 58.0,
+            "time_s": 58.0,
+            "resource": "robot",
+            "slot_id": "NEAR-0001",
+            "version": 3
+          },
+          {
+            "type": "confirm",
+            "stage": "confirm",
+            "id": "NEAR-0001",
+            "start_s": 58.0,
+            "end_s": 60.0,
+            "time_s": 60.0,
+            "resource": "confirm",
+            "slot_id": "NEAR-0001",
+            "version": 3
+          },
+          {
+            "type": "loaded",
+            "stage": "loaded",
+            "id": "NEAR-0001",
+            "start_s": 60.0,
+            "end_s": 60.0,
+            "time_s": 60.0,
+            "resource": null,
+            "slot_id": "NEAR-0001",
+            "previous_version": 3,
+            "version": 4
+          }
+        ],
+        "metrics": {
+          "makespan_s": null,
+          "loaded_count": 2,
+          "repairs": 2,
+          "repair_attempts": 2,
+          "repair_timeouts": 0,
+          "reorder_only": 0,
+          "equivalent_swaps": 0,
+          "waits": 2,
+          "wait_s": 28.0,
+          "buffer_peak": 0,
+          "fifo_peak": 1,
+          "buffer_moves": 0,
+          "decision_ms": [
+            0.4803999327123165,
+            0.5666000070050359
+          ],
+          "loaded_volume_mm3": 14400000,
+          "clock_s": 60.0,
+          "arrival_boundary": "upstream",
+          "neighborhood_limit": 6,
+          "buffer_wait_s": 18,
+          "timed_buffer_waits": 0,
+          "missing_ids": [
+            "DEEP-0001"
+          ]
+        }
+      }
+    },
+    {
+      "policy": "hybrid",
+      "buffer": 0,
+      "result": {
+        "status": "incomplete",
+        "reason": "manifest units never arrived",
+        "reason_code": "missing_arrival",
+        "policy": "hybrid",
+        "version": 3,
+        "loaded_ids": [
+          "DEEP-0002",
+          "NEAR-0001"
+        ],
+        "placements": [
+          {
+            "id": "DEEP-0002",
+            "x": 30,
+            "y": 30,
+            "z": 0,
+            "dx": 300,
+            "dy": 200,
+            "dz": 120,
+            "orientation": "XYZ"
+          },
+          {
+            "id": "NEAR-0001",
+            "x": 30,
+            "y": 30,
+            "z": 120,
+            "dx": 300,
+            "dy": 200,
+            "dz": 120,
+            "orientation": "XYZ"
+          }
+        ],
+        "remaining_ids": [
+          "DEEP-0001"
+        ],
+        "events": [
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "DEEP-0002",
+            "start_s": 0.0,
+            "end_s": 8.0,
+            "time_s": 8.0,
+            "resource": "pick",
+            "queued_s": 0.0
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 0.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "loader",
+            "version": 0
+          },
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "NEAR-0001",
+            "start_s": 8.0,
+            "end_s": 16.0,
+            "time_s": 16.0,
+            "resource": "pick",
+            "queued_s": 3.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "DEEP-0002",
+            "start_s": 8.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "agv",
+            "queued_s": 0.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "NEAR-0001",
+            "start_s": 26.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "agv",
+            "queued_s": 10.0
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "gate"
+          },
+          {
+            "type": "dispatch",
+            "stage": "dispatch",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": null,
+            "slot_id": "DEEP-0001",
+            "version": 0,
+            "gate_wait_s": 0.0,
+            "pose": {
+              "id": "DEEP-0002",
+              "x": 30,
+              "y": 30,
+              "z": 0,
+              "dx": 300,
+              "dy": 200,
+              "dz": 120,
+              "orientation": "XYZ"
+            }
+          },
+          {
+            "type": "handoff",
+            "stage": "handoff",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 30.0,
+            "time_s": 30.0,
+            "resource": "handoff",
+            "slot_id": "DEEP-0001",
+            "version": 0
+          },
+          {
+            "type": "robot",
+            "stage": "robot",
+            "id": "DEEP-0002",
+            "start_s": 30.0,
+            "end_s": 40.0,
+            "time_s": 40.0,
+            "resource": "robot",
+            "slot_id": "DEEP-0001",
+            "version": 0
+          },
+          {
+            "type": "confirm",
+            "stage": "confirm",
+            "id": "DEEP-0002",
+            "start_s": 40.0,
+            "end_s": 42.0,
+            "time_s": 42.0,
+            "resource": "confirm",
+            "slot_id": "DEEP-0001",
+            "version": 0
+          },
+          {
+            "type": "loaded",
+            "stage": "loaded",
+            "id": "DEEP-0002",
+            "start_s": 42.0,
+            "end_s": 42.0,
+            "time_s": 42.0,
+            "resource": null,
+            "slot_id": "DEEP-0001",
+            "previous_version": 0,
+            "version": 1
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 42.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "loader",
+            "version": 1
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "gate"
+          },
+          {
+            "type": "repair_commit",
+            "stage": "repair_commit",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": null,
+            "previous_version": 1,
+            "version": 2,
+            "neighborhood_ids": [
+              "DEEP-0001",
+              "NEAR-0001"
+            ],
+            "frozen_unloaded_count": 0,
+            "frozen_loaded_count": 1,
+            "requested_id": "NEAR-0001",
+            "strategies_tried": [
+              "compact"
+            ],
+            "budget_ms": 150.0,
+            "moved_ids": [
+              "DEEP-0001",
+              "NEAR-0001"
+            ],
+            "elapsed_ms": 0.5559999262914062,
+            "moved_from": {
+              "DEEP-0001": {
+                "id": "DEEP-0001",
+                "x": 30,
+                "y": 30,
+                "z": 120,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              },
+              "NEAR-0001": {
+                "id": "NEAR-0001",
+                "x": 30,
+                "y": 30,
+                "z": 240,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              }
+            },
+            "moved_to": {
+              "DEEP-0001": {
+                "id": "DEEP-0001",
+                "x": 30,
+                "y": 30,
+                "z": 240,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              },
+              "NEAR-0001": {
+                "id": "NEAR-0001",
+                "x": 30,
+                "y": 30,
+                "z": 120,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              }
+            },
+            "reserved_ids": [],
+            "completed_prefix": [
+              "DEEP-0002"
+            ]
+          },
+          {
+            "type": "dispatch",
+            "stage": "dispatch",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": null,
+            "slot_id": "NEAR-0001",
+            "version": 2,
+            "gate_wait_s": 0.0,
+            "pose": {
+              "id": "NEAR-0001",
+              "x": 30,
+              "y": 30,
+              "z": 120,
+              "dx": 300,
+              "dy": 200,
+              "dz": 120,
+              "orientation": "XYZ"
+            }
+          },
+          {
+            "type": "handoff",
+            "stage": "handoff",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 48.0,
+            "time_s": 48.0,
+            "resource": "handoff",
+            "slot_id": "NEAR-0001",
+            "version": 2
+          },
+          {
+            "type": "robot",
+            "stage": "robot",
+            "id": "NEAR-0001",
+            "start_s": 48.0,
+            "end_s": 58.0,
+            "time_s": 58.0,
+            "resource": "robot",
+            "slot_id": "NEAR-0001",
+            "version": 2
+          },
+          {
+            "type": "confirm",
+            "stage": "confirm",
+            "id": "NEAR-0001",
+            "start_s": 58.0,
+            "end_s": 60.0,
+            "time_s": 60.0,
+            "resource": "confirm",
+            "slot_id": "NEAR-0001",
+            "version": 2
+          },
+          {
+            "type": "loaded",
+            "stage": "loaded",
+            "id": "NEAR-0001",
+            "start_s": 60.0,
+            "end_s": 60.0,
+            "time_s": 60.0,
+            "resource": null,
+            "slot_id": "NEAR-0001",
+            "previous_version": 2,
+            "version": 3
+          }
+        ],
+        "metrics": {
+          "makespan_s": null,
+          "loaded_count": 2,
+          "repairs": 1,
+          "repair_attempts": 1,
+          "repair_timeouts": 0,
+          "reorder_only": 1,
+          "equivalent_swaps": 1,
+          "waits": 2,
+          "wait_s": 28.0,
+          "buffer_peak": 0,
+          "fifo_peak": 1,
+          "buffer_moves": 0,
+          "decision_ms": [
+            0.032100011594593525,
+            0.5760000785812736
+          ],
+          "loaded_volume_mm3": 14400000,
+          "clock_s": 60.0,
+          "arrival_boundary": "upstream",
+          "neighborhood_limit": 6,
+          "buffer_wait_s": 18,
+          "timed_buffer_waits": 0,
+          "missing_ids": [
+            "DEEP-0001"
+          ]
+        }
+      }
+    },
+    {
+      "policy": "fixed",
+      "buffer": 1,
+      "result": {
+        "status": "incomplete",
+        "reason": "no executable move at FIFO head or side buffer",
+        "reason_code": "missing_arrival",
+        "policy": "fixed",
+        "version": 0,
+        "loaded_ids": [],
+        "placements": [],
+        "remaining_ids": [
+          "DEEP-0001",
+          "DEEP-0002",
+          "NEAR-0001"
+        ],
+        "events": [
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "DEEP-0002",
+            "start_s": 0.0,
+            "end_s": 8.0,
+            "time_s": 8.0,
+            "resource": "pick",
+            "queued_s": 0.0
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 0.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "loader",
+            "version": 0
+          },
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "NEAR-0001",
+            "start_s": 8.0,
+            "end_s": 16.0,
+            "time_s": 16.0,
+            "resource": "pick",
+            "queued_s": 3.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "DEEP-0002",
+            "start_s": 8.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "agv",
+            "queued_s": 0.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "NEAR-0001",
+            "start_s": 26.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "agv",
+            "queued_s": 10.0
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "gate"
+          },
+          {
+            "type": "buffer_in",
+            "stage": "buffer_in",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 28.0,
+            "time_s": 28.0,
+            "resource": "gate",
+            "version": 0
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 28.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "loader",
+            "version": 0
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "gate"
+          }
+        ],
+        "metrics": {
+          "makespan_s": null,
+          "loaded_count": 0,
+          "repairs": 0,
+          "repair_attempts": 0,
+          "repair_timeouts": 0,
+          "reorder_only": 0,
+          "equivalent_swaps": 0,
+          "waits": 2,
+          "wait_s": 42.0,
+          "buffer_peak": 1,
+          "fifo_peak": 1,
+          "buffer_moves": 1,
+          "decision_ms": [
+            0.001900014467537403,
+            0.001400010660290718,
+            0.001200009137392044
+          ],
+          "loaded_volume_mm3": 0,
+          "clock_s": 44.0,
+          "arrival_boundary": "upstream",
+          "neighborhood_limit": 6,
+          "buffer_wait_s": 18,
+          "timed_buffer_waits": 0,
+          "missing_ids": [
+            "DEEP-0001"
+          ],
+          "waiting_fifo": [
+            "NEAR-0001"
+          ],
+          "side_buffer": [
+            "DEEP-0002"
+          ],
+          "future_gate_arrivals": [],
+          "expected_slot": "DEEP-0001"
+        }
+      }
+    },
+    {
+      "policy": "online",
+      "buffer": 1,
+      "result": {
+        "status": "incomplete",
+        "reason": "manifest units never arrived",
+        "reason_code": "missing_arrival",
+        "policy": "online",
+        "version": 2,
+        "loaded_ids": [
+          "DEEP-0002",
+          "NEAR-0001"
+        ],
+        "placements": [
+          {
+            "id": "DEEP-0002",
+            "x": 30,
+            "y": 30,
+            "z": 0,
+            "dx": 300,
+            "dy": 200,
+            "dz": 120,
+            "orientation": "XYZ"
+          },
+          {
+            "id": "NEAR-0001",
+            "x": 30,
+            "y": 30,
+            "z": 120,
+            "dx": 300,
+            "dy": 200,
+            "dz": 120,
+            "orientation": "XYZ"
+          }
+        ],
+        "remaining_ids": [
+          "DEEP-0001"
+        ],
+        "events": [
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "DEEP-0002",
+            "start_s": 0.0,
+            "end_s": 8.0,
+            "time_s": 8.0,
+            "resource": "pick",
+            "queued_s": 0.0
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 0.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "loader",
+            "version": 0
+          },
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "NEAR-0001",
+            "start_s": 8.0,
+            "end_s": 16.0,
+            "time_s": 16.0,
+            "resource": "pick",
+            "queued_s": 3.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "DEEP-0002",
+            "start_s": 8.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "agv",
+            "queued_s": 0.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "NEAR-0001",
+            "start_s": 26.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "agv",
+            "queued_s": 10.0
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "gate"
+          },
+          {
+            "type": "dispatch",
+            "stage": "dispatch",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": null,
+            "slot_id": "DEEP-0002",
+            "version": 0,
+            "gate_wait_s": 0.0,
+            "pose": {
+              "id": "DEEP-0002",
+              "x": 30,
+              "y": 30,
+              "z": 0,
+              "dx": 300,
+              "dy": 200,
+              "dz": 120,
+              "orientation": "XYZ"
+            }
+          },
+          {
+            "type": "handoff",
+            "stage": "handoff",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 30.0,
+            "time_s": 30.0,
+            "resource": "handoff",
+            "slot_id": "DEEP-0002",
+            "version": 0
+          },
+          {
+            "type": "robot",
+            "stage": "robot",
+            "id": "DEEP-0002",
+            "start_s": 30.0,
+            "end_s": 40.0,
+            "time_s": 40.0,
+            "resource": "robot",
+            "slot_id": "DEEP-0002",
+            "version": 0
+          },
+          {
+            "type": "confirm",
+            "stage": "confirm",
+            "id": "DEEP-0002",
+            "start_s": 40.0,
+            "end_s": 42.0,
+            "time_s": 42.0,
+            "resource": "confirm",
+            "slot_id": "DEEP-0002",
+            "version": 0
+          },
+          {
+            "type": "loaded",
+            "stage": "loaded",
+            "id": "DEEP-0002",
+            "start_s": 42.0,
+            "end_s": 42.0,
+            "time_s": 42.0,
+            "resource": null,
+            "slot_id": "DEEP-0002",
+            "previous_version": 0,
+            "version": 1
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 42.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "loader",
+            "version": 1
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "gate"
+          },
+          {
+            "type": "dispatch",
+            "stage": "dispatch",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": null,
+            "slot_id": "NEAR-0001",
+            "version": 1,
+            "gate_wait_s": 0.0,
+            "pose": {
+              "id": "NEAR-0001",
+              "x": 30,
+              "y": 30,
+              "z": 120,
+              "dx": 300,
+              "dy": 200,
+              "dz": 120,
+              "orientation": "XYZ"
+            }
+          },
+          {
+            "type": "handoff",
+            "stage": "handoff",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 48.0,
+            "time_s": 48.0,
+            "resource": "handoff",
+            "slot_id": "NEAR-0001",
+            "version": 1
+          },
+          {
+            "type": "robot",
+            "stage": "robot",
+            "id": "NEAR-0001",
+            "start_s": 48.0,
+            "end_s": 58.0,
+            "time_s": 58.0,
+            "resource": "robot",
+            "slot_id": "NEAR-0001",
+            "version": 1
+          },
+          {
+            "type": "confirm",
+            "stage": "confirm",
+            "id": "NEAR-0001",
+            "start_s": 58.0,
+            "end_s": 60.0,
+            "time_s": 60.0,
+            "resource": "confirm",
+            "slot_id": "NEAR-0001",
+            "version": 1
+          },
+          {
+            "type": "loaded",
+            "stage": "loaded",
+            "id": "NEAR-0001",
+            "start_s": 60.0,
+            "end_s": 60.0,
+            "time_s": 60.0,
+            "resource": null,
+            "slot_id": "NEAR-0001",
+            "previous_version": 1,
+            "version": 2
+          }
+        ],
+        "metrics": {
+          "makespan_s": null,
+          "loaded_count": 2,
+          "repairs": 0,
+          "repair_attempts": 0,
+          "repair_timeouts": 0,
+          "reorder_only": 0,
+          "equivalent_swaps": 0,
+          "waits": 2,
+          "wait_s": 28.0,
+          "buffer_peak": 0,
+          "fifo_peak": 1,
+          "buffer_moves": 0,
+          "decision_ms": [
+            0.09410001803189516,
+            0.20030001178383827
+          ],
+          "loaded_volume_mm3": 14400000,
+          "clock_s": 60.0,
+          "arrival_boundary": "upstream",
+          "neighborhood_limit": 6,
+          "buffer_wait_s": 18,
+          "timed_buffer_waits": 0,
+          "missing_ids": [
+            "DEEP-0001"
+          ]
+        }
+      }
+    },
+    {
+      "policy": "repair",
+      "buffer": 1,
+      "result": {
+        "status": "incomplete",
+        "reason": "manifest units never arrived",
+        "reason_code": "missing_arrival",
+        "policy": "repair",
+        "version": 4,
+        "loaded_ids": [
+          "DEEP-0002",
+          "NEAR-0001"
+        ],
+        "placements": [
+          {
+            "id": "DEEP-0002",
+            "x": 30,
+            "y": 30,
+            "z": 0,
+            "dx": 300,
+            "dy": 200,
+            "dz": 120,
+            "orientation": "XYZ"
+          },
+          {
+            "id": "NEAR-0001",
+            "x": 30,
+            "y": 30,
+            "z": 120,
+            "dx": 300,
+            "dy": 200,
+            "dz": 120,
+            "orientation": "XYZ"
+          }
+        ],
+        "remaining_ids": [
+          "DEEP-0001"
+        ],
+        "events": [
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "DEEP-0002",
+            "start_s": 0.0,
+            "end_s": 8.0,
+            "time_s": 8.0,
+            "resource": "pick",
+            "queued_s": 0.0
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 0.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "loader",
+            "version": 0
+          },
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "NEAR-0001",
+            "start_s": 8.0,
+            "end_s": 16.0,
+            "time_s": 16.0,
+            "resource": "pick",
+            "queued_s": 3.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "DEEP-0002",
+            "start_s": 8.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "agv",
+            "queued_s": 0.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "NEAR-0001",
+            "start_s": 26.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "agv",
+            "queued_s": 10.0
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "gate"
+          },
+          {
+            "type": "repair_commit",
+            "stage": "repair_commit",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": null,
+            "previous_version": 0,
+            "version": 1,
+            "neighborhood_ids": [
+              "DEEP-0001",
+              "DEEP-0002"
+            ],
+            "frozen_unloaded_count": 1,
+            "frozen_loaded_count": 0,
+            "requested_id": "DEEP-0002",
+            "strategies_tried": [
+              "compact"
+            ],
+            "budget_ms": 150.0,
+            "moved_ids": [
+              "DEEP-0001",
+              "DEEP-0002"
+            ],
+            "elapsed_ms": 0.4558999789878726,
+            "moved_from": {
+              "DEEP-0001": {
+                "id": "DEEP-0001",
+                "x": 30,
+                "y": 30,
+                "z": 0,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              },
+              "DEEP-0002": {
+                "id": "DEEP-0002",
+                "x": 30,
+                "y": 30,
+                "z": 120,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              }
+            },
+            "moved_to": {
+              "DEEP-0001": {
+                "id": "DEEP-0001",
+                "x": 30,
+                "y": 30,
+                "z": 120,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              },
+              "DEEP-0002": {
+                "id": "DEEP-0002",
+                "x": 30,
+                "y": 30,
+                "z": 0,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              }
+            },
+            "reserved_ids": [
+              "NEAR-0001"
+            ],
+            "completed_prefix": []
+          },
+          {
+            "type": "dispatch",
+            "stage": "dispatch",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": null,
+            "slot_id": "DEEP-0002",
+            "version": 1,
+            "gate_wait_s": 0.0,
+            "pose": {
+              "id": "DEEP-0002",
+              "x": 30,
+              "y": 30,
+              "z": 0,
+              "dx": 300,
+              "dy": 200,
+              "dz": 120,
+              "orientation": "XYZ"
+            }
+          },
+          {
+            "type": "handoff",
+            "stage": "handoff",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 30.0,
+            "time_s": 30.0,
+            "resource": "handoff",
+            "slot_id": "DEEP-0002",
+            "version": 1
+          },
+          {
+            "type": "robot",
+            "stage": "robot",
+            "id": "DEEP-0002",
+            "start_s": 30.0,
+            "end_s": 40.0,
+            "time_s": 40.0,
+            "resource": "robot",
+            "slot_id": "DEEP-0002",
+            "version": 1
+          },
+          {
+            "type": "confirm",
+            "stage": "confirm",
+            "id": "DEEP-0002",
+            "start_s": 40.0,
+            "end_s": 42.0,
+            "time_s": 42.0,
+            "resource": "confirm",
+            "slot_id": "DEEP-0002",
+            "version": 1
+          },
+          {
+            "type": "loaded",
+            "stage": "loaded",
+            "id": "DEEP-0002",
+            "start_s": 42.0,
+            "end_s": 42.0,
+            "time_s": 42.0,
+            "resource": null,
+            "slot_id": "DEEP-0002",
+            "previous_version": 1,
+            "version": 2
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 42.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "loader",
+            "version": 2
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "gate"
+          },
+          {
+            "type": "repair_commit",
+            "stage": "repair_commit",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": null,
+            "previous_version": 2,
+            "version": 3,
+            "neighborhood_ids": [
+              "DEEP-0001",
+              "NEAR-0001"
+            ],
+            "frozen_unloaded_count": 0,
+            "frozen_loaded_count": 1,
+            "requested_id": "NEAR-0001",
+            "strategies_tried": [
+              "compact"
+            ],
+            "budget_ms": 150.0,
+            "moved_ids": [
+              "DEEP-0001",
+              "NEAR-0001"
+            ],
+            "elapsed_ms": 0.5517000099644065,
+            "moved_from": {
+              "DEEP-0001": {
+                "id": "DEEP-0001",
+                "x": 30,
+                "y": 30,
+                "z": 120,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              },
+              "NEAR-0001": {
+                "id": "NEAR-0001",
+                "x": 30,
+                "y": 30,
+                "z": 240,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              }
+            },
+            "moved_to": {
+              "DEEP-0001": {
+                "id": "DEEP-0001",
+                "x": 30,
+                "y": 30,
+                "z": 240,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              },
+              "NEAR-0001": {
+                "id": "NEAR-0001",
+                "x": 30,
+                "y": 30,
+                "z": 120,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              }
+            },
+            "reserved_ids": [],
+            "completed_prefix": [
+              "DEEP-0002"
+            ]
+          },
+          {
+            "type": "dispatch",
+            "stage": "dispatch",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": null,
+            "slot_id": "NEAR-0001",
+            "version": 3,
+            "gate_wait_s": 0.0,
+            "pose": {
+              "id": "NEAR-0001",
+              "x": 30,
+              "y": 30,
+              "z": 120,
+              "dx": 300,
+              "dy": 200,
+              "dz": 120,
+              "orientation": "XYZ"
+            }
+          },
+          {
+            "type": "handoff",
+            "stage": "handoff",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 48.0,
+            "time_s": 48.0,
+            "resource": "handoff",
+            "slot_id": "NEAR-0001",
+            "version": 3
+          },
+          {
+            "type": "robot",
+            "stage": "robot",
+            "id": "NEAR-0001",
+            "start_s": 48.0,
+            "end_s": 58.0,
+            "time_s": 58.0,
+            "resource": "robot",
+            "slot_id": "NEAR-0001",
+            "version": 3
+          },
+          {
+            "type": "confirm",
+            "stage": "confirm",
+            "id": "NEAR-0001",
+            "start_s": 58.0,
+            "end_s": 60.0,
+            "time_s": 60.0,
+            "resource": "confirm",
+            "slot_id": "NEAR-0001",
+            "version": 3
+          },
+          {
+            "type": "loaded",
+            "stage": "loaded",
+            "id": "NEAR-0001",
+            "start_s": 60.0,
+            "end_s": 60.0,
+            "time_s": 60.0,
+            "resource": null,
+            "slot_id": "NEAR-0001",
+            "previous_version": 3,
+            "version": 4
+          }
+        ],
+        "metrics": {
+          "makespan_s": null,
+          "loaded_count": 2,
+          "repairs": 2,
+          "repair_attempts": 2,
+          "repair_timeouts": 0,
+          "reorder_only": 0,
+          "equivalent_swaps": 0,
+          "waits": 2,
+          "wait_s": 28.0,
+          "buffer_peak": 0,
+          "fifo_peak": 1,
+          "buffer_moves": 0,
+          "decision_ms": [
+            0.46770006883889437,
+            0.5639999872073531
+          ],
+          "loaded_volume_mm3": 14400000,
+          "clock_s": 60.0,
+          "arrival_boundary": "upstream",
+          "neighborhood_limit": 6,
+          "buffer_wait_s": 18,
+          "timed_buffer_waits": 0,
+          "missing_ids": [
+            "DEEP-0001"
+          ]
+        }
+      }
+    },
+    {
+      "policy": "hybrid",
+      "buffer": 1,
+      "result": {
+        "status": "incomplete",
+        "reason": "manifest units never arrived",
+        "reason_code": "missing_arrival",
+        "policy": "hybrid",
+        "version": 3,
+        "loaded_ids": [
+          "DEEP-0002",
+          "NEAR-0001"
+        ],
+        "placements": [
+          {
+            "id": "DEEP-0002",
+            "x": 30,
+            "y": 30,
+            "z": 0,
+            "dx": 300,
+            "dy": 200,
+            "dz": 120,
+            "orientation": "XYZ"
+          },
+          {
+            "id": "NEAR-0001",
+            "x": 30,
+            "y": 30,
+            "z": 120,
+            "dx": 300,
+            "dy": 200,
+            "dz": 120,
+            "orientation": "XYZ"
+          }
+        ],
+        "remaining_ids": [
+          "DEEP-0001"
+        ],
+        "events": [
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "DEEP-0002",
+            "start_s": 0.0,
+            "end_s": 8.0,
+            "time_s": 8.0,
+            "resource": "pick",
+            "queued_s": 0.0
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 0.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "loader",
+            "version": 0
+          },
+          {
+            "type": "pick",
+            "stage": "pick",
+            "id": "NEAR-0001",
+            "start_s": 8.0,
+            "end_s": 16.0,
+            "time_s": 16.0,
+            "resource": "pick",
+            "queued_s": 3.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "DEEP-0002",
+            "start_s": 8.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "agv",
+            "queued_s": 0.0
+          },
+          {
+            "type": "agv",
+            "stage": "agv",
+            "id": "NEAR-0001",
+            "start_s": 26.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "agv",
+            "queued_s": 10.0
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": "gate"
+          },
+          {
+            "type": "dispatch",
+            "stage": "dispatch",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 26.0,
+            "time_s": 26.0,
+            "resource": null,
+            "slot_id": "DEEP-0001",
+            "version": 0,
+            "gate_wait_s": 0.0,
+            "pose": {
+              "id": "DEEP-0002",
+              "x": 30,
+              "y": 30,
+              "z": 0,
+              "dx": 300,
+              "dy": 200,
+              "dz": 120,
+              "orientation": "XYZ"
+            }
+          },
+          {
+            "type": "handoff",
+            "stage": "handoff",
+            "id": "DEEP-0002",
+            "start_s": 26.0,
+            "end_s": 30.0,
+            "time_s": 30.0,
+            "resource": "handoff",
+            "slot_id": "DEEP-0001",
+            "version": 0
+          },
+          {
+            "type": "robot",
+            "stage": "robot",
+            "id": "DEEP-0002",
+            "start_s": 30.0,
+            "end_s": 40.0,
+            "time_s": 40.0,
+            "resource": "robot",
+            "slot_id": "DEEP-0001",
+            "version": 0
+          },
+          {
+            "type": "confirm",
+            "stage": "confirm",
+            "id": "DEEP-0002",
+            "start_s": 40.0,
+            "end_s": 42.0,
+            "time_s": 42.0,
+            "resource": "confirm",
+            "slot_id": "DEEP-0001",
+            "version": 0
+          },
+          {
+            "type": "loaded",
+            "stage": "loaded",
+            "id": "DEEP-0002",
+            "start_s": 42.0,
+            "end_s": 42.0,
+            "time_s": 42.0,
+            "resource": null,
+            "slot_id": "DEEP-0001",
+            "previous_version": 0,
+            "version": 1
+          },
+          {
+            "type": "wait_arrival",
+            "stage": "wait_arrival",
+            "id": null,
+            "start_s": 42.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "loader",
+            "version": 1
+          },
+          {
+            "type": "arrive_gate",
+            "stage": "arrive_gate",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 44.0,
+            "time_s": 44.0,
+            "resource": "gate"
+          },
+          {
+            "type": "buffer_in",
+            "stage": "buffer_in",
+            "id": "NEAR-0001",
+            "start_s": 44.0,
+            "end_s": 46.0,
+            "time_s": 46.0,
+            "resource": "gate",
+            "version": 1
+          },
+          {
+            "type": "wait_buffer",
+            "stage": "wait_buffer",
+            "id": null,
+            "start_s": 46.0,
+            "end_s": 64.0,
+            "time_s": 64.0,
+            "resource": "loader",
+            "version": 1,
+            "timer_deadline_s": 64.0
+          },
+          {
+            "type": "repair_commit",
+            "stage": "repair_commit",
+            "id": "NEAR-0001",
+            "start_s": 64.0,
+            "end_s": 64.0,
+            "time_s": 64.0,
+            "resource": null,
+            "previous_version": 1,
+            "version": 2,
+            "neighborhood_ids": [
+              "DEEP-0001",
+              "NEAR-0001"
+            ],
+            "frozen_unloaded_count": 0,
+            "frozen_loaded_count": 1,
+            "requested_id": "NEAR-0001",
+            "strategies_tried": [
+              "compact"
+            ],
+            "budget_ms": 150.0,
+            "moved_ids": [
+              "DEEP-0001",
+              "NEAR-0001"
+            ],
+            "elapsed_ms": 0.5556000396609306,
+            "moved_from": {
+              "DEEP-0001": {
+                "id": "DEEP-0001",
+                "x": 30,
+                "y": 30,
+                "z": 120,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              },
+              "NEAR-0001": {
+                "id": "NEAR-0001",
+                "x": 30,
+                "y": 30,
+                "z": 240,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              }
+            },
+            "moved_to": {
+              "DEEP-0001": {
+                "id": "DEEP-0001",
+                "x": 30,
+                "y": 30,
+                "z": 240,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              },
+              "NEAR-0001": {
+                "id": "NEAR-0001",
+                "x": 30,
+                "y": 30,
+                "z": 120,
+                "dx": 300,
+                "dy": 200,
+                "dz": 120,
+                "orientation": "XYZ"
+              }
+            },
+            "reserved_ids": [],
+            "completed_prefix": [
+              "DEEP-0002"
+            ]
+          },
+          {
+            "type": "buffer_out",
+            "stage": "buffer_out",
+            "id": "NEAR-0001",
+            "start_s": 64.0,
+            "end_s": 66.0,
+            "time_s": 66.0,
+            "resource": "gate",
+            "version": 2
+          },
+          {
+            "type": "dispatch",
+            "stage": "dispatch",
+            "id": "NEAR-0001",
+            "start_s": 66.0,
+            "end_s": 66.0,
+            "time_s": 66.0,
+            "resource": null,
+            "slot_id": "NEAR-0001",
+            "version": 2,
+            "gate_wait_s": 22.0,
+            "pose": {
+              "id": "NEAR-0001",
+              "x": 30,
+              "y": 30,
+              "z": 120,
+              "dx": 300,
+              "dy": 200,
+              "dz": 120,
+              "orientation": "XYZ"
+            }
+          },
+          {
+            "type": "handoff",
+            "stage": "handoff",
+            "id": "NEAR-0001",
+            "start_s": 66.0,
+            "end_s": 70.0,
+            "time_s": 70.0,
+            "resource": "handoff",
+            "slot_id": "NEAR-0001",
+            "version": 2
+          },
+          {
+            "type": "robot",
+            "stage": "robot",
+            "id": "NEAR-0001",
+            "start_s": 70.0,
+            "end_s": 80.0,
+            "time_s": 80.0,
+            "resource": "robot",
+            "slot_id": "NEAR-0001",
+            "version": 2
+          },
+          {
+            "type": "confirm",
+            "stage": "confirm",
+            "id": "NEAR-0001",
+            "start_s": 80.0,
+            "end_s": 82.0,
+            "time_s": 82.0,
+            "resource": "confirm",
+            "slot_id": "NEAR-0001",
+            "version": 2
+          },
+          {
+            "type": "loaded",
+            "stage": "loaded",
+            "id": "NEAR-0001",
+            "start_s": 82.0,
+            "end_s": 82.0,
+            "time_s": 82.0,
+            "resource": null,
+            "slot_id": "NEAR-0001",
+            "previous_version": 2,
+            "version": 3
+          }
+        ],
+        "metrics": {
+          "makespan_s": null,
+          "loaded_count": 2,
+          "repairs": 1,
+          "repair_attempts": 1,
+          "repair_timeouts": 0,
+          "reorder_only": 1,
+          "equivalent_swaps": 1,
+          "waits": 3,
+          "wait_s": 46.0,
+          "buffer_peak": 1,
+          "fifo_peak": 1,
+          "buffer_moves": 1,
+          "decision_ms": [
+            0.03190001007169485,
+            0.009800074622035027,
+            0.008299946784973145,
+            0.573699944652617
+          ],
+          "loaded_volume_mm3": 14400000,
+          "clock_s": 82.0,
+          "arrival_boundary": "upstream",
+          "neighborhood_limit": 6,
+          "buffer_wait_s": 18,
+          "timed_buffer_waits": 1,
+          "missing_ids": [
+            "DEEP-0001"
+          ]
+        }
+      }
+    }
+  ]
+}

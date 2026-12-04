@@ -1,0 +1,23 @@
+{
+  "seed": 0,
+  "iterations": 1,
+  "parcel_count": 2,
+  "warehouse_mm": {
+    "x": 80,
+    "y": 75,
+    "z": 30
+  },
+  "min_support_ratio": 0.8,
+  "candidate_limit": 50,
+  "used_dimensions_mm": {
+    "x": 57,
+    "y": 48,
+    "z": 20
+  },
+  "parcel_volume_m3": 5.136e-05,
+  "occupied_envelope_volume_m3": 5.472e-05,
+  "occupied_envelope_void_m3": 3.36e-06,
+  "occupied_envelope_utilization": 0.9385964912280702,
+  "warehouse_utilization": 0.2853333333333333,
+  "elapsed_seconds": 0.0
+}

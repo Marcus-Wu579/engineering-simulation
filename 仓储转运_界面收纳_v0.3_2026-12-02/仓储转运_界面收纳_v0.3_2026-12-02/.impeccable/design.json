@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T13:42:01.053582Z",
+  "title": "Design System: 仓储转运 · 开放叠放",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral"
+      },
+      "muted": {
+        "role": "neutral"
+      },
+      "accent": {
+        "role": "primary"
+      },
+      "line": {
+        "role": "neutral"
+      },
+      "green": {
+        "role": "secondary"
+      },
+      "red": {
+        "role": "secondary"
+      },
+      "glass": {
+        "role": "neutral"
+      },
+      "white": {
+        "role": "neutral"
+      },
+      "button-surface": {
+        "role": "neutral"
+      },
+      "accent-hover": {
+        "role": "primary"
+      },
+      "cargo-selected": {
+        "role": "neutral"
+      },
+      "cargo-selected-border": {
+        "role": "neutral"
+      },
+      "nav-current": {
+        "role": "neutral"
+      },
+      "focus": {
+        "role": "neutral"
+      },
+      "page-bg": {
+        "role": "neutral"
+      },
+      "scene-fog": {
+        "role": "neutral"
+      },
+      "preview-valid": {
+        "role": "secondary"
+      },
+      "preview-valid-edge": {
+        "role": "secondary"
+      },
+      "preview-invalid": {
+        "role": "secondary"
+      },
+      "preview-invalid-edge": {
+        "role": "secondary"
+      }
+    },
+    "typographyMeta": {
+      "body": {
+        "displayName": "基础界面",
+        "purpose": "系统中文字体，根字号14px。"
+      },
+      "score": {
+        "displayName": "评分数字",
+        "purpose": "桌面46px，窄屏30px，等宽数字。"
+      },
+      "label": {
+        "displayName": "辅助标签",
+        "purpose": "当前 CSS 界面最小字号11px。"
+      }
+    },
+    "shadows": [
+      {
+        "name": "glass-panel",
+        "value": "0 12px 34px rgba(23,35,41,.14)",
+        "purpose": "主要磨砂面板。"
+      },
+      {
+        "name": "cargo-selected-inset",
+        "value": "inset 0 0 0 1px #d7a936",
+        "purpose": "当前箱件内描边。"
+      },
+      {
+        "name": "toast",
+        "value": "0 8px 30px #0002",
+        "purpose": "临时提示。"
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-state",
+        "value": "background .16s,transform .16s",
+        "purpose": "按钮背景与按下位移；默认 ease。"
+      },
+      {
+        "name": "reduced-motion",
+        "value": "@media(prefers-reduced-motion:reduce){button{transition:none}}",
+        "purpose": "只关闭按钮过渡；未声称关闭所有视角运动。"
+      },
+      {
+        "name": "camera-follow",
+        "value": "1-Math.exp(-dt*5)",
+        "purpose": "当前视角位置和目标插值；OrbitControls 启用阻尼。"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop",
+        "value": "1000px",
+        "condition": "(max-width:1000px)"
+      },
+      {
+        "name": "narrow",
+        "value": "760px",
+        "condition": "(max-width:760px)"
+      },
+      {
+        "name": "short-desktop",
+        "value": "730px",
+        "condition": "(max-height:730px) and (min-width:901px)"
+      }
+    ],
+    "materials": [
+      {
+        "name": "glass",
+        "property": "backdrop-filter",
+        "value": "blur(22px) saturate(1.25)",
+        "source": "game/stacking.css .glass"
+      },
+      {
+        "name": "preview",
+        "property": "opacity",
+        "value": 0.42,
+        "depthWrite": false,
+        "edgeDepthTest": false,
+        "source": "game/stacking.mjs updatePreview()"
+      }
+    ],
+    "provenance": {
+      "scope": "仅记录已实现的开放叠放页面；未修改 UI 或游戏逻辑。",
+      "authority": "用户已确认真实专业仓储、老师游戏模型贴图、圆润磨砂玻璃悬浮面板；合并保留原 DESIGN.md 方向。",
+      "method": "当前源码摘录，对照已核验的桌面与窄屏截图；未重新运行浏览器。",
+      "sources": [
+        {
+          "path": "PRODUCT.md",
+          "sha256": "b8314effe4f0859392b325ae202ae2bd896d72bd058dbbd1e31b5e3f66e211ea"
+        },
+        {
+          "path": "game/stacking.html",
+          "sha256": "80021b093ab6d1b025146ab6b006865f7e92ea2ae8f1a5ad56e939a61fc6b3a7"
+        },
+        {
+          "path": "game/stacking.css",
+          "sha256": "90013bfafbfb864880c280282185c8929c737a23f6169514cf63e20fb8ffcfc3"
+        },
+        {
+          "path": "game/stacking.mjs",
+          "sha256": "4ea7251e06cf7ff67e731e2634b0daf7a625662ad402b4d0d8cb63fae5b8ce3b"
+        },
+        {
+          "path": "../work/stacking-qa/01-开放叠放.png",
+          "sha256": "91bf307af11ad8140df2fcac1f2d3d8e8e302b517e693fe7e660bec5a3f8d07a"
+        },
+        {
+          "path": "../work/stacking-qa/05-窄屏.png",
+          "sha256": "3778220f8e0691042d831df8992d7b48232033fafe270c6cd00c247690ecbb5a"
+        }
+      ],
+      "colorSources": {
+        "ink": {
+          "file": "game/stacking.css",
+          "locator": ":root --ink"
+        },
+        "muted": {
+          "file": "game/stacking.css",
+          "locator": ":root --muted"
+        },
+        "accent": {
+          "file": "game/stacking.css",
+          "locator": ":root --accent"
+        },
+        "line": {
+          "file": "game/stacking.css",
+          "locator": ":root --line"
+        },
+        "green": {
+          "file": "game/stacking.css",
+          "locator": ":root --green"
+        },
+        "red": {
+          "file": "game/stacking.css",
+          "locator": ":root --red"
+        },
+        "glass": {
+          "file": "game/stacking.css",
+          "locator": ":root --glass"
+        },
+        "white": {
+          "file": "game/stacking.css",
+          "locator": "button:hover:not(:disabled); nav a[aria-current]; .coordinates input"
+        },
+        "button-surface": {
+          "file": "game/stacking.css",
+          "locator": "button background"
+        },
+        "accent-hover": {
+          "file": "game/stacking.css",
+          "locator": ".primary:hover:not(:disabled)"
+        },
+        "cargo-selected": {
+          "file": "game/stacking.css",
+          "locator": ".cargo-item[aria-pressed=true] background"
+        },
+        "cargo-selected-border": {
+          "file": "game/stacking.css",
+          "locator": ".cargo-item[aria-pressed=true] box-shadow"
+        },
+        "nav-current": {
+          "file": "game/stacking.css",
+          "locator": "nav a[aria-current]"
+        },
+        "focus": {
+          "file": "game/stacking.css",
+          "locator": ":focus-visible outline"
+        },
+        "page-bg": {
+          "file": "game/stacking.css",
+          "locator": ":root background"
+        },
+        "scene-fog": {
+          "file": "game/stacking.mjs",
+          "locator": "scene.background; scene.fog"
+        },
+        "preview-valid": {
+          "file": "game/stacking.mjs",
+          "locator": "updatePreview() valid mesh color"
+        },
+        "preview-valid-edge": {
+          "file": "game/stacking.mjs",
+          "locator": "updatePreview() valid ghostEdges color"
+        },
+        "preview-invalid": {
+          "file": "game/stacking.mjs",
+          "locator": "updatePreview() invalid mesh color"
+        },
+        "preview-invalid-edge": {
+          "file": "game/stacking.mjs",
+          "locator": "updatePreview() invalid ghostEdges color"
+        }
+      },
+      "typographySource": "game/stacking.css :root, .brand, h1, h2, .score-line strong, .cargo-item .cargo-name, .intro, .metrics>div, .list-head, .coordinates label, #placement-status, .primary",
+      "roundedSource": "game/stacking.css .cargo-item, .coordinates input, .settings-grid input, .cargo-item[aria-pressed=true], button, #toast, @media(max-width:760px) .topbar, .glass",
+      "spacingSource": "game/stacking.css 当前 gap、padding 与 margin 值摘录；不是推导的新间距比例。",
+      "tonalRampPolicy": "源码没有定义色阶；按只记录真实值的边界，不生成合成 tonalRamp。",
+      "sceneAssets": [
+        "game/assets/teacher/forklift.glb",
+        "game/assets/teacher/box.glb",
+        "game/assets/teacher/woodBox.glb",
+        "game/assets/teacher/pallet.glb",
+        "game/assets/teacher/wallSide_windows.glb",
+        "game/assets/teacher/concrete.glb"
+      ],
+      "sceneSource": "game/stacking.mjs buildRoom(), buildCargo(), buildPlaced(), updatePreview()；原材质来自老师游戏资源。",
+      "currentFixes": [
+        "refresh(true) 清除旧 ghostGroup、ghost 与 ghostEdges，跨工况不复用预览。",
+        "窄屏最终样式恢复 .inventory-footer，隐藏名称 span，保留导出工况按钮。"
+      ]
+    }
+  },
+  "components": [
+    {
+      "name": "确认放置",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "暖黄色主操作，包含实际悬停、按下、禁用与焦点状态。",
+      "html": "<div class=\"ds-scope\"><button class=\"ds-button ds-primary\">确认放置</button><button class=\"ds-button ds-primary\" disabled>确认放置</button></div>",
+      "css": ".ds-scope{font-family:-apple-system,BlinkMacSystemFont,\"PingFang SC\",\"Microsoft YaHei\",sans-serif;font-size:14px;color:var(--ink,#23303a)}.ds-button{border:1px solid var(--line,rgba(63,78,85,.16));border-radius:10px;background:rgba(255,255,255,.65);color:var(--ink,#23303a);padding:9px 12px;cursor:pointer;transition:background .16s,transform .16s}.ds-button:hover:not(:disabled){background:#fff}.ds-button:active:not(:disabled){transform:translateY(1px)}.ds-button:disabled{opacity:.45;cursor:not-allowed}.ds-button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #af6d05;outline-offset:3px}.ds-primary{background:var(--accent,#efbe4a);border-color:transparent;font-weight:650}.ds-primary:hover:not(:disabled){background:#ffd66d}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}}",
+      "source": {
+        "file": "game/stacking.css",
+        "selectors": [
+          "button",
+          "button:hover:not(:disabled)",
+          "button:active:not(:disabled)",
+          "button:disabled",
+          "button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible",
+          ".primary",
+          ".primary:hover:not(:disabled)"
+        ],
+        "translation": "提取实际规则并加 ds- 前缀；继承的根字体展开，CSS 变量使用源码值作后备。面板预览省略页面固定定位，不绑定游戏事件。"
+      }
+    },
+    {
+      "name": "次要操作",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "浅色半透明的导出、帮助与撤销按钮。",
+      "html": "<div class=\"ds-scope\"><button class=\"ds-button\">导出方案</button></div>",
+      "css": ".ds-scope{font-family:-apple-system,BlinkMacSystemFont,\"PingFang SC\",\"Microsoft YaHei\",sans-serif;font-size:14px;color:var(--ink,#23303a)}.ds-button{border:1px solid var(--line,rgba(63,78,85,.16));border-radius:10px;background:rgba(255,255,255,.65);color:var(--ink,#23303a);padding:9px 12px;cursor:pointer;transition:background .16s,transform .16s}.ds-button:hover:not(:disabled){background:#fff}.ds-button:active:not(:disabled){transform:translateY(1px)}.ds-button:disabled{opacity:.45;cursor:not-allowed}.ds-button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #af6d05;outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}}",
+      "source": {
+        "file": "game/stacking.css",
+        "selectors": [
+          "button",
+          "button:hover:not(:disabled)",
+          "button:active:not(:disabled)",
+          "button:disabled",
+          "button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible"
+        ],
+        "translation": "提取实际规则并加 ds- 前缀；继承的根字体展开，CSS 变量使用源码值作后备。面板预览省略页面固定定位，不绑定游戏事件。"
+      }
+    },
+    {
+      "name": "坐标输入",
+      "kind": "input",
+      "refersTo": "coordinate-input",
+      "description": "直接调整落点的数值输入。",
+      "html": "<div class=\"ds-scope\"><div class=\"ds-coordinates\"><label>X 坐标<input type=\"number\" step=\"0.1\" value=\"0.00\"></label><label>Z 坐标<input type=\"number\" step=\"0.1\" value=\"0.00\"></label></div></div>",
+      "css": ".ds-scope{font-family:-apple-system,BlinkMacSystemFont,\"PingFang SC\",\"Microsoft YaHei\",sans-serif;font-size:14px;color:var(--ink,#23303a)}.ds-button,input,select,textarea{font:inherit}.ds-coordinates{display:flex;gap:8px;margin:16px 0 10px}.ds-coordinates label{flex:1;min-width:0;color:var(--muted,#4b5a65);font-size:11px}.ds-coordinates input{margin-top:5px;width:100%;padding:7px;border:1px solid var(--line,rgba(63,78,85,.16));border-radius:7px;background:#fff;color:var(--ink,#23303a);font-variant-numeric:tabular-nums}.ds-button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #af6d05;outline-offset:3px}input,textarea,select{caret-color:#8e5700}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}}",
+      "source": {
+        "file": "game/stacking.css",
+        "selectors": [
+          "button,input,select,textarea",
+          ".coordinates",
+          ".coordinates label",
+          ".coordinates input",
+          "button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible",
+          "input,textarea,select"
+        ],
+        "translation": "提取实际规则并加 ds- 前缀；继承的根字体展开，CSS 变量使用源码值作后备。面板预览省略页面固定定位，不绑定游戏事件。"
+      }
+    },
+    {
+      "name": "工况输入",
+      "kind": "input",
+      "refersTo": "settings-input",
+      "description": "当前工况的两列字段。",
+      "html": "<div class=\"ds-scope\"><div class=\"ds-settings-grid\"><label>区域长度 / m<input type=\"number\" step=\"0.1\" value=\"2.4\"></label><label>区域宽度 / m<input type=\"number\" step=\"0.1\" value=\"2.4\"></label></div></div>",
+      "css": ".ds-scope{font-family:-apple-system,BlinkMacSystemFont,\"PingFang SC\",\"Microsoft YaHei\",sans-serif;font-size:14px;color:var(--ink,#23303a)}.ds-button,input,select,textarea{font:inherit}.ds-settings-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}.ds-settings-grid label{font-size:11px;color:var(--muted,#4b5a65)}.ds-settings-grid input,.ds-settings-grid select{display:block;width:100%;margin-top:6px;padding:9px;border:1px solid var(--line,rgba(63,78,85,.16));border-radius:8px;background:#fff;color:var(--ink,#23303a)}.ds-button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #af6d05;outline-offset:3px}input,textarea,select{caret-color:#8e5700}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}}",
+      "source": {
+        "file": "game/stacking.css",
+        "selectors": [
+          "button,input,select,textarea",
+          ".settings-grid",
+          ".settings-grid label",
+          ".settings-grid input,.settings-grid select",
+          "button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible",
+          "input,textarea,select"
+        ],
+        "translation": "提取实际规则并加 ds- 前缀；继承的根字体展开，CSS 变量使用源码值作后备。面板预览省略页面固定定位，不绑定游戏事件。"
+      }
+    },
+    {
+      "name": "游戏模式导航",
+      "kind": "nav",
+      "refersTo": "nav-current",
+      "description": "当前模式深底白字；源码没有另设导航悬停色。",
+      "html": "<div class=\"ds-scope\"><nav class=\"ds-nav\" aria-label=\"游戏模式\"><a href=\"#driving\">闯关驾驶</a><a href=\"#stacking\" aria-current=\"page\">开放叠放</a></nav></div>",
+      "css": ".ds-scope{font-family:-apple-system,BlinkMacSystemFont,\"PingFang SC\",\"Microsoft YaHei\",sans-serif;font-size:14px;color:var(--ink,#23303a)}a{color:inherit;text-underline-offset:4px}.ds-nav{display:flex;gap:5px}.ds-nav a{text-decoration:none;padding:9px 15px;border-radius:10px;white-space:nowrap}.ds-nav a[aria-current]{background:#273943;color:#fff}.ds-button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #af6d05;outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}}",
+      "source": {
+        "file": "game/stacking.css",
+        "selectors": [
+          "a",
+          "nav",
+          "nav a",
+          "nav a[aria-current]",
+          "button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible"
+        ],
+        "translation": "提取实际规则并加 ds- 前缀；继承的根字体展开，CSS 变量使用源码值作后备。面板预览省略页面固定定位，不绑定游戏事件。"
+      }
+    },
+    {
+      "name": "选中箱件",
+      "kind": "custom",
+      "refersTo": "cargo-selected",
+      "description": "浅金色与内描边标识当前箱件。",
+      "html": "<div class=\"ds-scope\"><button class=\"ds-button ds-cargo-item\" aria-pressed=\"true\"><svg class=\"ds-box-symbol\" viewBox=\"0 0 28 28\" aria-hidden=\"true\"><path d=\"m3 8 11-5 11 5-11 5L3 8Zm0 0v12l11 5 11-5V8M14 13v12M8 5.5l11 5\"/></svg><span><span class=\"ds-cargo-name\">BOX-001</span><span class=\"ds-dims\">0.80 × 0.60 × 0.60</span></span><span class=\"ds-status-dot\"></span></button></div>",
+      "css": ".ds-scope{font-family:-apple-system,BlinkMacSystemFont,\"PingFang SC\",\"Microsoft YaHei\",sans-serif;font-size:14px;color:var(--ink,#23303a)}.ds-button{border:1px solid var(--line,rgba(63,78,85,.16));border-radius:10px;background:rgba(255,255,255,.65);color:var(--ink,#23303a);padding:9px 12px;cursor:pointer;transition:background .16s,transform .16s}.ds-button:hover:not(:disabled){background:#fff}.ds-button:active:not(:disabled){transform:translateY(1px)}.ds-button:disabled{opacity:.45;cursor:not-allowed}.ds-button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #af6d05;outline-offset:3px}.ds-cargo-item{display:flex;align-items:center;width:100%;gap:10px;border:0;border-bottom:1px solid var(--line,rgba(63,78,85,.16));border-radius:0;padding:13px 2px;background:transparent;text-align:left}.ds-cargo-item[aria-pressed=true]{background:#fff2d0;box-shadow:inset 0 0 0 1px #d7a936;border-radius:9px;padding-left:7px;padding-right:7px}.ds-cargo-item .ds-box-symbol{width:26px;height:26px;flex:none;fill:#c8a579;stroke:#7c603d;stroke-width:1.3}.ds-cargo-item .ds-cargo-name{display:block;font-size:12px;font-weight:650}.ds-cargo-item .ds-dims{font-size:11px;display:block;margin-top:4px;color:var(--muted,#4b5a65);font-variant-numeric:tabular-nums}.ds-cargo-item .ds-status-dot{margin-left:auto;width:7px;height:7px;border-radius:50%;background:#be9c58}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}}",
+      "source": {
+        "file": "game/stacking.css",
+        "selectors": [
+          "button",
+          "button:hover:not(:disabled)",
+          "button:active:not(:disabled)",
+          "button:disabled",
+          "button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible",
+          ".cargo-item",
+          ".cargo-item[aria-pressed=true]",
+          ".cargo-item .box-symbol",
+          ".cargo-item .cargo-name",
+          ".cargo-item .dims",
+          ".cargo-item .status-dot"
+        ],
+        "translation": "提取实际规则并加 ds- 前缀；继承的根字体展开，CSS 变量使用源码值作后备。面板预览省略页面固定定位，不绑定游戏事件。"
+      }
+    },
+    {
+      "name": "磨砂评分面板",
+      "kind": "card",
+      "refersTo": "glass-panel",
+      "description": "评分面板的实际材质、宽度与内边距。",
+      "html": "<div class=\"ds-scope\"><aside class=\"ds-glass ds-score-panel\"><div class=\"ds-section-head\"><h2>本局表现</h2><span class=\"ds-score-tag\">暂定游戏规则</span></div></aside></div>",
+      "css": ".ds-scope{font-family:-apple-system,BlinkMacSystemFont,\"PingFang SC\",\"Microsoft YaHei\",sans-serif;font-size:14px;color:var(--ink,#23303a)}h1,h2,p{margin:0}h2{font-size:15px}.ds-glass{background:var(--glass,rgba(252,253,253,.91));backdrop-filter:blur(22px) saturate(1.25);box-shadow:0 12px 34px rgba(23,35,41,.14);border-radius:16px}.ds-score-panel{;width:264px;padding:20px;max-height:calc(100vh - 125px);overflow:auto;scrollbar-width:thin;scrollbar-color:#a4afb5 transparent}.ds-section-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.ds-score-tag{font-size:11px;color:var(--muted,#4b5a65)}",
+      "source": {
+        "file": "game/stacking.css",
+        "selectors": [
+          "h1,h2,p",
+          "h2",
+          ".glass",
+          ".score-panel",
+          ".section-head",
+          ".score-tag"
+        ],
+        "translation": "提取实际规则并加 ds- 前缀；继承的根字体展开，CSS 变量使用源码值作后备。面板预览省略页面固定定位，不绑定游戏事件。"
+      }
+    },
+    {
+      "name": "视角切换",
+      "kind": "custom",
+      "refersTo": "glass-panel",
+      "description": "全景、看货垛、俯视；白底表示当前项。",
+      "html": "<div class=\"ds-scope\"><div class=\"ds-view-tools ds-glass\" role=\"group\" aria-label=\"切换视角\"><button class=\"ds-button\" aria-pressed=\"true\">全景</button><button class=\"ds-button\" aria-pressed=\"false\">看货垛</button><button class=\"ds-button\" aria-pressed=\"false\">俯视</button></div></div>",
+      "css": ".ds-scope{font-family:-apple-system,BlinkMacSystemFont,\"PingFang SC\",\"Microsoft YaHei\",sans-serif;font-size:14px;color:var(--ink,#23303a)}.ds-button{border:1px solid var(--line,rgba(63,78,85,.16));border-radius:10px;background:rgba(255,255,255,.65);color:var(--ink,#23303a);padding:9px 12px;cursor:pointer;transition:background .16s,transform .16s}.ds-button:hover:not(:disabled){background:#fff}.ds-button:active:not(:disabled){transform:translateY(1px)}.ds-button:disabled{opacity:.45;cursor:not-allowed}.ds-button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #af6d05;outline-offset:3px}.ds-glass{background:var(--glass,rgba(252,253,253,.91));backdrop-filter:blur(22px) saturate(1.25);box-shadow:0 12px 34px rgba(23,35,41,.14);border-radius:16px}.ds-view-tools{;display:flex;padding:5px;gap:3px}.ds-view-tools .ds-button{border:0;background:transparent;font-size:12px;padding:10px 16px}.ds-view-tools .ds-button[aria-pressed=true]{background:#fff}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}}",
+      "source": {
+        "file": "game/stacking.css",
+        "selectors": [
+          "button",
+          "button:hover:not(:disabled)",
+          "button:active:not(:disabled)",
+          "button:disabled",
+          "button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible",
+          ".glass",
+          ".view-tools",
+          ".view-tools button",
+          ".view-tools button[aria-pressed=true]"
+        ],
+        "translation": "提取实际规则并加 ds- 前缀；继承的根字体展开，CSS 变量使用源码值作后备。面板预览省略页面固定定位，不绑定游戏事件。"
+      }
+    },
+    {
+      "name": "落点反馈",
+      "kind": "custom",
+      "refersTo": "glass-panel",
+      "description": "文字与颜色同时给出有效和无效状态；3D 预览另见材料参数。",
+      "html": "<div class=\"ds-scope\"><p class=\"ds-placement-status\" role=\"status\">可以放置 · 底面支撑 100%</p><p class=\"ds-placement-status ds-invalid\">底面支撑 8%，低于本局 80% 规则。 箱底中心没有承托。</p></div>",
+      "css": ".ds-scope{font-family:-apple-system,BlinkMacSystemFont,\"PingFang SC\",\"Microsoft YaHei\",sans-serif;font-size:14px;color:var(--ink,#23303a)}.ds-placement-status{font-size:11px;line-height:1.65;min-height:35px;color:var(--green,#176342);margin:8px 0 12px}.ds-placement-status.ds-invalid{color:var(--red,#a62d2d)}",
+      "source": {
+        "file": "game/stacking.css",
+        "selectors": [
+          "#placement-status",
+          "#placement-status.invalid"
+        ],
+        "translation": "提取实际规则并加 ds- 前缀；继承的根字体展开，CSS 变量使用源码值作后备。面板预览省略页面固定定位，不绑定游戏事件。"
+      }
+    }
+  ],
+  "narrative": {
+    "northStar": "真实专业仓储 · 圆润磨砂玻璃悬浮面板",
+    "overview": "真实专业仓储 · 圆润磨砂玻璃悬浮面板。沿用老师游戏的黄色叉车、纸箱与木箱、混凝土地面、建筑构件和作业标线，三维内容承担主要视觉信息。\n\n浅色半透明面板、墨色文字与暖黄色主操作保持清楚的操作层级；绿色和红色分别提示有效与无效落点，并始终给出文字原因。此记录合并保留原 DESIGN.md 的方向，仅描述开放叠放页当前实现，不约束尚未实现的其他页面。",
+    "keyCharacteristics": [
+      "老师游戏模型和贴图构成仓储场景。",
+      "圆润磨砂面板悬浮于全屏三维画面。",
+      "中文系统字体；数值使用等宽数字。",
+      "桌面面板分布于边缘，窄屏压缩信息并保留工况导出入口。"
+    ],
+    "rules": [
+      {
+        "name": "文字与颜色并列",
+        "body": "有效落点给出支撑比例，无效落点给出调整原因；不只依赖绿／红区别。",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do 沿用老师游戏的叉车、货物与仓储材质，保留可看清货叉和箱体的作业区。",
+      "Do 同时用文字与颜色提示落点结果，并保持键盘焦点可见。",
+      "Do 保持当前 CSS 界面文字最小字号 11px；窄屏仍显示“导出工况”。",
+      "Do 将游戏评分和几何支撑说明保留为暂定游戏规则，不暗示真实安全认证。"
+    ],
+    "donts": [
+      "Don't 在主仓储场景添加树木或无关景观。",
+      "Don't 用颜色独自表示可放或不可放，也不要把暂定游戏参数写成企业实测。",
+      "Don't 将旧工况的预览箱带到新工况；工况重建时清除预览，再按当前箱件生成。"
+    ]
+  }
+}

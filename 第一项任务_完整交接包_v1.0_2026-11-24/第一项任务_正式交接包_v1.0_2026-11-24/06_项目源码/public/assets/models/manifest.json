@@ -1,0 +1,74 @@
+[
+  {
+    "file": "agv-demo.glb",
+    "source": "Project-generated Three.js parameterized geometry",
+    "sha256": "0abb7e2986acaa5814ef64d849651950216050a7528f2dfe4f3c5b28df38153d",
+    "bytes": 31584,
+    "dimensionsAudit": {
+      "file": "agv-demo.glb",
+      "meshes": 7,
+      "blenderUp": "Z",
+      "blenderDimensions_m": [
+        0.8,
+        0.58,
+        0.3
+      ],
+      "note": "Blender converts glTF Y-up into Blender Z-up; dimensions listed as X,Y,Z in Blender."
+    },
+    "usage": "scene draft; GLB is a snapshot, re-export after changing scene configuration"
+  },
+  {
+    "file": "box-unit.glb",
+    "source": "Project-generated Three.js parameterized geometry",
+    "sha256": "ccacf303cf8ff147fcc9fb3dd958e2469f673c304fc3375d4176d1f1840da2ea",
+    "bytes": 2120,
+    "dimensionsAudit": {
+      "file": "box-unit.glb",
+      "meshes": 1,
+      "blenderUp": "Z",
+      "blenderDimensions_m": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "note": "Blender converts glTF Y-up into Blender Z-up; dimensions listed as X,Y,Z in Blender."
+    },
+    "usage": "scene draft; GLB is a snapshot, re-export after changing scene configuration"
+  },
+  {
+    "file": "palletizer-demo.glb",
+    "source": "Project-generated Three.js parameterized geometry",
+    "sha256": "5f256fc24cd805f3ed48b446a9cb14afdd0e8c2223d057c59a07d602047ae652",
+    "bytes": 58968,
+    "dimensionsAudit": {
+      "file": "palletizer-demo.glb",
+      "meshes": 9,
+      "blenderUp": "Z",
+      "blenderDimensions_m": [
+        0.56,
+        1.495,
+        1.57
+      ],
+      "note": "Blender converts glTF Y-up into Blender Z-up; dimensions listed as X,Y,Z in Blender."
+    },
+    "usage": "scene draft; GLB is a snapshot, re-export after changing scene configuration"
+  },
+  {
+    "file": "warehouse-shell.glb",
+    "source": "Project-generated Three.js parameterized geometry",
+    "sha256": "6e5268479193de5b5129aa71b90f628e6d12de99e9a6ddfdb37dd9d85750615f",
+    "bytes": 21748,
+    "dimensionsAudit": {
+      "file": "warehouse-shell.glb",
+      "meshes": 12,
+      "blenderUp": "Z",
+      "blenderDimensions_m": [
+        24.175,
+        16.175,
+        6.155
+      ],
+      "note": "Blender converts glTF Y-up into Blender Z-up; dimensions listed as X,Y,Z in Blender."
+    },
+    "usage": "scene draft; GLB is a snapshot, re-export after changing scene configuration"
+  }
+]

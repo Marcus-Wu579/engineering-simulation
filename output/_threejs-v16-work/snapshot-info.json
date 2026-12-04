@@ -1,0 +1,16 @@
+{
+    "timeMs":  6375,
+    "lane":  "A",
+    "carton":  "IN-001",
+    "cart":  "A1",
+    "expectedPlacements":  10,
+    "totalMs":  43723,
+    "bytes":  5505928,
+    "cargo":  19,
+    "nodes":  1848,
+    "floor":  [
+                  24.8,
+                  17.7,
+                  6
+              ]
+}

@@ -1,0 +1,584 @@
+{
+  "schemaVersion": "packing-case/1",
+  "caseId": "demo-tight-10-42",
+  "source": "synthetic-demo",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "up": "Y"
+  },
+  "stackArea": {
+    "x": 5,
+    "z": 1.2,
+    "length": 2.4,
+    "width": 1.6,
+    "maxHeight": 1.8,
+    "source": "design-assumption"
+  },
+  "generation": {
+    "count": 10,
+    "seed": 42,
+    "boxModels": [
+      "DHL Box 4",
+      "DHL Box 5",
+      "DHL Box 6"
+    ]
+  },
+  "actualState": {
+    "version": 0,
+    "boxes": [
+      {
+        "id": "EX-001",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.8,
+          "y": 0,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-002",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.8,
+          "y": 0,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-003",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-004",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-005",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.8,
+          "y": 0,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-006",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.8,
+          "y": 0,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-007",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.8,
+          "y": 0.3,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-008",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.8,
+          "y": 0.3,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-009",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0,
+          "y": 0.3,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-010",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0,
+          "y": 0.3,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-011",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.8,
+          "y": 0.3,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-012",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.8,
+          "y": 0.3,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-013",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.8,
+          "y": 0.6,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-014",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.8,
+          "y": 0.6,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-015",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0,
+          "y": 0.6,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-016",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0,
+          "y": 0.6,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-017",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.8,
+          "y": 0.6,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-018",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.8,
+          "y": 0.6,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-019",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.8,
+          "y": 0.8999999999999999,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-020",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.8,
+          "y": 0.8999999999999999,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-021",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0,
+          "y": 0.8999999999999999,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-022",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0,
+          "y": 0.8999999999999999,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-023",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.8,
+          "y": 0.8999999999999999,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-024",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.8,
+          "y": 0.8999999999999999,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-025",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.8,
+          "y": 1.2,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-026",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": -0.8,
+          "y": 1.2,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-027",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0,
+          "y": 1.2,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-028",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0,
+          "y": 1.2,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-029",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.8,
+          "y": 1.2,
+          "z": -0.4
+        },
+        "source": "synthetic-demo"
+      },
+      {
+        "id": "EX-030",
+        "length": 0.8,
+        "width": 0.8,
+        "height": 0.3,
+        "weight": null,
+        "rotationY": 0,
+        "position": {
+          "x": 0.8,
+          "y": 1.2,
+          "z": 0.4
+        },
+        "source": "synthetic-demo"
+      }
+    ]
+  },
+  "incomingBoxes": [
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-001",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-002",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 5",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.345,
+      "id": "IN-003",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-004",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 5",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.345,
+      "id": "IN-005",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-006",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 5",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.345,
+      "id": "IN-007",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 4",
+      "length": 0.337,
+      "width": 0.322,
+      "height": 0.18,
+      "id": "IN-008",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 6",
+      "length": 0.417,
+      "width": 0.359,
+      "height": 0.369,
+      "id": "IN-009",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    },
+    {
+      "model": "DHL Box 6",
+      "length": 0.417,
+      "width": 0.359,
+      "height": 0.369,
+      "id": "IN-010",
+      "weight": null,
+      "allowedOrientations": [
+        0,
+        90
+      ],
+      "source": "DHL 尺寸目录 · 模拟来料"
+    }
+  ]
+}

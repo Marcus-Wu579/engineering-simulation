@@ -1,0 +1,991 @@
+{
+  "status": "complete",
+  "alerts": [],
+  "stats": {
+    "count": 25,
+    "volume_m3": 0.4704,
+    "weight_kg": 102.4
+  },
+  "units": [
+    {
+      "sku": "A001",
+      "name": "壳体盒",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "A001-0001",
+      "stop": 1,
+      "batch": "A",
+      "assemble": false
+    },
+    {
+      "sku": "A001",
+      "name": "壳体盒",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "A001-0002",
+      "stop": 1,
+      "batch": "A",
+      "assemble": false
+    },
+    {
+      "sku": "A001",
+      "name": "壳体盒",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "A001-0003",
+      "stop": 1,
+      "batch": "A",
+      "assemble": false
+    },
+    {
+      "sku": "A001",
+      "name": "壳体盒",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "A001-0004",
+      "stop": 1,
+      "batch": "A",
+      "assemble": false
+    },
+    {
+      "sku": "A001",
+      "name": "壳体盒",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "A001-0005",
+      "stop": 1,
+      "batch": "A",
+      "assemble": false
+    },
+    {
+      "sku": "A001",
+      "name": "壳体盒",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "A001-0006",
+      "stop": 1,
+      "batch": "A",
+      "assemble": false
+    },
+    {
+      "sku": "A001",
+      "name": "壳体盒",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "A001-0007",
+      "stop": 1,
+      "batch": "A",
+      "assemble": false
+    },
+    {
+      "sku": "A001",
+      "name": "壳体盒",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "A001-0008",
+      "stop": 1,
+      "batch": "A",
+      "assemble": false
+    },
+    {
+      "sku": "A001",
+      "name": "壳体盒",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "A001-0009",
+      "stop": 1,
+      "batch": "A",
+      "assemble": false
+    },
+    {
+      "sku": "A001",
+      "name": "壳体盒",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "A001-0010",
+      "stop": 1,
+      "batch": "A",
+      "assemble": false
+    },
+    {
+      "sku": "A001",
+      "name": "壳体盒",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "A001-0011",
+      "stop": 1,
+      "batch": "A",
+      "assemble": false
+    },
+    {
+      "sku": "A001",
+      "name": "壳体盒",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "A001-0012",
+      "stop": 1,
+      "batch": "A",
+      "assemble": false
+    },
+    {
+      "sku": "B002",
+      "name": "配件周转箱",
+      "dims_mm": [
+        400,
+        300,
+        150
+      ],
+      "weight_kg": 4.5,
+      "top_load_kg": 25,
+      "invertible": true,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "B002-0001",
+      "stop": 1,
+      "batch": "B",
+      "assemble": false
+    },
+    {
+      "sku": "B002",
+      "name": "配件周转箱",
+      "dims_mm": [
+        400,
+        300,
+        150
+      ],
+      "weight_kg": 4.5,
+      "top_load_kg": 25,
+      "invertible": true,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "B002-0002",
+      "stop": 1,
+      "batch": "B",
+      "assemble": false
+    },
+    {
+      "sku": "B002",
+      "name": "配件周转箱",
+      "dims_mm": [
+        400,
+        300,
+        150
+      ],
+      "weight_kg": 4.5,
+      "top_load_kg": 25,
+      "invertible": true,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "B002-0003",
+      "stop": 1,
+      "batch": "B",
+      "assemble": false
+    },
+    {
+      "sku": "B002",
+      "name": "配件周转箱",
+      "dims_mm": [
+        400,
+        300,
+        150
+      ],
+      "weight_kg": 4.5,
+      "top_load_kg": 25,
+      "invertible": true,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "B002-0004",
+      "stop": 1,
+      "batch": "B",
+      "assemble": false
+    },
+    {
+      "sku": "B002",
+      "name": "配件周转箱",
+      "dims_mm": [
+        400,
+        300,
+        150
+      ],
+      "weight_kg": 4.5,
+      "top_load_kg": 25,
+      "invertible": true,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "B002-0005",
+      "stop": 1,
+      "batch": "B",
+      "assemble": false
+    },
+    {
+      "sku": "B002",
+      "name": "配件周转箱",
+      "dims_mm": [
+        400,
+        300,
+        150
+      ],
+      "weight_kg": 4.5,
+      "top_load_kg": 25,
+      "invertible": true,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "B002-0006",
+      "stop": 1,
+      "batch": "B",
+      "assemble": false
+    },
+    {
+      "sku": "B002",
+      "name": "配件周转箱",
+      "dims_mm": [
+        400,
+        300,
+        150
+      ],
+      "weight_kg": 4.5,
+      "top_load_kg": 25,
+      "invertible": true,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "B002-0007",
+      "stop": 1,
+      "batch": "B",
+      "assemble": false
+    },
+    {
+      "sku": "B002",
+      "name": "配件周转箱",
+      "dims_mm": [
+        400,
+        300,
+        150
+      ],
+      "weight_kg": 4.5,
+      "top_load_kg": 25,
+      "invertible": true,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "B002-0008",
+      "stop": 1,
+      "batch": "B",
+      "assemble": false
+    },
+    {
+      "sku": "C003",
+      "name": "模组包装箱",
+      "dims_mm": [
+        600,
+        400,
+        200
+      ],
+      "weight_kg": 8,
+      "top_load_kg": 40,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "C003-0001",
+      "stop": 1,
+      "batch": "C",
+      "assemble": false
+    },
+    {
+      "sku": "C003",
+      "name": "模组包装箱",
+      "dims_mm": [
+        600,
+        400,
+        200
+      ],
+      "weight_kg": 8,
+      "top_load_kg": 40,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "C003-0002",
+      "stop": 1,
+      "batch": "C",
+      "assemble": false
+    },
+    {
+      "sku": "C003",
+      "name": "模组包装箱",
+      "dims_mm": [
+        600,
+        400,
+        200
+      ],
+      "weight_kg": 8,
+      "top_load_kg": 40,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "C003-0003",
+      "stop": 1,
+      "batch": "C",
+      "assemble": false
+    },
+    {
+      "sku": "C003",
+      "name": "模组包装箱",
+      "dims_mm": [
+        600,
+        400,
+        200
+      ],
+      "weight_kg": 8,
+      "top_load_kg": 40,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "C003-0004",
+      "stop": 1,
+      "batch": "C",
+      "assemble": false
+    },
+    {
+      "sku": "C003",
+      "name": "模组包装箱",
+      "dims_mm": [
+        600,
+        400,
+        200
+      ],
+      "weight_kg": 8,
+      "top_load_kg": 40,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "C003-0005",
+      "stop": 1,
+      "batch": "C",
+      "assemble": false
+    }
+  ],
+  "placements": [
+    {
+      "id": "C003-0001",
+      "x": 30,
+      "y": 70,
+      "z": 0,
+      "dx": 400,
+      "dy": 600,
+      "dz": 200,
+      "orientation": "YXZ"
+    },
+    {
+      "id": "C003-0002",
+      "x": 30,
+      "y": 700,
+      "z": 0,
+      "dx": 400,
+      "dy": 600,
+      "dz": 200,
+      "orientation": "YXZ"
+    },
+    {
+      "id": "C003-0003",
+      "x": 30,
+      "y": 1330,
+      "z": 0,
+      "dx": 400,
+      "dy": 600,
+      "dz": 200,
+      "orientation": "YXZ"
+    },
+    {
+      "id": "C003-0004",
+      "x": 30,
+      "y": 70,
+      "z": 200,
+      "dx": 400,
+      "dy": 600,
+      "dz": 200,
+      "orientation": "YXZ"
+    },
+    {
+      "id": "C003-0005",
+      "x": 30,
+      "y": 700,
+      "z": 200,
+      "dx": 400,
+      "dy": 600,
+      "dz": 200,
+      "orientation": "YXZ"
+    },
+    {
+      "id": "B002-0001",
+      "x": 30,
+      "y": 1330,
+      "z": 200,
+      "dx": 400,
+      "dy": 300,
+      "dz": 150,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "B002-0002",
+      "x": 30,
+      "y": 1660,
+      "z": 200,
+      "dx": 400,
+      "dy": 300,
+      "dz": 150,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "B002-0003",
+      "x": 30,
+      "y": 1330,
+      "z": 350,
+      "dx": 400,
+      "dy": 300,
+      "dz": 150,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "B002-0004",
+      "x": 30,
+      "y": 1660,
+      "z": 350,
+      "dx": 400,
+      "dy": 300,
+      "dz": 150,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "B002-0005",
+      "x": 30,
+      "y": 70,
+      "z": 400,
+      "dx": 400,
+      "dy": 300,
+      "dz": 150,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "B002-0006",
+      "x": 30,
+      "y": 400,
+      "z": 400,
+      "dx": 400,
+      "dy": 300,
+      "dz": 150,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "B002-0007",
+      "x": 30,
+      "y": 730,
+      "z": 400,
+      "dx": 400,
+      "dy": 300,
+      "dz": 150,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "B002-0008",
+      "x": 30,
+      "y": 1330,
+      "z": 500,
+      "dx": 400,
+      "dy": 300,
+      "dz": 150,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "A001-0001",
+      "x": 30,
+      "y": 1060,
+      "z": 400,
+      "dx": 300,
+      "dy": 200,
+      "dz": 120,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "A001-0002",
+      "x": 30,
+      "y": 1660,
+      "z": 500,
+      "dx": 300,
+      "dy": 200,
+      "dz": 120,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "A001-0003",
+      "x": 30,
+      "y": 1060,
+      "z": 520,
+      "dx": 300,
+      "dy": 200,
+      "dz": 120,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "A001-0004",
+      "x": 30,
+      "y": 70,
+      "z": 550,
+      "dx": 300,
+      "dy": 200,
+      "dz": 120,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "A001-0005",
+      "x": 30,
+      "y": 300,
+      "z": 550,
+      "dx": 300,
+      "dy": 200,
+      "dz": 120,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "A001-0006",
+      "x": 30,
+      "y": 530,
+      "z": 550,
+      "dx": 300,
+      "dy": 200,
+      "dz": 120,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "A001-0007",
+      "x": 30,
+      "y": 760,
+      "z": 550,
+      "dx": 300,
+      "dy": 200,
+      "dz": 120,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "A001-0008",
+      "x": 30,
+      "y": 1660,
+      "z": 620,
+      "dx": 300,
+      "dy": 200,
+      "dz": 120,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "A001-0009",
+      "x": 30,
+      "y": 1060,
+      "z": 640,
+      "dx": 300,
+      "dy": 200,
+      "dz": 120,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "A001-0010",
+      "x": 30,
+      "y": 1290,
+      "z": 650,
+      "dx": 300,
+      "dy": 200,
+      "dz": 120,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "A001-0011",
+      "x": 30,
+      "y": 70,
+      "z": 670,
+      "dx": 300,
+      "dy": 200,
+      "dz": 120,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "A001-0012",
+      "x": 30,
+      "y": 300,
+      "z": 670,
+      "dx": 300,
+      "dy": 200,
+      "dz": 120,
+      "orientation": "XYZ"
+    }
+  ],
+  "depends_on": {
+    "C003-0001": [],
+    "C003-0002": [],
+    "C003-0003": [],
+    "C003-0004": [
+      "C003-0001"
+    ],
+    "C003-0005": [
+      "C003-0002"
+    ],
+    "B002-0001": [
+      "C003-0003"
+    ],
+    "B002-0002": [
+      "C003-0003"
+    ],
+    "B002-0003": [
+      "B002-0001"
+    ],
+    "B002-0004": [
+      "B002-0002"
+    ],
+    "B002-0005": [
+      "C003-0004"
+    ],
+    "B002-0006": [
+      "C003-0004",
+      "C003-0005"
+    ],
+    "B002-0007": [
+      "C003-0005"
+    ],
+    "B002-0008": [
+      "B002-0003"
+    ],
+    "A001-0001": [
+      "C003-0005"
+    ],
+    "A001-0002": [
+      "B002-0004"
+    ],
+    "A001-0003": [
+      "A001-0001"
+    ],
+    "A001-0004": [
+      "B002-0005"
+    ],
+    "A001-0005": [
+      "B002-0005",
+      "B002-0006"
+    ],
+    "A001-0006": [
+      "B002-0006",
+      "B002-0007"
+    ],
+    "A001-0007": [
+      "B002-0007"
+    ],
+    "A001-0008": [
+      "A001-0002"
+    ],
+    "A001-0009": [
+      "A001-0003"
+    ],
+    "A001-0010": [
+      "B002-0008"
+    ],
+    "A001-0011": [
+      "A001-0004"
+    ],
+    "A001-0012": [
+      "A001-0005"
+    ]
+  },
+  "recommended_order": [
+    "C003-0001",
+    "C003-0002",
+    "C003-0003",
+    "C003-0004",
+    "C003-0005",
+    "B002-0001",
+    "B002-0002",
+    "B002-0003",
+    "B002-0004",
+    "B002-0005",
+    "B002-0006",
+    "B002-0007",
+    "B002-0008",
+    "A001-0001",
+    "A001-0002",
+    "A001-0003",
+    "A001-0004",
+    "A001-0005",
+    "A001-0006",
+    "A001-0007",
+    "A001-0008",
+    "A001-0009",
+    "A001-0010",
+    "A001-0011",
+    "A001-0012"
+  ],
+  "candidates": [
+    {
+      "strategy": "compact",
+      "order": "late_stops_first",
+      "ms": 92.54480001982301,
+      "reason": null,
+      "placed": 25
+    },
+    {
+      "strategy": "compact",
+      "order": "large_first_within_stop",
+      "ms": 4420.402700081468,
+      "reason": null,
+      "placed": 25
+    },
+    {
+      "strategy": "rows",
+      "order": "late_stops_first",
+      "ms": 51.29880004096776,
+      "reason": null,
+      "placed": 25
+    },
+    {
+      "strategy": "rows",
+      "order": "large_first_within_stop",
+      "ms": 103.46650006249547,
+      "reason": null,
+      "placed": 25
+    }
+  ],
+  "data_notes": {
+    "case_name": "老师领料单｜整单单车装运仿真",
+    "source_kind": "教学样例 + 显式仿真假设",
+    "teacher_provided": "车厢内尺寸、额定载重、四周各30mm，以及三类物料的数量、尺寸、单重、倒置许可和顶部承重。",
+    "simulation_assumptions": {
+      "orientation": "尺寸按长、宽、高录入，原始正Z面朝上；三种货物只试水平0°/90°。B002允许倒置，但缺少抓面和侧放承压数据，首版不执行倒置与侧放。",
+      "loading": "一箱一装运单元，AGV一次运一箱；装车坐标X为纵向、Y为横向、Z向上；四周30mm按水平四壁解释，额外箱间净隙30mm。",
+      "door": "车门净宽2000、高2000mm，居中，无门槛与障碍；装载载具自重设为零。",
+      "equipment": "机器人有效抓取载荷15kg、允许货箱轴向尺寸800/600/400mm，夹具每侧额外20mm、顶部40mm；AGV载荷100kg，随行载具质量0kg。",
+      "timing": "以下六段节拍均为演示估值（秒），未经现场测量。",
+      "workflow": "默认单卸货站点，A/B/C为发料批次；本样例均使用现成包装，无组装需求。",
+      "buffer": "入口试验分别配置 0 个或 1 个实体旁路位。每次缓存移入或取出用 2 秒，等待再评估窗口 18 秒，均为仿真假设。"
+    },
+    "measured_fields": []
+  },
+  "strategy": "compact",
+  "construction_order": "large_first_within_stop",
+  "unloading_order": [
+    "A001-0012",
+    "A001-0011",
+    "A001-0010",
+    "A001-0009",
+    "A001-0008",
+    "A001-0007",
+    "A001-0006",
+    "A001-0005",
+    "A001-0004",
+    "A001-0003",
+    "A001-0002",
+    "A001-0001",
+    "B002-0008",
+    "B002-0007",
+    "B002-0006",
+    "B002-0005",
+    "B002-0004",
+    "B002-0003",
+    "B002-0002",
+    "B002-0001",
+    "C003-0005",
+    "C003-0004",
+    "C003-0003",
+    "C003-0002",
+    "C003-0001"
+  ],
+  "occupied_to_x_mm": 430,
+  "max_height_mm": 790,
+  "rear_free_length_mm": 3640
+}

@@ -1,0 +1,1 @@
+单位1米，Three.js中X长、Z宽、Y高；外廓资产采用底面中心。导入后须回读包围盒和原点。box-unit为单位箱体；agv-demo仅底盘外廓；palletizer-demo仅占位，不能当作ABB运动学；warehouse-shell保留旧演示尺寸，暂停作为现状或尺度依据；vgp20-envelope只反映规格包围盒。厂家STEP尚未转换/校核为GLB或MuJoCo模型。

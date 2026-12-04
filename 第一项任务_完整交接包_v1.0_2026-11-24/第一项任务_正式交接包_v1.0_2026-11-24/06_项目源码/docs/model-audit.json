@@ -1,0 +1,46 @@
+[
+  {
+    "file": "agv-demo.glb",
+    "meshes": 7,
+    "blenderUp": "Z",
+    "blenderDimensions_m": [
+      0.8,
+      0.58,
+      0.3
+    ],
+    "note": "Blender converts glTF Y-up into Blender Z-up; dimensions listed as X,Y,Z in Blender."
+  },
+  {
+    "file": "box-unit.glb",
+    "meshes": 1,
+    "blenderUp": "Z",
+    "blenderDimensions_m": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "note": "Blender converts glTF Y-up into Blender Z-up; dimensions listed as X,Y,Z in Blender."
+  },
+  {
+    "file": "palletizer-demo.glb",
+    "meshes": 9,
+    "blenderUp": "Z",
+    "blenderDimensions_m": [
+      0.56,
+      1.495,
+      1.57
+    ],
+    "note": "Blender converts glTF Y-up into Blender Z-up; dimensions listed as X,Y,Z in Blender."
+  },
+  {
+    "file": "warehouse-shell.glb",
+    "meshes": 12,
+    "blenderUp": "Z",
+    "blenderDimensions_m": [
+      24.175,
+      16.175,
+      6.155
+    ],
+    "note": "Blender converts glTF Y-up into Blender Z-up; dimensions listed as X,Y,Z in Blender."
+  }
+]

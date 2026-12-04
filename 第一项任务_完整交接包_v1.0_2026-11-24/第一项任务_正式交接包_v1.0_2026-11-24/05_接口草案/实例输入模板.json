@@ -1,0 +1,22 @@
+{
+  "purpose": "schema-draft-not-a-shipment",
+  "lengthUnit": "m",
+  "massUnit": "kg",
+  "warehouse": null,
+  "stackArea": null,
+  "cartons": [],
+  "cartonFieldTemplate": {
+    "id": null,
+    "externalDimensions": {
+      "length": null,
+      "width": null,
+      "height": null
+    },
+    "actualLoadedMassKg": null,
+    "topLoadLimitKg": null,
+    "allowedOrientations": null,
+    "source": null,
+    "measuredAt": null
+  },
+  "actualState": null
+}

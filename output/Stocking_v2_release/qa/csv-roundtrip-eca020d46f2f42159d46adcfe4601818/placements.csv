@@ -1,0 +1,3 @@
+﻿parcel_id,original_length_mm,original_width_mm,original_height_mm,x_mm,y_mm,z_mm,placed_dx_mm,placed_dy_mm,placed_dz_mm,support_ratio,weight_kg,max_load_kg
+base,50,48,10,0,0,0,50,48,10,1.0,2,8
+top,57,48,10,0,0,10,57,48,10,0.8771929824561403,3,

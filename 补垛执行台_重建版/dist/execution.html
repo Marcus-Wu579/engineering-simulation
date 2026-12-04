@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>开放式堆垛 · 作业执行台</title>
+  <script type="module" crossorigin src="./assets/execution-BioSCDOo.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="modulepreload" crossorigin href="./assets/OrbitControls-BdrS4Ypq.js">
+  <link rel="modulepreload" crossorigin href="./assets/scene-Dk6OR5G3.js">
+  <link rel="stylesheet" crossorigin href="./assets/scene-eE--XW5x.css">
+  <link rel="stylesheet" crossorigin href="./assets/execution-BxoLDfYh.css">
+</head>
+<body>
+<header class="topbar">
+  <div><h1>开放式堆垛执行台</h1><p>从卸货、测量到码放和垛态更新</p></div>
+  <nav class="top-links"><a href="./handoff.html">原交接工程依据</a><a href="./交给算法同学.html">算法与接口交接</a></nav>
+</header>
+<main class="workspace execution">
+  <aside class="controls">
+    <h2>工况与方案</h2>
+    <label for="case-preset">演示工况</label>
+    <select id="case-preset">
+      <option value="stocked">已有垛补货</option><option value="empty">空工位摆放</option><option value="tight">限高案例 · 正常箱型</option><option value="invalid">异常工况 · 旧垛重叠</option>
+    </select>
+    <form id="batch-form">
+      <div class="batch-fields">
+        <label>来料件数<input id="batch-count" type="number" min="1" max="30" value="10" required></label>
+        <label>随机种子<input id="batch-seed" type="number" min="0" max="2147483647" value="42" required></label>
+      </div>
+      <button class="secondary" type="submit">生成演示来料</button>
+    </form>
+    <button id="solve" class="primary">运行并演示</button>
+    <button id="show-result" class="secondary" disabled>查看算法结果</button>
+    <section id="result-notice" class="result-notice" hidden aria-label="算法结果">
+      <div class="notice-title"><strong id="result-title"></strong><button id="dismiss-result" type="button" aria-label="收起提示">×</button></div>
+      <p id="result-summary" role="status"></p>
+      <details id="result-details"><summary>原因与算法对照</summary><div id="result-items"></div></details>
+    </section>
+    <p id="source-note" class="help"></p>
+    <p id="execution-error" class="error" role="alert" hidden></p>
+    <details class="integration">
+      <summary>导入与导出 JSON</summary>
+      <label class="file-label" for="input-file">导入工况</label>
+      <input id="input-file" type="file" accept=".json,application/json">
+      <label class="file-label" for="plan-file">导入算法方案</label>
+      <input id="plan-file" type="file" accept=".json,application/json">
+      <button id="save-state" class="secondary">导出当前垛态</button>
+      <button id="demo-plan" class="secondary">载入离线样例</button>
+    </details>
+    <section class="data-note">
+      <h3>场景依据</h3>
+      <p><strong>已核对：</strong>厂商公开资料和交接包的参考型号。</p>
+      <p><strong>演示设定：</strong>仓库布局、箱单及局部工位，工位 2.4 × 1.6 m，限高 1.8 m。</p>
+      <p><strong>待确认：</strong>企业尺寸、供货顺序、设备适配与真实轨迹。</p>
+    </section>
+  </aside>
+  <section class="scene-column" aria-label="三维作业场景">
+    <div class="scene-toolbar">
+      <div class="view-buttons" role="group" aria-label="切换视角">
+        <button data-view="work">作业区</button><button data-view="overall">全仓</button><button data-view="cell">机械臂特写</button><button data-view="vehicle">小车特写</button><button data-view="top">俯视</button>
+      </div>
+      <span class="key">浅色旧箱 · 棕色待放 · 青色已放</span>
+    </div>
+    <div class="viewport" id="viewport"><p id="load-status" role="status">正在加载三维场景…</p></div>
+    <div class="scene-status"><span id="execution-status" role="status"></span><span id="version"></span></div>
+    <section class="process">
+      <h2>作业流程</h2>
+      <div id="stage-buttons" class="stage-buttons" role="group" aria-label="按工序演示"></div>
+      <p id="phase" class="phase-text" aria-live="polite"></p>
+      <div class="transport" role="group" aria-label="控制箱子搬运">
+        <button id="step">单步放一件</button><button id="play">连续搬运</button>
+        <button id="pause">暂停</button><button id="reset">重置全流程</button><button id="height-event">模拟箱高修正</button>
+      </div>
+    </section>
+  </section>
+  <aside class="inspector">
+    <section><h2>本批来料</h2><p class="help" id="counts"></p><ul id="queue" class="queue"></ul></section>
+    <section class="box-panel"><h2>箱子详情</h2><p id="details-empty" class="help">点击箱子或来料列表查看。</p><dl id="details" hidden></dl></section>
+  </aside>
+</main>
+<footer class="page-footer">双连杆工作空间用于示意校验。真实机械臂的关节限位、碰撞、吸取条件和物理稳定性待验证。</footer>
+</body>
+</html>
+
+
+
+
+

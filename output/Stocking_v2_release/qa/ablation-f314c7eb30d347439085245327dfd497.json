@@ -1,0 +1,35 @@
+{
+  "seed": 37,
+  "count": 128,
+  "iterations": 1,
+  "rows": [
+    {
+      "mode": "parity",
+      "seconds": 1.36716,
+      "placed": 128,
+      "same_positions": true,
+      "volume_m3": 242.979
+    },
+    {
+      "mode": "fast-only",
+      "seconds": 0.05741,
+      "placed": 128,
+      "same_positions": true,
+      "volume_m3": 242.979
+    },
+    {
+      "mode": "stable",
+      "seconds": 0.06589,
+      "placed": 128,
+      "same_positions": true,
+      "volume_m3": 242.979
+    },
+    {
+      "mode": "complete",
+      "seconds": 0.06663,
+      "placed": 128,
+      "same_positions": true,
+      "volume_m3": 242.979
+    }
+  ]
+}

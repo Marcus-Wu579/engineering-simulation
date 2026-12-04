@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#1c6d5c" />
+    <title>开放式转运堆垛 · 场景设计稿</title>
+    <script type="module" crossorigin src="./assets/scene-unHXuTcC.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" crossorigin href="./assets/OrbitControls-D9MmuHC9.js">
+    <link rel="modulepreload" crossorigin href="./assets/scene-DJuQxCiG.js">
+    <link rel="stylesheet" crossorigin href="./assets/scene-eE--XW5x.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div><h1>开放式转运堆垛</h1><p>场景与交互草图 · 开放地面，无分格货架</p></div>
+      <button class="quiet" id="export-case">导出本批案例</button>
+    </header>
+    <main class="workspace">
+      <aside class="controls" aria-label="场景与来料设置">
+        <h2>准备一批来料</h2>
+        <p class="lead">选择初始场景，再生成大小不同的箱子。</p>
+        <form id="cargo-form">
+          <label for="preset">初始堆垛区域</label>
+          <select id="preset"><option value="empty">空区域</option><option value="stocked">已有少量存量货</option></select>
+          <label for="count">新增货物数量 <span>件</span></label>
+          <input id="count" type="number" min="1" max="30" step="1" value="20" required />
+          <label for="profile">尺寸档位</label>
+          <select id="profile"><option value="mixed">大小混合</option><option value="small">小件为主</option><option value="large">大件为主</option></select>
+          <label for="seed">批次种子</label>
+          <input id="seed" type="number" min="0" max="2147483647" step="1" value="42" required aria-describedby="seed-help" />
+          <p class="help" id="seed-help">相同数量、档位和种子，可复现同一批货。</p>
+          <button class="primary" type="submit">生成来料</button>
+          <button class="secondary" type="button" id="new-batch">换一批货</button>
+        </form>
+        <p id="form-error" class="error" role="alert" hidden></p>
+        <section class="data-note"><h3>本稿的尺寸依据</h3><p><span id="warehouse-size"></span><br /><span id="stack-size"></span></p><p>场地与货物为演示设定。小车外廓和机械臂工作半径有厂商参数参照，模型为简化示意。</p><button class="text-button" id="show-bounds">显示区域尺寸</button></section>
+      </aside>
+      <section class="scene-column" aria-label="三维仓库">
+        <div class="scene-toolbar"><span id="scene-caption">仓库全景</span><div class="view-buttons" role="group" aria-label="切换视角"><button data-view="overall" aria-pressed="true">全仓</button><button data-view="cell" aria-pressed="false">工位</button><button data-view="top" aria-pressed="false">俯视</button></div></div>
+        <div class="viewport" id="viewport"><p id="load-status" role="status">正在打开三维场景…</p></div>
+        <div class="scene-status"><span id="batch-status" role="status">等待生成</span><span>拖动旋转 · 滚轮缩放 · 点击箱子查看</span></div>
+        <section class="process" aria-label="计划作业流程"><h2>作业流程草案</h2><ol><li class="current">卸货与来料准备</li><li>缓存与转运</li><li>机械臂抓取</li><li>按方案码放</li><li>保存垛态</li></ol><p>本稿可生成来料与检查尺寸；放置算法和搬运动画待接入。</p></section>
+      </section>
+      <aside class="inspector" aria-label="来料和选中货物信息">
+        <h2>本次场景</h2><dl class="summary"><div><dt>已有货物</dt><dd id="existing-count">0 件</dd></div><div><dt>待放来料</dt><dd id="incoming-count">20 件</dd></div><div><dt>来料总体积</dt><dd id="cargo-volume">—</dd></div></dl>
+        <h2>查看一件货</h2><div id="selection-empty" class="empty-state">点击场景中的箱子，查看它的尺寸和来源。</div>
+        <dl id="selection-details" hidden><div><dt>货物编号</dt><dd id="box-id"></dd></div><div><dt>当前状态</dt><dd id="box-kind"></dd></div><div><dt>长 × 宽 × 高</dt><dd id="box-size"></dd></div><div><dt>重量</dt><dd id="box-weight"></dd></div><div><dt>数据来源</dt><dd>人工设定的演示数据</dd></div></dl>
+        <section class="handoff"><h3>继续完成这个场景</h3><p>下一步接入 AGV 搬运、机械臂动作与放置方案。当前外观和区域尺寸可独立修改。</p><button class="quiet" id="reset-view">恢复全景</button></section>
+      </aside>
+    </main>
+    <footer class="page-footer">封景皓的场景准备稿 · 1 单位 = 1 米 · Y 轴向上 · 模型与布局尚未经过企业确认</footer>
+  </body>
+</html>

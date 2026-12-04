@@ -1,0 +1,9 @@
+﻿id,model,status,spec,why,validationGate,url
+IRB-460-110-2.4,IRB 460-110/2.4,建模参照,四轴码垛机械臂；底座1007×720mm；名义臂展2.4m；标称负载110kg,功能与码垛相符且已有规格；先固定一个尺度参照，便于模型与接口接手。不是经过负载优化的最终选型。,需准确关节与工作空间；夹具法兰、TCP、负载图和轨迹待校核。单台固定臂不宣称覆盖整仓。,https://library.e.abb.com/public/b5446298adc240f59d14e943abdc231f/IRB%20460%20datasheet_20251405_RR_V1.pdf
+ONROBOT-VGP20,VGP20 v1.7,建模参照,264×184×92mm；自重2.55kg；普通纸箱典型最大10kg（全部可用吸盘）,有官方STEP与尺寸资料，可据此整理工具外廓和模型原点。,与ABB的适配、纸箱表面和吸盘布局待核；20kg另有低加速度等条件，不作通用货重上限。,https://onrobot.com/storage/datasheets/vgp20/datasheet_vgp20_v1.7_en.pdf
+EPAL3,EPAL 3,可选载体参照,长边1200×短边1000×高144mm,提供真实载体尺度，便于对比地面开放堆垛与托盘搬运场景。,是否使用托盘由业务决定；不是整仓算法边界，也不代表企业常见占比。,https://www.epal-pallets.org/eu-en/load-carriers/epal-3-pallet
+DHL-SG-Box-4,Box 4,几何试件,337×322×180mm（外尺寸）,用于验证薄高差异与毫米到米的统一换算。,仅为目录箱型；不设频率、实际重量和箱顶承载。,https://www.dhl.com/discover/en-sg/ship-with-dhl/start-shipping/packaging-guide
+DHL-SG-Box-5,Box 5,几何试件,337×322×345mm（外尺寸）,与Box4同底面、不同高度，可检查高度差的显示与输入。,同上；不能据此认定真空抓具适用。,https://www.dhl.com/discover/en-sg/ship-with-dhl/start-shipping/packaging-guide
+DHL-SG-Box-6,Box 6,几何试件,417×359×369mm（外尺寸）,补充不同底面的公开箱型，供模型尺度检查。,不是企业货单或完整的行业尺寸范围。,https://www.dhl.com/discover/en-sg/ship-with-dhl/start-shipping/packaging-guide
+SICK-DWS-ECO,DWS Dynamic Eco,功能参照，外廓暂缓,Eco称重0.25—60kg；输送0.4—0.8m/s,对应编号、测量、称重三类输入，先据此定义节点字段。,缺具体整机长宽高、测量精度与接口；不画成已核实尺寸的设备。,https://www.sick.com/media/familyoverview/1/51/251/familyOverview_DWS-Dynamic_g107251_en.pdf
+DORNER-2200-BELTED,2200 Belted Conveyors,输送系列参照，待配置,皮带宽44—610mm；系列长度457—7315mm,对应缓存到取货位的单段供货，不引入车队调度。,宽长高、驱动、支架和分流装置未配置；系列范围不等于完整设备尺寸。,https://www.dornerconveyors.com/products/2200-series/2200-belted-conveyor

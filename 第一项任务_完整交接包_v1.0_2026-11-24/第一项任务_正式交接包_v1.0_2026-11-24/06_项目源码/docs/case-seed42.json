@@ -1,0 +1,289 @@
+{
+  "schemaVersion": "scene-draft/1",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "up": "Y"
+  },
+  "coordinateConvention": "existing position is bottom-center, local to stackArea center; incoming boxes have no planned position",
+  "scene": {
+    "warehouse": {
+      "length": 24,
+      "width": 16,
+      "height": 6,
+      "source": "design-assumption"
+    },
+    "unloading": {
+      "x": -9,
+      "z": -3,
+      "length": 3,
+      "width": 3.2
+    },
+    "buffer": {
+      "x": -3.5,
+      "z": -3,
+      "length": 4.8,
+      "width": 3.2
+    },
+    "stackArea": {
+      "x": 5,
+      "z": 1.2,
+      "length": 2.4,
+      "width": 1.6,
+      "maxHeight": 1.8,
+      "source": "design-assumption"
+    },
+    "aisle": {
+      "x": -3,
+      "z": -0.1,
+      "length": 12,
+      "width": 2,
+      "source": "design-assumption-not-safety-clearance"
+    },
+    "agv": {
+      "length": 0.8,
+      "width": 0.58,
+      "height": 0.3,
+      "x": 1.8,
+      "z": -0.7,
+      "source": "MiR250-AMR-envelope-reference"
+    },
+    "arm": {
+      "x": 5,
+      "z": 0,
+      "referenceReach": 2.4,
+      "source": "ABB-IRB460-reach-reference-only"
+    }
+  },
+  "generation": {
+    "count": 20,
+    "seed": 42,
+    "profile": "mixed",
+    "distribution": "synthetic-uniform-within-demo-ranges"
+  },
+  "capabilities": {
+    "optimization": false,
+    "robotTrajectoryValidation": false,
+    "realPerception": false
+  },
+  "existingBoxes": [
+    {
+      "id": "EX-1",
+      "length": 0.5,
+      "width": 0.35,
+      "height": 0.3,
+      "weight": 3,
+      "position": {
+        "x": -0.36,
+        "y": 0,
+        "z": -0.25
+      },
+      "rotationY": 0,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "EX-2",
+      "length": 0.5,
+      "width": 0.35,
+      "height": 0.3,
+      "weight": 3,
+      "position": {
+        "x": -0.36,
+        "y": 0,
+        "z": 0.25
+      },
+      "rotationY": 0,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "EX-3",
+      "length": 0.5,
+      "width": 0.35,
+      "height": 0.3,
+      "weight": 3,
+      "position": {
+        "x": 0.36,
+        "y": 0,
+        "z": -0.25
+      },
+      "rotationY": 0,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "EX-4",
+      "length": 0.5,
+      "width": 0.35,
+      "height": 0.3,
+      "weight": 3,
+      "position": {
+        "x": 0.36,
+        "y": 0,
+        "z": 0.25
+      },
+      "rotationY": 0,
+      "source": "synthetic-demo"
+    }
+  ],
+  "incomingBoxes": [
+    {
+      "id": "IN-001",
+      "length": 0.44,
+      "width": 0.284,
+      "height": 0.363,
+      "weight": 5.523,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-002",
+      "length": 0.27,
+      "width": 0.308,
+      "height": 0.218,
+      "weight": 5.186,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-003",
+      "length": 0.546,
+      "width": 0.292,
+      "height": 0.212,
+      "weight": 7.115,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-004",
+      "length": 0.498,
+      "width": 0.242,
+      "height": 0.199,
+      "weight": 4.255,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-005",
+      "length": 0.475,
+      "width": 0.333,
+      "height": 0.151,
+      "weight": 4.031,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-006",
+      "length": 0.535,
+      "width": 0.165,
+      "height": 0.298,
+      "weight": 0.737,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-007",
+      "length": 0.307,
+      "width": 0.169,
+      "height": 0.196,
+      "weight": 6.377,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-008",
+      "length": 0.412,
+      "width": 0.158,
+      "height": 0.193,
+      "weight": 6.82,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-009",
+      "length": 0.395,
+      "width": 0.393,
+      "height": 0.23,
+      "weight": 3.874,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-010",
+      "length": 0.215,
+      "width": 0.165,
+      "height": 0.289,
+      "weight": 4.975,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-011",
+      "length": 0.298,
+      "width": 0.344,
+      "height": 0.202,
+      "weight": 2.777,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-012",
+      "length": 0.495,
+      "width": 0.408,
+      "height": 0.277,
+      "weight": 2.031,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-013",
+      "length": 0.314,
+      "width": 0.238,
+      "height": 0.169,
+      "weight": 5.449,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-014",
+      "length": 0.472,
+      "width": 0.358,
+      "height": 0.382,
+      "weight": 1.16,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-015",
+      "length": 0.577,
+      "width": 0.279,
+      "height": 0.386,
+      "weight": 1.53,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-016",
+      "length": 0.244,
+      "width": 0.155,
+      "height": 0.24,
+      "weight": 4.113,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-017",
+      "length": 0.445,
+      "width": 0.42,
+      "height": 0.169,
+      "weight": 5.897,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-018",
+      "length": 0.574,
+      "width": 0.233,
+      "height": 0.327,
+      "weight": 1.847,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-019",
+      "length": 0.408,
+      "width": 0.397,
+      "height": 0.18,
+      "weight": 7.967,
+      "source": "synthetic-demo"
+    },
+    {
+      "id": "IN-020",
+      "length": 0.425,
+      "width": 0.425,
+      "height": 0.258,
+      "weight": 4.838,
+      "source": "synthetic-demo"
+    }
+  ]
+}

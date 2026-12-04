@@ -1,0 +1,46 @@
+✔ source vehicle settles on a real floor and moves forward under throttle (83.101791ms)
+✔ right steering turns toward positive X; braking stops the dynamic vehicle (6.69925ms)
+✔ fork controls clamp at source limits and distant cargo cannot be grabbed (8.877333ms)
+✔ walls stop the chassis, instead of letting it pass through geometry (10.682084ms)
+✔ restoring a held pallet preserves its actual insertion offset (2.18425ms)
+✔ held cargo cannot rotate through a nearby wall without translating (4.47875ms)
+✔ all four original vehicles turn in the labelled direction (29.411375ms)
+✔ rectangle accepts reverse heading; square also accepts quarter turns (0.833959ms)
+✔ a nearby truck cannot deliver a still-held, floating or moving pallet (0.093ms)
+✔ placement checks 3D height as well as horizontal alignment (0.070084ms)
+✔ source pallet root-to-bottom offset is respected (0.059334ms)
+✔ pickup requires insertion height, heading, proximity and slow driving (0.092375ms)
+✔ release requires a nearby support surface and low speed (0.0625ms)
+✔ completion waits two seconds for a released grounded pallet (0.42925ms)
+✔ pause freezes both timer and the completion countdown (0.04275ms)
+✔ collisions are debounced and original thresholds are bonuses, not failure (0.067459ms)
+✔ source minute rounding keeps time bonus to 5:59, but not 6:00 (0.126625ms)
+✔ a result cannot award main reward to an unfinished run (0.073041ms)
+✔ save validation rejects missing cargo, unknown IDs and non-finite poses (0.253709ms)
+✔ tutorial is explicitly adapted, includes an unobstructed first pickup (0.100291ms)
+✔ loading counts only correctly placed pallets; unloading requires the trailer empty (0.102709ms)
+✔ all 90 original goal layouts satisfy original trailer objectives (12.662417ms)
+✔ malformed progress and cargo rotations are rejected before starting a saved game (0.240792ms)
+✔ a false cargo quaternion cannot bypass save rotation validation (0.070125ms)
+✔ generated cargo is deterministic and explicitly synthetic (1.448667ms)
+✔ a floor placement is valid; outside or rotated outside is rejected (0.212792ms)
+✔ overlap and unsupported float are rejected (0.131833ms)
+✔ support area is a union, not a sum of overlapping surfaces (0.116791ms)
+✔ adjacent supports can carry one box without a duplicate-area penalty (0.083208ms)
+✔ drop height respects existing boxes and floor (0.073042ms)
+✔ same cargo and completion can score differently by envelope volume (0.649416ms)
+✔ a single easy placement cannot get a complete-cargo score (0.47525ms)
+✔ plan import rejects duplicates, wrong case/version and wrong dimensions without mutating input (0.28775ms)
+✔ invalid orientation and non-finite coordinates do not enter a plan (0.126166ms)
+✔ old cargo is checked and shared by manual and baseline plans (0.994125ms)
+✔ known mass gives a real mass-weighted center, unknown is never zero-filled (0.111209ms)
+✔ reference plan is reproducible and passes the same validator (29.259625ms)
+✔ the first game needs upper-layer stacking and remains completely solvable (3.058458ms)
+ℹ tests 38
+ℹ suites 0
+ℹ pass 38
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 598.430208

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "packing-plan/1",
+  "caseId": "demo-stocked-10-42",
+  "stateVersion": 0,
+  "planId": "91cd4bd6-24c6-4d53-b276-fcaff69018ba",
+  "source": "stocking-geometry-baseline",
+  "placements": [
+    {
+      "boxId": "IN-001",
+      "position": {
+        "x": -0.8965,
+        "y": 0.26,
+        "z": 0.071
+      },
+      "rotationY": 0,
+      "supportRatio": 1.0,
+      "supports": [
+        "EX-002"
+      ],
+      "motion": {
+        "carryBottom": 0.84
+      }
+    },
+    {
+      "boxId": "IN-002",
+      "position": {
+        "x": -0.8965,
+        "y": 0.44,
+        "z": 0.071
+      },
+      "rotationY": 0,
+      "supportRatio": 1.0,
+      "supports": [
+        "IN-001"
+      ],
+      "motion": {
+        "carryBottom": 0.84
+      }
+    },
+    {
+      "boxId": "IN-003",
+      "position": {
+        "x": -0.8965,
+        "y": 0.0,
+        "z": 0.451
+      },
+      "rotationY": 0,
+      "supportRatio": 1.0,
+      "supports": [
+        "floor"
+      ],
+      "motion": {
+        "carryBottom": 0.84
+      }
+    },
+    {
+      "boxId": "IN-004",
+      "position": {
+        "x": -0.8965,
+        "y": 0.345,
+        "z": 0.451
+      },
+      "rotationY": 0,
+      "supportRatio": 1.0,
+      "supports": [
+        "IN-003"
+      ],
+      "motion": {
+        "carryBottom": 0.84
+      }
+    },
+    {
+      "boxId": "IN-005",
+      "position": {
+        "x": -0.567,
+        "y": 0.0,
+        "z": 0.4585
+      },
+      "rotationY": 90,
+      "supportRatio": 1.0,
+      "supports": [
+        "floor"
+      ],
+      "motion": {
+        "carryBottom": 0.84
+      }
+    },
+    {
+      "boxId": "IN-006",
+      "position": {
+        "x": -0.567,
+        "y": 0.345,
+        "z": 0.4585
+      },
+      "rotationY": 90,
+      "supportRatio": 1.0,
+      "supports": [
+        "IN-005"
+      ],
+      "motion": {
+        "carryBottom": 0.84
+      }
+    },
+    {
+      "boxId": "IN-007",
+      "position": {
+        "x": -0.354,
+        "y": 0.0,
+        "z": -0.4515
+      },
+      "rotationY": 90,
+      "supportRatio": 1.0,
+      "supports": [
+        "floor"
+      ],
+      "motion": {
+        "carryBottom": 0.84
+      }
+    },
+    {
+      "boxId": "IN-008",
+      "position": {
+        "x": -0.354,
+        "y": 0.345,
+        "z": -0.4515
+      },
+      "rotationY": 90,
+      "supportRatio": 1.0,
+      "supports": [
+        "IN-007"
+      ],
+      "motion": {
+        "carryBottom": 0.84
+      }
+    },
+    {
+      "boxId": "IN-009",
+      "position": {
+        "x": -0.3355,
+        "y": 0.0,
+        "z": -0.0745
+      },
+      "rotationY": 90,
+      "supportRatio": 1.0,
+      "supports": [
+        "floor"
+      ],
+      "motion": {
+        "carryBottom": 0.84
+      }
+    },
+    {
+      "boxId": "IN-010",
+      "position": {
+        "x": -0.2265,
+        "y": 0.0,
+        "z": 0.3425
+      },
+      "rotationY": 90,
+      "supportRatio": 1.0,
+      "supports": [
+        "floor"
+      ],
+      "motion": {
+        "carryBottom": 0.84
+      }
+    }
+  ],
+  "unplaced": [],
+  "elapsedMs": 35.57,
+  "motionProfile": "local-demo-arm/1",
+  "comparison": {
+    "compact": {
+      "placed": 10,
+      "unplaced": 0,
+      "envelopeM3": 0.787057,
+      "heightM": 0.62,
+      "elapsedMs": 35.57
+    },
+    "firstFit": {
+      "placed": 10,
+      "unplaced": 0,
+      "envelopeM3": 1.844553,
+      "heightM": 1.75,
+      "elapsedMs": 1.9
+    },
+    "samePlacedBoxes": true
+  }
+}

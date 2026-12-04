@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "启动仓库场景", "type": "npm", "script": "dev", "isBackground": true,
+      "problemMatcher": {"owner": "vite", "pattern": {"regexp": "^(.*):([0-9]+):([0-9]+): (.*)$", "file": 1, "line": 2, "column": 3, "message": 4}, "background": {"activeOnStart": true, "beginsPattern": ".*VITE.*", "endsPattern": ".*Local:.*"}}, "presentation": {"reveal": "always", "panel": "dedicated"}},
+    {"label": "检查数据与导出格式", "type": "npm", "script": "test", "group": "test", "problemMatcher": []},
+    {"label": "构建可交付版本", "type": "npm", "script": "build", "group": {"kind": "build", "isDefault": true}, "problemMatcher": []}
+  ]
+}

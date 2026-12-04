@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>Three.js 工位模型检查</title>
+<style>html,body,#stage{margin:0;width:100%;height:100%;overflow:hidden}#stage{position:relative}</style>
+<script type="importmap">
+{"imports":{"three":"/project/node_modules/three/build/three.module.js","three/addons/":"/project/node_modules/three/examples/jsm/"}}
+</script>
+<div id="stage"></div>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { initScene } from '/project/src/qa-snapshot-scene.js';
+import { demoRailInput, railInput, readPlan } from '/project/src/execution.js';
+import { appendRailPacking, createRailIntake, sampleRail } from '/project/src/rail-playback.js';
+import { BED, BRANCH_END, DECK, LANES, LOAD_X, LAYOUT, PALLET, ROW_AREA, admits } from '/project/src/rail-layout.js';
+import { SCENE } from '/project/src/config.js';
+
+window.buildModelArtifact = async () => {
+  const input = railInput(demoRailInput());
+  const response = await fetch('/api/solve', {
+    method: 'POST',
+    headers: {'Content-Type':'application/json'},
+    body: JSON.stringify(input)
+  });
+  if (!response.ok) throw new Error('Could not solve the default workcell case');
+  const plan = readPlan(await response.json(), input);
+  const timeline = appendRailPacking(createRailIntake(input), input, plan);
+  const transfer = timeline.events.find(event => event.label.includes('下斜带直接送箱上车'));
+  if (!transfer) throw new Error('The default case produced no dock transfer');
+  const lane = LANES.find(item => item.id === transfer.lane);
+  let sampleMs;
+  let nearest = Infinity;
+  for (let step = 1; step < 100; step += 1) {
+    const time = transfer.start + (transfer.end - transfer.start) * step / 100;
+    const state = sampleRail(timeline, time).frame;
+    const value = Math.abs(state.boxes.get(transfer.boxId).x - BRANCH_END);
+    if (value < nearest) {
+      sampleMs = Math.round(time);
+      nearest = value;
+    }
+  }
+  if (nearest > .08) throw new Error('The carton did not reach the downstream edge of the ramp');
+  const {frame} = sampleRail(timeline, sampleMs);
+  const cart = frame.carts.get(transfer.cart);
+  if (Math.abs(cart.x-LOAD_X) > 1e-8 || Math.abs(cart.z-lane.drive) > 1e-8) {
+    throw new Error('Cart is not stationary at the correct dock during transfer');
+  }
+  const source = initScene(document.getElementById('stage'), () => {}, {execution:true});
+  source.update({existingBoxes:input.actualState.boxes, incomingBoxes:input.incomingBoxes.filter(admits),
+    staging:timeline.initial.boxes});
+  const landedIds = new Set(frame.landed.map(row => row.boxId));
+  for (const box of input.incomingBoxes) {
+    source.moveBox(box.id, frame.boxes.get(box.id), landedIds.has(box.id), frame.rejected.includes(box.id));
+  }
+  source.fleet(frame, input.incomingBoxes.find(box => box.id === (frame.scanBoxId ?? frame.measured.at(-1))));
+  source.view('loading',true,lane.id);
+  const metadata = {
+    layout:LAYOUT, unit:'meter', up:'Y',
+    scenario:input.caseId, plan:plan.planId,
+    snapshot:{timeMs:sampleMs, lane:lane.id, carton:transfer.boxId, cart:transfer.cart},
+    warehouse:[SCENE.warehouse.length, SCENE.warehouse.width, SCENE.warehouse.height],
+    pallet:{length:PALLET.length,width:ROW_AREA.width,height:PALLET.height,quantity:12},
+    transferHeights:{upstream:BED,deck:DECK}
+  };
+  const bytes = await source.snapshotModel(metadata);
+  const restored = (await new GLTFLoader().parseAsync(bytes,'')).scene;
+  const verify = (condition, message) => { if (!condition) throw new Error(message); };
+  const floor = new THREE.Box3().setFromObject(restored.getObjectByName('floor'));
+  verify(Math.abs(floor.max.y) < 1e-6 && Math.abs(floor.max.x-floor.min.x-SCENE.warehouse.length) < 1e-6, 'Incorrect floor datum or dimensions');
+  const names = [];
+  restored.traverse(object => names.push(object.name));
+  for (const {id} of LANES) {
+    const branch = restored.getObjectByName('conveyor-branch-' + id);
+    verify(branch?.getObjectByName('rampendcap') || branch?.children.some(o => o.name.includes('ramp') && o.name.includes('cap')), 'Incomplete conveyor branch ' + id);
+    verify(!!restored.getObjectByName('palletizing-arm-' + id), 'Missing rail arm ' + id);
+    for (let i=1;i<=4;i+=1) {
+      const pallet = restored.getObjectByName('forklift-pallet-' + id + i);
+      verify(!!pallet, 'Missing pallet group ' + id + i);
+      const firstBoard = pallet.children.find(part => part.name.replace(/_/g,'').includes('palletdeckplank'));
+      const top = new THREE.Box3().setFromObject(firstBoard).max.y;
+      verify(Math.abs(top-PALLET.height)<1e-6,'Wrong pallet top height');
+    }
+  }
+  const mountedCartons = restored.getObjectByName('cargo').children;
+  verify(mountedCartons.length === input.actualState.boxes.length + input.incomingBoxes.filter(admits).length, 'Cargo lost during export');
+  verify(mountedCartons.some(box=>box.name===transfer.boxId), 'The dock carton is missing');
+  window.modelBytes = new Uint8Array(bytes);
+  return {...metadata.snapshot, expectedPlacements:plan.placements.length, totalMs: Math.ceil(timeline.end),
+    bytes:bytes.byteLength, cargo:mountedCartons.length, nodes:names.length};
+};
+</script>
+</html>

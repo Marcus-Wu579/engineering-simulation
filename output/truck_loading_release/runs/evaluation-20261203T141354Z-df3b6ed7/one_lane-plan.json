@@ -1,0 +1,115 @@
+{
+  "status": "complete",
+  "alerts": [],
+  "stats": {
+    "count": 2,
+    "volume_m3": 0.0144,
+    "weight_kg": 4.4
+  },
+  "units": [
+    {
+      "sku": "DEEP",
+      "name": "深位试件",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ"
+      ],
+      "id": "DEEP-0001",
+      "stop": 1,
+      "batch": "line-001",
+      "assemble": false
+    },
+    {
+      "sku": "NEAR",
+      "name": "近门试件",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ"
+      ],
+      "id": "NEAR-0001",
+      "stop": 1,
+      "batch": "line-002",
+      "assemble": false
+    }
+  ],
+  "placements": [
+    {
+      "id": "DEEP-0001",
+      "x": 30,
+      "y": 30,
+      "z": 0,
+      "dx": 300,
+      "dy": 200,
+      "dz": 120,
+      "orientation": "XYZ"
+    },
+    {
+      "id": "NEAR-0001",
+      "x": 360,
+      "y": 30,
+      "z": 0,
+      "dx": 300,
+      "dy": 200,
+      "dz": 120,
+      "orientation": "XYZ"
+    }
+  ],
+  "depends_on": {
+    "DEEP-0001": [],
+    "NEAR-0001": [
+      "DEEP-0001"
+    ]
+  },
+  "recommended_order": [
+    "DEEP-0001",
+    "NEAR-0001"
+  ],
+  "candidates": [
+    {
+      "strategy": "compact",
+      "order": "late_stops_first",
+      "ms": 0.24780002422630787,
+      "reason": null,
+      "placed": 2
+    },
+    {
+      "strategy": "rows",
+      "order": "late_stops_first",
+      "ms": 0.20619994029402733,
+      "reason": null,
+      "placed": 2
+    }
+  ],
+  "data_notes": {
+    "case_name": "单通道构造反例",
+    "source_kind": "人工构造仿真",
+    "assumptions": "两件、单列、无叠层空间。设备节拍沿用企业教学样例中的假设。"
+  },
+  "strategy": "compact",
+  "construction_order": "late_stops_first",
+  "unloading_order": [
+    "NEAR-0001",
+    "DEEP-0001"
+  ],
+  "occupied_to_x_mm": 660,
+  "max_height_mm": 120,
+  "rear_free_length_mm": 20
+}

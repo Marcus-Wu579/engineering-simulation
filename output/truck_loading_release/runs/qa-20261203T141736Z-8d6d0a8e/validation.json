@@ -1,0 +1,40 @@
+{
+  "release_pytest": {
+    "test_truck.py": {
+      "passed": 7,
+      "subtests_passed": 8
+    },
+    "test_recovery.py": {
+      "passed": 4
+    },
+    "test_small_oracle.py": {
+      "passed": 2,
+      "enumerated": 54,
+      "true_positive": 30,
+      "true_negative": 24,
+      "false_positive": 0,
+      "false_negative": 0,
+      "invalid_certificates": 0
+    }
+  },
+  "public_cli": {
+    "exit_code": 0,
+    "output": "simulate-20261203T141736Z-fef5778c",
+    "assembly_makespan_s": 54,
+    "verified_stages": 6,
+    "audit": {
+      "status": "complete",
+      "loaded_count": 1,
+      "remaining_count": 0,
+      "loaded_volume_mm3": 7200000,
+      "gross_payload_kg": 52.2,
+      "events_checked": 10,
+      "resource_intervals_checked": 8,
+      "buffer_peak": 0,
+      "buffer_moves": 0
+    }
+  },
+  "corrupt_receipt_rejected": true,
+  "enterprise_nominal_tasks": 125,
+  "actual_pick_tasks": 25
+}

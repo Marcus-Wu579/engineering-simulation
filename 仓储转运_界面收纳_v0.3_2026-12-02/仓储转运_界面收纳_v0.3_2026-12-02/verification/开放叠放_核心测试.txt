@@ -1,0 +1,22 @@
+✔ generated cargo is deterministic and explicitly synthetic (1.312958ms)
+✔ a floor placement is valid; outside or rotated outside is rejected (0.195292ms)
+✔ overlap and unsupported float are rejected (0.116042ms)
+✔ support area is a union, not a sum of overlapping surfaces (0.107875ms)
+✔ adjacent supports can carry one box without a duplicate-area penalty (0.081167ms)
+✔ drop height respects existing boxes and floor (0.073333ms)
+✔ same cargo and completion can score differently by envelope volume (0.339ms)
+✔ a single easy placement cannot get a complete-cargo score (0.106416ms)
+✔ plan import rejects duplicates, wrong case/version and wrong dimensions without mutating input (0.248ms)
+✔ invalid orientation and non-finite coordinates do not enter a plan (0.117042ms)
+✔ old cargo is checked and shared by manual and baseline plans (0.910834ms)
+✔ known mass gives a real mass-weighted center, unknown is never zero-filled (0.090792ms)
+✔ reference plan is reproducible and passes the same validator (17.959875ms)
+✔ the first game needs upper-layer stacking and remains completely solvable (2.94075ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 69.788417

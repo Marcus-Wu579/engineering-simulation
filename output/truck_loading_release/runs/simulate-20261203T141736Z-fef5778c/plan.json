@@ -1,0 +1,83 @@
+{
+  "status": "complete",
+  "alerts": [],
+  "stats": {
+    "count": 1,
+    "volume_m3": 0.0072,
+    "weight_kg": 2.2
+  },
+  "units": [
+    {
+      "sku": "A001",
+      "name": "壳体盒",
+      "dims_mm": [
+        300,
+        200,
+        120
+      ],
+      "weight_kg": 2.2,
+      "top_load_kg": 15,
+      "invertible": false,
+      "allow_side": false,
+      "up_axis": "Z",
+      "orientations": [
+        "XYZ",
+        "YXZ"
+      ],
+      "id": "A001-0001",
+      "stop": 1,
+      "batch": "QA",
+      "assemble": true
+    }
+  ],
+  "placements": [
+    {
+      "id": "A001-0001",
+      "x": 30,
+      "y": 70,
+      "z": 0,
+      "dx": 200,
+      "dy": 300,
+      "dz": 120,
+      "orientation": "YXZ"
+    }
+  ],
+  "depends_on": {
+    "A001-0001": []
+  },
+  "recommended_order": [
+    "A001-0001"
+  ],
+  "candidates": [
+    {
+      "strategy": "compact",
+      "order": "late_stops_first",
+      "ms": 0.1849000109359622,
+      "reason": null,
+      "placed": 1
+    }
+  ],
+  "data_notes": {
+    "case_name": "老师领料单｜整单单车装运仿真",
+    "source_kind": "教学样例 + 显式仿真假设",
+    "teacher_provided": "车厢内尺寸、额定载重、四周各30mm，以及三类物料的数量、尺寸、单重、倒置许可和顶部承重。",
+    "simulation_assumptions": {
+      "orientation": "尺寸按长、宽、高录入，原始正Z面朝上；三种货物只试水平0°/90°。B002允许倒置，但缺少抓面和侧放承压数据，首版不执行倒置与侧放。",
+      "loading": "一箱一装运单元，AGV一次运一箱；装车坐标X为纵向、Y为横向、Z向上；四周30mm按水平四壁解释，额外箱间净隙30mm。",
+      "door": "车门净宽2000、高2000mm，居中，无门槛与障碍；装载载具自重设为零。",
+      "equipment": "机器人有效抓取载荷15kg、允许货箱轴向尺寸800/600/400mm，夹具每侧额外20mm、顶部40mm；AGV载荷100kg，随行载具质量0kg。",
+      "timing": "以下六段节拍均为演示估值（秒），未经现场测量。",
+      "workflow": "默认单卸货站点，A/B/C为发料批次；本样例均使用现成包装，无组装需求。",
+      "buffer": "入口试验分别配置 0 个或 1 个实体旁路位。每次缓存移入或取出用 2 秒，等待再评估窗口 18 秒，均为仿真假设。"
+    },
+    "measured_fields": []
+  },
+  "strategy": "compact",
+  "construction_order": "late_stops_first",
+  "unloading_order": [
+    "A001-0001"
+  ],
+  "occupied_to_x_mm": 230,
+  "max_height_mm": 120,
+  "rear_free_length_mm": 3840
+}

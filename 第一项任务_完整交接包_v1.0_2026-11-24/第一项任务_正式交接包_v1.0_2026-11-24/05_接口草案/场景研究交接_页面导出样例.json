@@ -1,0 +1,706 @@
+{
+  "schemaVersion": "scene-research/0.2",
+  "purpose": "scene-research-handoff",
+  "previewOnly": true,
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "up": "Y"
+  },
+  "coordinateConvention": "X长、Z宽、Y高；包围盒底面中心；场地位置待确认",
+  "warehouse": null,
+  "stackArea": null,
+  "shipment": null,
+  "actualState": null,
+  "plan": null,
+  "referenceDesign": {
+    "id": "reference-2026-11-24",
+    "title": "首版建模参照方案",
+    "status": "研究建议；尚未完成设备集成选型",
+    "integrationValidated": false,
+    "wholeWarehouseCoverageValidated": false,
+    "scope": "整仓是算法空间；固定机械臂只表示局部执行模块。托盘是可选载体，不将开放堆垛改成货架或单托盘问题。",
+    "problem": "信息逐步修正、垛态动态变化时，兼顾紧凑性与可落位性的开放式混箱堆垛及滚动重规划。",
+    "selections": [
+      {
+        "id": "IRB-460-110-2.4",
+        "model": "IRB 460-110/2.4",
+        "status": "建模参照",
+        "spec": "四轴码垛机械臂；底座1007×720mm；名义臂展2.4m；标称负载110kg",
+        "why": "功能与码垛相符且已有规格；先固定一个尺度参照，便于模型与接口接手。不是经过负载优化的最终选型。",
+        "validationGate": "需准确关节与工作空间；夹具法兰、TCP、负载图和轨迹待校核。单台固定臂不宣称覆盖整仓。",
+        "url": "https://library.e.abb.com/public/b5446298adc240f59d14e943abdc231f/IRB%20460%20datasheet_20251405_RR_V1.pdf"
+      },
+      {
+        "id": "ONROBOT-VGP20",
+        "model": "VGP20 v1.7",
+        "status": "建模参照",
+        "spec": "264×184×92mm；自重2.55kg；普通纸箱典型最大10kg（全部可用吸盘）",
+        "why": "有官方STEP与尺寸资料，可据此整理工具外廓和模型原点。",
+        "validationGate": "与ABB的适配、纸箱表面和吸盘布局待核；20kg另有低加速度等条件，不作通用货重上限。",
+        "url": "https://onrobot.com/storage/datasheets/vgp20/datasheet_vgp20_v1.7_en.pdf"
+      },
+      {
+        "id": "EPAL3",
+        "model": "EPAL 3",
+        "status": "可选载体参照",
+        "spec": "长边1200×短边1000×高144mm",
+        "why": "提供真实载体尺度，便于对比地面开放堆垛与托盘搬运场景。",
+        "validationGate": "是否使用托盘由业务决定；不是整仓算法边界，也不代表企业常见占比。",
+        "url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-3-pallet"
+      },
+      {
+        "id": "DHL-SG-Box-4",
+        "model": "Box 4",
+        "status": "几何试件",
+        "spec": "337×322×180mm（外尺寸）",
+        "why": "用于验证薄高差异与毫米到米的统一换算。",
+        "validationGate": "仅为目录箱型；不设频率、实际重量和箱顶承载。",
+        "url": "https://www.dhl.com/discover/en-sg/ship-with-dhl/start-shipping/packaging-guide"
+      },
+      {
+        "id": "DHL-SG-Box-5",
+        "model": "Box 5",
+        "status": "几何试件",
+        "spec": "337×322×345mm（外尺寸）",
+        "why": "与Box4同底面、不同高度，可检查高度差的显示与输入。",
+        "validationGate": "同上；不能据此认定真空抓具适用。",
+        "url": "https://www.dhl.com/discover/en-sg/ship-with-dhl/start-shipping/packaging-guide"
+      },
+      {
+        "id": "DHL-SG-Box-6",
+        "model": "Box 6",
+        "status": "几何试件",
+        "spec": "417×359×369mm（外尺寸）",
+        "why": "补充不同底面的公开箱型，供模型尺度检查。",
+        "validationGate": "不是企业货单或完整的行业尺寸范围。",
+        "url": "https://www.dhl.com/discover/en-sg/ship-with-dhl/start-shipping/packaging-guide"
+      },
+      {
+        "id": "SICK-DWS-ECO",
+        "model": "DWS Dynamic Eco",
+        "status": "功能参照，外廓暂缓",
+        "spec": "Eco称重0.25—60kg；输送0.4—0.8m/s",
+        "why": "对应编号、测量、称重三类输入，先据此定义节点字段。",
+        "validationGate": "缺具体整机长宽高、测量精度与接口；不画成已核实尺寸的设备。",
+        "url": "https://www.sick.com/media/familyoverview/1/51/251/familyOverview_DWS-Dynamic_g107251_en.pdf"
+      },
+      {
+        "id": "DORNER-2200-BELTED",
+        "model": "2200 Belted Conveyors",
+        "status": "输送系列参照，待配置",
+        "spec": "皮带宽44—610mm；系列长度457—7315mm",
+        "why": "对应缓存到取货位的单段供货，不引入车队调度。",
+        "validationGate": "宽长高、驱动、支架和分流装置未配置；系列范围不等于完整设备尺寸。",
+        "url": "https://www.dornerconveyors.com/products/2200-series/2200-belted-conveyor"
+      }
+    ],
+    "deferred": [
+      {
+        "id": "MIR250",
+        "reason": "已有800×580×300mm底盘外廓；无载台/交接方案，首版不以它承担搬箱或整托运输，更不扩成车队调度。"
+      },
+      {
+        "id": "IRB660",
+        "reason": "保留3.15m臂展备选；没有作业包络及负载需求前，不凭更大数字替换IRB460。"
+      }
+    ],
+    "unknownSiteFields": [
+      "仓库与开放堆垛区长宽高",
+      "固定执行模块数量和位置",
+      "全仓与局部执行模块的交接方式",
+      "货物实际质量及抗压",
+      "箱型频率与批量",
+      "设备间距、净空和安全边界"
+    ]
+  },
+  "painPoints": [
+    {
+      "id": "P1",
+      "title": "混箱信息不一致，单靠经验难以复现",
+      "evidence": [
+        "case-mixed",
+        "case-tepco"
+      ],
+      "projectResponse": "给每箱关联编号、外尺寸、实测质量、来源与更新时间，异常先拦截；支持同一货单复现。",
+      "dataNeeded": "真实箱单、尺寸误差、标签与业务去向；目录只用于几何覆盖。",
+      "verification": "记录信息缺失拦截数、编号一致性和同一输入复现情况；不拿目录频次当企业分布。",
+      "owner": "封景皓整理字段；吴秋澄实现输入校验",
+      "priority": "首版"
+    },
+    {
+      "id": "P2",
+      "title": "紧凑摆放与可执行间隙相互制约",
+      "evidence": [
+        "case-mixed",
+        "manual-online"
+      ],
+      "projectResponse": "分别显示箱间作业净隙、内部未用空间与支撑不足；把间隙作为有来源、可调并需验证的参数。",
+      "dataNeeded": "外尺寸与误差、工具外廓、允许朝向、接近路径、支撑与抗压依据。",
+      "verification": "同一批货比较外接体积、有效解率、碰撞拒绝数和物理验证结果；不把空隙一律判成倒塌风险。",
+      "owner": "张馨予约束与目标；樊振雄可视化",
+      "priority": "主问题"
+    },
+    {
+      "id": "P3",
+      "title": "尺寸修正或垛态变化使旧方案失效",
+      "evidence": [
+        "manual-online",
+        "case-mixed"
+      ],
+      "projectResponse": "为计划绑定状态版本；收到修正或位姿变化后在安全节点暂停，保留已完成与在途状态，重算剩余任务。",
+      "dataNeeded": "测量修正事件、落位确认、当前位姿、在途箱和计划依赖版本。",
+      "verification": "对同一事件序列比较整批重算与滚动优化的耗时、额外搬移数、完成数和失败项。",
+      "owner": "吴秋澄状态协调；张馨予重算；樊振雄交互",
+      "priority": "主问题"
+    },
+    {
+      "id": "P4",
+      "title": "几何放得下，机械臂未必送得到",
+      "evidence": [
+        "case-whitecastle"
+      ],
+      "projectResponse": "场景保留底座、工具、已有垛及进出路径；放置候选通过可达与碰撞校验后才能执行。",
+      "dataNeeded": "关节模型与限位、TCP、抓具适配、负载图、障碍物、源目标姿态。",
+      "verification": "报告几何有效、运动可达、轨迹无碰撞和落位确认四种结果；名义臂展不当整仓覆盖证明。",
+      "owner": "算法端明确MuJoCo负责人；樊振雄展示",
+      "priority": "必要校核"
+    },
+    {
+      "id": "P5",
+      "title": "搬得更快，下游却可能排队更长",
+      "evidence": [
+        "case-tepco"
+      ],
+      "projectResponse": "给测量、缓存和码放分别记录等待与忙闲；缓存位置只是待处理位置，不计入已完成堆垛。",
+      "dataNeeded": "各工序到达/开始/完成时间、服务时间、缓存容量与供货顺序。",
+      "verification": "比较全流程完成时间、各段排队时长和最大缓存量；不只展示机器人速度。",
+      "owner": "封景皓整理流程；吴秋澄记录事件",
+      "priority": "后续扩展"
+    },
+    {
+      "id": "P6",
+      "title": "换箱型与异常恢复不能每次重新编程",
+      "evidence": [
+        "case-schrobbeler"
+      ],
+      "projectResponse": "把选箱型、确认输入、看约束、暂停和恢复做成可理解的操作；参数变更注明对计划的影响。",
+      "dataNeeded": "操作任务、参数权限、异常说明和操作日志。",
+      "verification": "用固定操作任务记录完成率、用时与错误；未测试前不声称界面提高效率。",
+      "owner": "封景皓操作设计；樊振雄页面实现",
+      "priority": "首版"
+    }
+  ],
+  "sources": [
+    {
+      "id": "case-mixed",
+      "title": "大型食品工厂物流转运中心混箱码垛",
+      "publisher": "Mech-Mind",
+      "kind": "供应商发布的匿名客户案例",
+      "url": "https://www.mech-mind.com/cases/3d-vision-guided-mixed-case-palletizing.html",
+      "location": "Customer Demand / Advantages",
+      "fact": "箱体大小不同、表面复杂且不平，节拍要求高；案例采用提前取得规格与数量的规划方式，并记录垛型以便续堆。",
+      "limit": "客户未具名；没有公开本项目可直接套用的尺寸分布、节拍或改善比例。"
+    },
+    {
+      "id": "case-tepco",
+      "title": "东电物流多品种箱件出荷",
+      "publisher": "Mujin",
+      "kind": "供应商发布的具名物流企业案例",
+      "url": "https://media.mujin.co.jp/example/tepco-logistics/",
+      "location": "導入前の課題 / ソリューション",
+      "fact": "同品目也可能因厂家不同而包装尺寸不同，作业依赖经验、检验负担较大；先期验证发现只加快搬送会把负担集中到下游分拣。",
+      "limit": "是物流企业案例，不是本团队走访的工厂；不照搬其车队和自动化成效。"
+    },
+    {
+      "id": "manual-online",
+      "title": "Mech-Viz在线混箱码垛手册1.8.3",
+      "publisher": "Mech-Mind",
+      "kind": "官方技术手册；不是客户实测案例",
+      "url": "https://docs.mech-mind.net/en/suite-software-manual/1.8.3/viz-steps/mixed-pallet-pattern-online.html",
+      "location": "Gap Width / Capture Twice to Update Carton Size / Candidates Limit",
+      "fact": "尺寸或位姿误差会使紧密堆放发生碰撞；手册建议该功能的箱间隙为10—20mm。初始高度无法确定时，可先估计，再按二次识别的实际尺寸重新规划。",
+      "limit": "10—20mm是特定软件功能的建议，不是通用安全净距、箱体稳定阈值或本项目已校准参数。"
+    },
+    {
+      "id": "case-whitecastle",
+      "title": "White Castle冷冻食品工厂码垛改造",
+      "publisher": "ABB",
+      "kind": "供应商发布的具名工厂案例",
+      "url": "https://new.abb.com/news/detail/105663/cstmr-abb-robots-help-us-burger-maker-improve-production",
+      "location": "Optimizing designs with ABB RobotStudio；2023-08-03",
+      "fact": "狭小码垛区域要容纳两条线；机器人须越过已有垛，抓具还兼顾箱件和空托盘。集成商用仿真核对机器人位置、空间和周期。",
+      "limit": "该工厂使用IRB660及专用末端；不据此认定本项目IRB460与VGP20适配或能够覆盖整仓。"
+    },
+    {
+      "id": "case-schrobbeler",
+      "title": "Schrobbelèr酒厂码垛自动化",
+      "publisher": "OnRobot",
+      "kind": "供应商发布的具名工厂案例",
+      "url": "https://onrobot.com/en/case-studies/dutch-distillery-automates-palletizing-up-and-running-within-one-day",
+      "location": "客户背景与Commercial Director描述",
+      "fact": "反复人工码放重箱带来体力负担，产品规格切换也要求系统便于非技术人员重新设置。",
+      "limit": "不是混箱算法对照实验；案例箱重、吞吐和设备配置不移植为本项目参数。"
+    }
+  ],
+  "candidates": {
+    "status": "候选未选定；不是实例货单",
+    "cartons": [
+      {
+        "id": "DHL-SG-Box-2",
+        "supplier": "DHL Express",
+        "model": "Box 2",
+        "original_dimension": "External 337×182×81 mm; Internal 330×170×71 mm",
+        "dimension_basis": "外径，另保留内径",
+        "source_order": "原文三维顺序，使用前确定局部轴映射",
+        "length_mm": 337,
+        "width_mm": 182,
+        "height_mm": 81,
+        "internal_length_mm": 330,
+        "internal_width_mm": 170,
+        "internal_height_mm": 71,
+        "package_max_content_mass_kg": 1,
+        "actual_loaded_mass_kg": null,
+        "box_top_load_limit_kg": null,
+        "geometry_input_status": "可按官方标称外径建几何",
+        "region": "DHL Express Singapore目录",
+        "source_id": "dhl-cartons",
+        "url": "https://www.dhl.com/discover/en-sg/ship-with-dhl/start-shipping/packaging-guide",
+        "retrieved_date": "2026-11-24",
+        "note": "Weight Max. Capacity是目录包装限重，不是实际包裹重量或箱顶允许承重；目录型号出现次数不是货流占比。"
+      }
+    ],
+    "pallets": [
+      {
+        "id": "EPAL1",
+        "model": "EPAL 1",
+        "source_length_mm": 800,
+        "source_width_mm": 1200,
+        "height_mm": 144,
+        "long_side_mm": 1200,
+        "short_side_mm": 800,
+        "empty_mass_kg_approx": 25,
+        "safe_working_load_kg": 1500,
+        "source_id": "epal1",
+        "url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-euro-pallet",
+        "retrieved_date": "2026-11-24",
+        "note": "官网Length/Width与本项目长边命名不同，两者并列保留；安全工作载荷不是单个纸箱承压；未选定为本项目工位。"
+      },
+      {
+        "id": "EPAL3",
+        "model": "EPAL 3",
+        "source_length_mm": 1000,
+        "source_width_mm": 1200,
+        "height_mm": 144,
+        "long_side_mm": 1200,
+        "short_side_mm": 1000,
+        "empty_mass_kg_approx": 30,
+        "safe_working_load_kg": 1500,
+        "source_id": "epal3",
+        "url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-3-pallet",
+        "retrieved_date": "2026-11-24",
+        "note": "官网Length/Width与本项目长边命名不同，两者并列保留；安全工作载荷不是单个纸箱承压；未选定为本项目工位。"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "MIR250",
+        "maker": "MiR",
+        "model": "MiR250",
+        "type": "AMR移动底盘",
+        "outer_long_mm": 800,
+        "outer_short_mm": 580,
+        "height_mm": 300,
+        "base_long_mm": null,
+        "base_short_mm": null,
+        "rated_payload_kg": 250,
+        "reach_m": null,
+        "axes": null,
+        "robot_empty_mass_kg": null,
+        "source_id": "mir250",
+        "source_page": "Small and powerful",
+        "url": "https://mobile-industrial-robots.com/products/robots/mir250/",
+        "retrieved_date": "2026-11-24",
+        "note": "外廓由580×800mm及30cm换算；未含顶升/输送模块；仅设备候选，不扩展为AGV调度问题。"
+      },
+      {
+        "id": "IRB-460-110-2.4",
+        "maker": "ABB",
+        "model": "IRB 460-110/2.4",
+        "type": "四轴码垛机械臂",
+        "outer_long_mm": null,
+        "outer_short_mm": null,
+        "height_mm": null,
+        "base_long_mm": 1007,
+        "base_short_mm": 720,
+        "rated_payload_kg": 110,
+        "reach_m": 2.4,
+        "axes": 4,
+        "robot_empty_mass_kg": 925,
+        "source_id": "abb-irb460",
+        "source_page": "官方规格书第1至2页",
+        "url": "https://library.e.abb.com/public/b5446298adc240f59d14e943abdc231f/IRB%20460%20datasheet_20251405_RR_V1.pdf",
+        "retrieved_date": "2026-11-24",
+        "note": "底座尺寸不是整机包围盒；臂展不是完整可达空间；实际工件可用载荷取决于夹具、重心及负载图，未做选型和轨迹验证。"
+      },
+      {
+        "id": "IRB-660-180-3.15",
+        "maker": "ABB",
+        "model": "IRB 660-180/3.15",
+        "type": "四轴码垛机械臂",
+        "outer_long_mm": null,
+        "outer_short_mm": null,
+        "height_mm": null,
+        "base_long_mm": 1136,
+        "base_short_mm": 850,
+        "rated_payload_kg": 180,
+        "reach_m": 3.15,
+        "axes": 4,
+        "robot_empty_mass_kg": 1650,
+        "source_id": "abb-irb660",
+        "source_page": "官方规格书第1至2页",
+        "url": "https://library.e.abb.com/public/a02f2c54457c474ea9131249bea0a449/IRB_660_20251405_RR_V1.pdf",
+        "retrieved_date": "2026-11-24",
+        "note": "底座尺寸不是整机包围盒；臂展不是完整可达空间；实际工件可用载荷取决于夹具、重心及负载图，未做选型和轨迹验证。"
+      },
+      {
+        "id": "IRB-660-250-3.15",
+        "maker": "ABB",
+        "model": "IRB 660-250/3.15",
+        "type": "四轴码垛机械臂",
+        "outer_long_mm": null,
+        "outer_short_mm": null,
+        "height_mm": null,
+        "base_long_mm": 1136,
+        "base_short_mm": 850,
+        "rated_payload_kg": 250,
+        "reach_m": 3.15,
+        "axes": 4,
+        "robot_empty_mass_kg": 1650,
+        "source_id": "abb-irb660",
+        "source_page": "官方规格书第1至2页",
+        "url": "https://library.e.abb.com/public/a02f2c54457c474ea9131249bea0a449/IRB_660_20251405_RR_V1.pdf",
+        "retrieved_date": "2026-11-24",
+        "note": "底座尺寸不是整机包围盒；臂展不是完整可达空间；实际工件可用载荷取决于夹具、重心及负载图，未做选型和轨迹验证。"
+      }
+    ],
+    "equipmentSupplement": [
+      {
+        "id": "SICK-DWS-ECO",
+        "maker": "SICK",
+        "model": "DWS Dynamic Eco",
+        "type": "动态识别 测量 称重",
+        "specifications": [
+          {
+            "label": "检定称重范围",
+            "value": "0.25—60 kg",
+            "condition": "Eco；不是当前货物质量"
+          },
+          {
+            "label": "输送速度范围",
+            "value": "0.4—0.8 m/s",
+            "condition": "Eco配置范围"
+          },
+          {
+            "label": "列示吞吐",
+            "value": "1,300件/小时",
+            "condition": "取决于速度和物件长度，非本项目实际吞吐"
+          }
+        ],
+        "geometry": null,
+        "url": "https://www.sick.com/media/familyoverview/1/51/251/familyOverview_DWS-Dynamic_g107251_en.pdf",
+        "source_page": "2024-09-27产品族概览 第5页 Eco行",
+        "source_kind": "官方PDF经网页工具核对；直接下载未成功",
+        "missing": "整机外廓、具体配置、数据接口及测量精度尚需对应型号资料",
+        "application": "测量称重节点的设备候选，未选定"
+      },
+      {
+        "id": "DORNER-2200-BELTED",
+        "maker": "Dorner",
+        "model": "2200 Belted Conveyors",
+        "type": "皮带输送机系列",
+        "specifications": [
+          {
+            "label": "皮带宽度配置范围",
+            "value": "44—610 mm",
+            "condition": "官网General Specifications；不是选定尺寸"
+          },
+          {
+            "label": "长度配置范围",
+            "value": "457—7,315 mm",
+            "condition": "系列范围，需具体配置"
+          },
+          {
+            "label": "列示最大载荷",
+            "value": "54 kg",
+            "condition": "不同配置的载荷与速度不保证可同时达到"
+          },
+          {
+            "label": "列示最高速度",
+            "value": "122 m/min",
+            "condition": "不是本项目设定速度或有效吞吐"
+          }
+        ],
+        "geometry": null,
+        "url": "https://www.dornerconveyors.com/products/2200-series/2200-belted-conveyor",
+        "source_page": "General Specifications",
+        "source_kind": "官方网页经网页工具核对；直接请求403，未重试绕过",
+        "missing": "输送宽长高、驱动、支架、分流机构与接口待配置",
+        "application": "只作输送段候选；本身不等于完整分拣系统"
+      },
+      {
+        "id": "ONROBOT-VGP20",
+        "maker": "OnRobot",
+        "model": "VGP20 v1.7",
+        "type": "电动真空抓具",
+        "specifications": [
+          {
+            "label": "规格书列示尺寸",
+            "value": "264 × 184 × 92 mm",
+            "condition": "预览为尺寸包围盒；附件和吸盘布局另行核对"
+          },
+          {
+            "label": "规格书列示自重",
+            "value": "2.55 kg",
+            "condition": "抓具自重，不是货物质量"
+          },
+          {
+            "label": "普通纸箱典型最大负载",
+            "value": "10 kg",
+            "condition": "要求使用全部可用吸盘"
+          },
+          {
+            "label": "有条件最大负载",
+            "value": "20 kg",
+            "condition": "低加速度0.2G叠加重力1G，且可能有其他条件"
+          }
+        ],
+        "geometry": {
+          "length": 0.264,
+          "width": 0.184,
+          "height": 0.092,
+          "representation": "published-dimension-envelope-only"
+        },
+        "url": "https://onrobot.com/storage/datasheets/vgp20/datasheet_vgp20_v1.7_en.pdf",
+        "source_page": "规格书v1.7 第2页及注释1、2",
+        "source_kind": "已下载官方PDF并核对",
+        "cad_url": "https://onrobot.com/storage/315_vgp20_tool.step",
+        "missing": "附件总包络、适配法兰、负载图和工件表面吸附条件待核实",
+        "application": "抓取模块候选；不表示与ABB机器人已适配"
+      }
+    ]
+  },
+  "workflow": [
+    {
+      "id": "arrival",
+      "title": "到货登记",
+      "short": "到货",
+      "subtitle": "先建立货物与批次的对应关系",
+      "input": [
+        "箱实例编号",
+        "到货批次及时间",
+        "货单或标签信息"
+      ],
+      "output": [
+        "登记记录",
+        "待识别货物清单"
+      ],
+      "owner": "封景皓定义流程；吴秋澄定义记录",
+      "recipient": "测量称重节点",
+      "start": "收到来料及可关联的编号。批量、搬运单元和到达方式待确认。",
+      "complete": "每件货物能追溯到所属批次；无法识别的货物进入待处理。",
+      "recovery": "编号缺失或重复时先核对，不能用新的随机编号掩盖重复登记。",
+      "equipment": "卸货装置与搬运单元待确认"
+    },
+    {
+      "id": "measure",
+      "title": "测量称重",
+      "short": "测量",
+      "subtitle": "取得箱体外尺寸、总质量与编号",
+      "input": [
+        "待识别货物",
+        "目录或实测外尺寸",
+        "称重或货单质量"
+      ],
+      "output": [
+        "带来源的箱体属性",
+        "测量异常及缺失项"
+      ],
+      "owner": "封景皓整理设备依据；吴秋澄定义字段",
+      "recipient": "分拣缓存与算法输入校验",
+      "start": "编号已登记，明确尺寸和质量来自测量、货单还是仿真。",
+      "complete": "编号、外尺寸和总质量关联成功；测量状态明确。",
+      "recovery": "失败后重测或核对货单；包装限重不能填入实际箱重。",
+      "equipment": "SICK DWS Dynamic Eco（候选）"
+    },
+    {
+      "id": "sort",
+      "title": "分拣缓存",
+      "short": "缓存",
+      "subtitle": "按已明确的业务规则组织待放置货物",
+      "input": [
+        "货物属性",
+        "目的地或处理要求",
+        "可调整顺序的范围"
+      ],
+      "output": [
+        "待放置队列",
+        "缓存状态及异常"
+      ],
+      "owner": "封景皓整理业务规则；张馨予核对供货条件",
+      "recipient": "方案求解节点",
+      "start": "分拣依据、缓存容量与供货顺序已明确。",
+      "complete": "队列可说明每件货的去向、优先级与可见信息。",
+      "recovery": "分拣规则未确认时保留待确认，不按重量自动决定去向。",
+      "equipment": "Dorner 2200输送段（候选）；分流机构待确认"
+    },
+    {
+      "id": "plan",
+      "title": "方案预览",
+      "short": "规划",
+      "subtitle": "使用当前垛态与剩余货物生成可执行候选",
+      "input": [
+        "已确认场地边界",
+        "当前垛态及状态版本",
+        "剩余货物与硬约束"
+      ],
+      "output": [
+        "方案ID与所依赖版本",
+        "位置、朝向与执行顺序",
+        "未放入原因及校验结果"
+      ],
+      "owner": "张馨予求解与校验；吴秋澄调用",
+      "recipient": "樊振雄展示；执行端读取",
+      "start": "场地、实例货单与约束输入有效，当前状态一致。",
+      "complete": "候选通过规定的硬约束检查，仍依赖当前有效状态。",
+      "recovery": "无有效方案时显示原因并暂停；惩罚分数不能代替硬约束通过。",
+      "equipment": "遗传算法与校验器待接入"
+    },
+    {
+      "id": "execute",
+      "title": "搬运落位",
+      "short": "执行",
+      "subtitle": "计划位置与已确认位置分别记录",
+      "input": [
+        "有效方案及版本",
+        "源目标位姿与动作前提",
+        "机器人、夹具与物理模型"
+      ],
+      "output": [
+        "执行任务状态",
+        "落位确认或失败原因",
+        "带来源的当前位姿"
+      ],
+      "owner": "樊振雄控制界面；算法端确定MuJoCo负责人",
+      "recipient": "吴秋澄更新状态；张馨予核对约束",
+      "start": "任务、设备可达性及执行条件已验证，所依赖方案仍有效。",
+      "complete": "收到落位确认后才计入已完成；播放结束不等于确认成功。",
+      "recovery": "接触、抓取或落位异常时暂停，保留在途状态并由执行端处理。",
+      "equipment": "ABB机器人与VGP20抓具（候选，适配待核）"
+    },
+    {
+      "id": "feedback",
+      "title": "反馈重算",
+      "short": "反馈",
+      "subtitle": "状态变化后保留已完成结果，调整剩余任务",
+      "input": [
+        "已确认状态及事件",
+        "新来料或位置变化",
+        "当前在途与待执行任务"
+      ],
+      "output": [
+        "新的状态版本",
+        "旧计划失效记录",
+        "重算请求或继续执行条件"
+      ],
+      "owner": "吴秋澄协调；张馨予重算；樊振雄反馈状态",
+      "recipient": "方案求解节点与前端展示",
+      "start": "取得真实或明确标注的仿真反馈，判断是否影响当前计划。",
+      "complete": "新方案与当前状态版本一致，且通过校验后接续任务。",
+      "recovery": "在安全节点暂停；旧结果过期则重新核对状态，不能直接继续。",
+      "equipment": "状态与事件接口待共同约定"
+    }
+  ],
+  "openDecisions": [
+    {
+      "id": "warehouse",
+      "label": "仓库净尺寸与可堆范围",
+      "owner": "全组确认，封景皓记录",
+      "impact": "决定场景布局与算法边界",
+      "value": null
+    },
+    {
+      "id": "handling_unit",
+      "label": "按箱搬运还是整托搬运",
+      "owner": "全组确认",
+      "impact": "决定卸货、缓存与设备动作",
+      "value": null
+    },
+    {
+      "id": "sorting",
+      "label": "分拣依据与可否调整供货顺序",
+      "owner": "全组确认，张馨予评估",
+      "impact": "决定算法可见信息与缓存规则",
+      "value": null
+    },
+    {
+      "id": "shipment",
+      "label": "箱实例、到货顺序与质量",
+      "owner": "资料提供方，吴秋澄定义格式",
+      "impact": "决定实际算法输入",
+      "value": null
+    },
+    {
+      "id": "constraints",
+      "label": "允许姿态、禁压、承压与测量误差",
+      "owner": "张馨予核对依据",
+      "impact": "决定有效约束与仿真能力",
+      "value": null
+    },
+    {
+      "id": "physics",
+      "label": "MuJoCo负责人、模型与反馈方式",
+      "owner": "张馨予与吴秋澄确定",
+      "impact": "决定执行状态从哪里取得",
+      "value": null
+    }
+  ],
+  "assetReview": [
+    {
+      "file": "box-unit.glb",
+      "use": "可复用的1米单位箱体",
+      "status": "按明确外径缩放",
+      "limit": "不包含承压或接触参数"
+    },
+    {
+      "file": "agv-demo.glb",
+      "use": "可复用的MiR250外廓简模",
+      "status": "仅外观示意",
+      "limit": "无顶升附件、导航或负载验证"
+    },
+    {
+      "file": "palletizer-demo.glb",
+      "use": "历史简化机械臂",
+      "status": "只能用作占位",
+      "limit": "关节尺寸不是厂家CAD，不用于MuJoCo运动学"
+    },
+    {
+      "file": "warehouse-shell.glb",
+      "use": "历史仓库外壳",
+      "status": "暂停作为尺寸依据",
+      "limit": "24×16×6米来自旧演示假设，需场地依据后重建"
+    },
+    {
+      "file": "vgp20-envelope.glb",
+      "use": "VGP20规格尺寸包围盒",
+      "status": "本轮整理",
+      "limit": "尺寸展示，不等于完整CAD、吸盘或碰撞模型"
+    }
+  ],
+  "capabilities": {
+    "optimization": false,
+    "physics": false,
+    "perception": false,
+    "execution": false
+  }
+}

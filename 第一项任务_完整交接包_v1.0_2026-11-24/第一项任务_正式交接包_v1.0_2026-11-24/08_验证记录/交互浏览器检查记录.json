@@ -1,0 +1,30 @@
+{
+  "desktop": [
+    1536,
+    1050
+  ],
+  "mobile": [
+    390,
+    844
+  ],
+  "checks": [
+    "dimensioned-reference",
+    "8-reference-selections",
+    "6-evidence-pain-points",
+    "filtered-selection-cleared",
+    "six-workflow-handoffs",
+    "four-exception-previews",
+    "modal-open-close",
+    "22-catalog-records",
+    "9-external-records",
+    "unknown-external-no-mesh",
+    "threejs-envelope",
+    "unknown-mass-preserved",
+    "research-not-inventory",
+    "equipment-conditions",
+    "legacy-assets-limits",
+    "four-person-handoff",
+    "responsive-no-horizontal-overflow"
+  ],
+  "pageErrors": []
+}

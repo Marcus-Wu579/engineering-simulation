@@ -1,0 +1,82 @@
+[
+  {
+    "repo": "Unity-Technologies/Robotics-Warehouse",
+    "commit": "4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f",
+    "path": "LICENSE",
+    "url": "https://raw.githubusercontent.com/Unity-Technologies/Robotics-Warehouse/4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f/LICENSE",
+    "sha256": "357cbf08e6a3e41ca989d52a34fca5eff29f50bfd2d16c589263b530d7dde5d1",
+    "bytes": 10762
+  },
+  {
+    "repo": "Unity-Technologies/Robotics-Warehouse",
+    "commit": "4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f",
+    "path": "README.md",
+    "url": "https://raw.githubusercontent.com/Unity-Technologies/Robotics-Warehouse/4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f/README.md",
+    "sha256": "95bdd5b5ec5473f0ed6c17ac83477cfa3f87f6c72f10d59db38759833f0f878e",
+    "bytes": 1819
+  },
+  {
+    "repo": "Unity-Technologies/Robotics-Warehouse",
+    "commit": "4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f",
+    "path": "com.unity.robotics.warehouse.hdrp/Meshes/ShelvingRackA.fbx",
+    "url": "https://raw.githubusercontent.com/Unity-Technologies/Robotics-Warehouse/4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f/com.unity.robotics.warehouse.hdrp/Meshes/ShelvingRackA.fbx",
+    "sha256": "a7d3711623860974754d4a25e96f53eaac454dce216a2b74c34c926e880c5241",
+    "bytes": 405088
+  },
+  {
+    "repo": "Unity-Technologies/Robotics-Warehouse",
+    "commit": "4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f",
+    "path": "com.unity.robotics.warehouse.hdrp/Meshes/Warehouse.fbx",
+    "url": "https://raw.githubusercontent.com/Unity-Technologies/Robotics-Warehouse/4a2a506dd48c62bbd1ee5de4eb15ddd679a38e6f/com.unity.robotics.warehouse.hdrp/Meshes/Warehouse.fbx",
+    "sha256": "b7ec262e8f30f5eb3951e00e8d3aecb77cf4406a2cdb5608ea594a56fe77baae",
+    "bytes": 2098544
+  },
+  {
+    "repo": "danielrosehill/Modular-Storage-3D-Models",
+    "commit": "711e145daf7ff734b15fa27873d3c2b6a3634253",
+    "path": "LICENSE",
+    "url": "https://raw.githubusercontent.com/danielrosehill/Modular-Storage-3D-Models/711e145daf7ff734b15fa27873d3c2b6a3634253/LICENSE",
+    "sha256": "3c88c5c6a8b08bbec5570b69f51a63f6cb195efc4c9cdd05f553997adf812893",
+    "bytes": 2945
+  },
+  {
+    "repo": "danielrosehill/Modular-Storage-3D-Models",
+    "commit": "711e145daf7ff734b15fa27873d3c2b6a3634253",
+    "path": "README.md",
+    "url": "https://raw.githubusercontent.com/danielrosehill/Modular-Storage-3D-Models/711e145daf7ff734b15fa27873d3c2b6a3634253/README.md",
+    "sha256": "617e8353f9591a1dc0d910e07b10c9cb064cde8b0bfecca3753df07a139a783b",
+    "bytes": 22052
+  },
+  {
+    "repo": "danielrosehill/Modular-Storage-3D-Models",
+    "commit": "711e145daf7ff734b15fa27873d3c2b6a3634253",
+    "path": "specs/units.json",
+    "url": "https://raw.githubusercontent.com/danielrosehill/Modular-Storage-3D-Models/711e145daf7ff734b15fa27873d3c2b6a3634253/specs/units.json",
+    "sha256": "de5d3b84adfea04c255c070ad89a1ef5a0b665b1291c259af9d1cc8e14d36382",
+    "bytes": 55020
+  },
+  {
+    "repo": "danielrosehill/Modular-Storage-3D-Models",
+    "commit": "711e145daf7ff734b15fa27873d3c2b6a3634253",
+    "path": "models/SB1/SB1.glb",
+    "url": "https://raw.githubusercontent.com/danielrosehill/Modular-Storage-3D-Models/711e145daf7ff734b15fa27873d3c2b6a3634253/models/SB1/SB1.glb",
+    "sha256": "beb9231267344b9eb3c841eb027ff48038a0f8f7f729b0b1ec2895931f503ee7",
+    "bytes": 30944
+  },
+  {
+    "repo": "danielrosehill/Modular-Storage-3D-Models",
+    "commit": "711e145daf7ff734b15fa27873d3c2b6a3634253",
+    "path": "models/EU6423/EU6423.glb",
+    "url": "https://raw.githubusercontent.com/danielrosehill/Modular-Storage-3D-Models/711e145daf7ff734b15fa27873d3c2b6a3634253/models/EU6423/EU6423.glb",
+    "sha256": "bd1f2c3c7f00b0eb27464063c9084b68cdb1b57896594728a2c41715ee7d48b7",
+    "bytes": 140268
+  },
+  {
+    "repo": "danielrosehill/Modular-Storage-3D-Models",
+    "commit": "711e145daf7ff734b15fa27873d3c2b6a3634253",
+    "path": "models/PT7247/PT7247.glb",
+    "url": "https://raw.githubusercontent.com/danielrosehill/Modular-Storage-3D-Models/711e145daf7ff734b15fa27873d3c2b6a3634253/models/PT7247/PT7247.glb",
+    "sha256": "0967ee7c31890f3ca99720df168582126e225b455da80b8bdc2f2d5cb2ddad2a",
+    "bytes": 111812
+  }
+]

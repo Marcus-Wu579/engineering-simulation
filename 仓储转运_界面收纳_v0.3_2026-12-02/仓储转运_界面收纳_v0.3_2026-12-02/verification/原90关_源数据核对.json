@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "levels": 90,
+  "uniqueLevelPrefabs": 90,
+  "uniqueCargo": 537,
+  "uniqueTargets": 537,
+  "sourceIDPairsVerified": 537,
+  "sourceArrayReferencesVerified": 1074,
+  "originalSpawnsVerified": 90,
+  "vehicles": 4,
+  "sourceParseErrors": 0,
+  "allCargoAndTargetSupportMatches": 1074,
+  "chapterSupportPlatforms": [
+    180,
+    134,
+    171
+  ],
+  "files": {
+    "challenge-catalog.json": {
+      "bytes": 2441786,
+      "sha256": "f4ff61152f193919435bdd80e716d657f4ce229f36082c9745a3cc37216a6bb1"
+    },
+    "challenge-source.json": {
+      "bytes": 20431852,
+      "sha256": "e0d08579b71ace542374923ce0095a14645725b9c83fe692b57671ad761b4c07"
+    }
+  }
+}

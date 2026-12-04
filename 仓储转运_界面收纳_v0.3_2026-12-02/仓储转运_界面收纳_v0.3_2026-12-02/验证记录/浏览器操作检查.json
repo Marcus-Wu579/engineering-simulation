@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-01",
+  "checks": [
+    "offline boot and Chinese entry",
+    "keyboard driving",
+    "fork lift input",
+    "pause and resume",
+    "pickup via E with positioned fixture",
+    "carried cargo saved",
+    "carried cargo resumed",
+    "delivery via Q with positioned fixture",
+    "shift settlement",
+    "free shift clock-in"
+  ],
+  "pageErrors": [],
+  "externalRequests": [],
+  "notes": [
+    "Pickup and delivery used test-only position fixtures plus actual E/Q inputs.",
+    "Normal keyboard driving was checked separately; a complete manual driving route has not been tested.",
+    "No solver or MuJoCo integration."
+  ],
+  "state": {
+    "ready": true,
+    "started": true,
+    "mode": "dock",
+    "paused": false,
+    "inForklift": false,
+    "forkHeight": 0,
+    "delivered": 0,
+    "phase": "clocked_in",
+    "truck": "arriving",
+    "player": [
+      84.5,
+      -77.5
+    ],
+    "forklift": [
+      89,
+      -69,
+      3.141592653589793
+    ],
+    "carrying": false,
+    "clockedIn": true,
+    "boxes": []
+  }
+}

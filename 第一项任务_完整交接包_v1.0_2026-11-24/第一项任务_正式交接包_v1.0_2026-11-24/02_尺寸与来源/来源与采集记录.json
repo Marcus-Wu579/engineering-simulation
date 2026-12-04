@@ -1,0 +1,58 @@
+[
+  {
+    "id": "sf-cartons",
+    "url": "https://www.sf-express.com/chn/sc/express/add-service/pkg-normal",
+    "retrieved_date": "2026-11-24",
+    "capture_method": "direct-public-http",
+    "sha256": "9cde758797b1720e5e6a4135b8966fe7c5e73707aa91b44e5af87f0a2967af8b",
+    "captured_bytes": 291207
+  },
+  {
+    "id": "dhl-cartons",
+    "url": "https://www.dhl.com/discover/en-sg/ship-with-dhl/start-shipping/packaging-guide",
+    "retrieved_date": "2026-11-24",
+    "capture_method": "web-tool-table-extraction-after-two-direct-timeouts",
+    "sha256": "da05db1f83620cc70ae094a393fae7c594ef0f164d4d0eff69f5be210d93b2e5",
+    "captured_bytes": 827
+  },
+  {
+    "id": "epal1",
+    "url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-euro-pallet",
+    "retrieved_date": "2026-11-24",
+    "capture_method": "direct-public-http",
+    "sha256": "a92e6ae85ca256411c4e20c00630e282e218f2af29ff2a42b85779047ca33cd4",
+    "captured_bytes": 90621
+  },
+  {
+    "id": "epal3",
+    "url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-3-pallet",
+    "retrieved_date": "2026-11-24",
+    "capture_method": "direct-public-http",
+    "sha256": "1f39547b4d14deea5d7623876177850fdd1aee5c688eaaa1e27e31a67e1e5acc",
+    "captured_bytes": 87223
+  },
+  {
+    "id": "mir250",
+    "url": "https://mobile-industrial-robots.com/products/robots/mir250/",
+    "retrieved_date": "2026-11-24",
+    "capture_method": "direct-public-http",
+    "sha256": "06dbfa15c4a5f4b22351de504dc5771e3a41e16e740df98297fe251960033a45",
+    "captured_bytes": 187259
+  },
+  {
+    "id": "abb-irb460",
+    "url": "https://library.e.abb.com/public/b5446298adc240f59d14e943abdc231f/IRB%20460%20datasheet_20251405_RR_V1.pdf",
+    "retrieved_date": "2026-11-24",
+    "capture_method": "direct-public-http",
+    "sha256": "7d5bb1258fa54372fda4ffcce145cdc18f71377418080b0f69fc23124d611201",
+    "captured_bytes": 465589
+  },
+  {
+    "id": "abb-irb660",
+    "url": "https://library.e.abb.com/public/a02f2c54457c474ea9131249bea0a449/IRB_660_20251405_RR_V1.pdf",
+    "retrieved_date": "2026-11-24",
+    "capture_method": "direct-public-http",
+    "sha256": "109ec7730966d96be4388770b85c0270c8cbe3ec681a752deb07ece1f9f7aebb",
+    "captured_bytes": 422112
+  }
+]

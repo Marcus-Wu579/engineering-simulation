@@ -1,0 +1,52 @@
+# Python and Node dependencies, generated caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+node_modules/
+npm-cache/
+.npm/
+.pnpm-store/
+
+# Local editor, OS and temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.log
+*.tmp
+*.swp
+.idea/
+.vs/
+/.agents/
+/.codex/
+/.aws/
+
+# Local environment settings and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.npmrc
+.pypirc
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+/id_rsa
+/id_ed25519
+
+# Browser QA caches and session data. Keep the lab results and scripts.
+/output/Stocking_v2_release/qa/browser-*/
+/output/_threejs-v16-work/chrome-qa-*/
+
+# Reference-only downloads or duplicate archives
+/佐治亚理工供应链与物流研究所的经典教材.pdf
+**/厂家CAD/OnRobot_VGP20_官方STEP.step
+**/game/assets/teacher/
+/output/自动装车文献研究_20261204.zip

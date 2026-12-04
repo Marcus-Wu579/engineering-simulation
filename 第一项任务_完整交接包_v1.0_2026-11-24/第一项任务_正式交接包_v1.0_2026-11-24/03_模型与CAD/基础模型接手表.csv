@@ -1,0 +1,6 @@
+﻿file,use,status,limit
+box-unit.glb,可复用的1米单位箱体,按明确外径缩放,不包含承压或接触参数
+agv-demo.glb,可复用的MiR250外廓简模,仅外观示意,无顶升附件、导航或负载验证
+palletizer-demo.glb,历史简化机械臂,只能用作占位,关节尺寸不是厂家CAD，不用于MuJoCo运动学
+warehouse-shell.glb,历史仓库外壳,暂停作为尺寸依据,24×16×6米来自旧演示假设，需场地依据后重建
+vgp20-envelope.glb,VGP20规格尺寸包围盒,本轮整理,尺寸展示，不等于完整CAD、吸盘或碰撞模型
