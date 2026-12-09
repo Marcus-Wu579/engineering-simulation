@@ -1,0 +1,32 @@
+生成 1000 件包裹；仓库 30 × 20 × 8 m；总体积 1432.56 m^3
+迭代 01: 占用 29.85 × 20.00 × 5.85 m，外接体积 3492.45 m^3，用时 78.9s，当前最优
+迭代 02: 当前顺序无法全部放入，保留已有最优方案
+迭代 03: 当前顺序无法全部放入，保留已有最优方案
+迭代 04: 当前顺序无法全部放入，保留已有最优方案
+迭代 05: 当前顺序无法全部放入，保留已有最优方案
+迭代 06: 当前顺序无法全部放入，保留已有最优方案
+校验通过：1000 件包裹无重叠、未越界，且支撑与重心约束均满足
+{
+  "seed": 2024,
+  "iterations": 6,
+  "parcel_count": 1000,
+  "warehouse_mm": {
+    "x": 30000,
+    "y": 20000,
+    "z": 8000
+  },
+  "min_support_ratio": 0.8,
+  "candidate_limit": 500,
+  "used_dimensions_mm": {
+    "x": 29850,
+    "y": 20000,
+    "z": 5850
+  },
+  "parcel_volume_m3": 1432.56425,
+  "occupied_envelope_volume_m3": 3492.45,
+  "occupied_envelope_void_m3": 2059.88575,
+  "occupied_envelope_utilization": 0.41018890750046527,
+  "warehouse_utilization": 0.29845088541666664,
+  "elapsed_seconds": 179.0095438999706
+}
+结果已写入 D:\research\engineering simulation\output\Stocking_v2\measurements\baseline-01d628f778\seed2024-r2\output：placements.csv、summary.json、layout.svg

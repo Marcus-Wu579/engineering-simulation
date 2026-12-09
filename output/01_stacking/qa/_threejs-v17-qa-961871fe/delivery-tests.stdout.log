@@ -1,0 +1,36 @@
+✔ a judge can reproduce a complete batch without changing its dimensions (3.9748ms)
+✔ every generated carton fits the documented demo dimension and weight range (1.3257ms)
+✔ invalid judge inputs are rejected rather than silently replaced (1.2611ms)
+✔ export distinguishes incoming dimensions from existing stack positions (1.6474ms)
+✔ parallel routes exchange full carts and keep cart bodies clear during playback (121.1244ms)
+✔ stage playback stops at its own event when other routes overlap (27.3335ms)
+✔ four straight infeed lanes and review cages process the entire batch (32.9661ms)
+✔ two occupied branch slots make the next carton wait on its receiving conveyor (32.8945ms)
+✔ placement stays within one forklift pallet and ground rows land on the deck (29.1248ms)
+✔ v1.1 cases keep world coordinates when adjacent zones become continuous rows (2.7026ms)
+✔ seeded mixed batch uses catalogue sizes and reproducible simulated masses (0.612ms)
+✔ offline case reports sensible height-limited cartons and accounts for every incoming box (8.9888ms)
+✔ front end rejects stale, out-of-bounds and future supports (4.7654ms)
+✔ an imported plan cannot place a box inside an existing box or claim unsupported space (3.7083ms)
+✔ the timeline keeps cargo attached during the cart turn and reconstructs a landed box after seeking (88.5613ms)
+✔ the older scene draft is still importable with unmeasured mass (1.5822ms)
+✔ scan gate and straight belt share a continuous belt elevation (0.5087ms)
+✔ four infeed lanes keep thirty maximum-footprint cartons clear of the cross transfer (0.6033ms)
+✔ workcell arm uses fixed link lengths and rejects unreachable links (1.8936ms)
+✔ only published external carton dimensions can become geometry input (2.0153ms)
+✔ research export preserves unknowns and cannot become a shipment or executed state (1.256ms)
+✔ every process node has an actionable handoff and completion condition (0.6868ms)
+✔ a concrete modeling reference stays separate from a validated site and equipment integration (0.3946ms)
+✔ unloading and buffer zones do not occupy the displayed transport aisle (1.2123ms)
+✔ vehicle model respects its documented 800 by 580 by 300 mm reference envelope (9.5611ms)
+✔ scene and vehicle dimensions follow the shared scene configuration (5.3874ms)
+✔ execution cart tires touch the ground and deck meets the handoff height (39.3831ms)
+✔ execution arm has a grounded pedestal and connected shoulder through its turn (38.9855ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 597.8206

@@ -1,4 +1,7 @@
-# Python and Node dependencies, generated caches
+# ==================================================
+# 01. Python and Node dependencies
+# ==================================================
+
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -11,12 +14,14 @@ npm-cache/
 .npm/
 .pnpm-store/
 
-# Local editor, OS and temporary files
+# ==================================================
+# 02. Local editor, OS and temporary files
+# ==================================================
+
 .DS_Store
 Thumbs.db
 Desktop.ini
 ~$*
-*.log
 *.tmp
 *.swp
 .idea/
@@ -25,7 +30,10 @@ Desktop.ini
 /.codex/
 /.aws/
 
-# Local environment settings and credentials
+# ==================================================
+# 03. Local environment settings and credentials
+# ==================================================
+
 .env
 .env.*
 !.env.example
@@ -41,12 +49,28 @@ Desktop.ini
 /id_rsa
 /id_ed25519
 
-# Browser QA caches and session data. Keep the lab results and scripts.
-/output/Stocking_v2_release/qa/browser-*/
-/output/_threejs-v16-work/chrome-qa-*/
+# ==================================================
+# 04. Browser QA caches and session data
+# ==================================================
 
-# Reference-only downloads or duplicate archives
-/佐治亚理工供应链与物流研究所的经典教材.pdf
-**/厂家CAD/OnRobot_VGP20_官方STEP.step
-**/game/assets/teacher/
-/output/自动装车文献研究_20261204.zip
+/output/**/chrome-profile/
+/output/**/chrome-cache/
+/output/**/chrome-qa-*/
+/output/**/qa/browser-*/
+
+# ==================================================
+# 05. AI temporary workspace
+# ==================================================
+
+/output/99_temporary/
+
+# ==================================================
+# 06. Project assets and research materials
+# ==================================================
+
+# Keep reference documents, research papers, models,
+# source code, experiment data, QA evidence,
+# build artifacts, logs and historical archives.
+#
+# Review file sizes, licenses and sensitive information
+# before committing to GitHub.

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>三维码垛可视化 · Three.js</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230ea5e9'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js",
+        "three/addons/": "./vendor/addons/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <h1>三维码垛可视化</h1>
+        <span class="badge">Three.js</span>
+      </div>
+      <div class="dataset-bar">
+        <button id="toggleTask" class="ghost" title="显示/隐藏任务面板">任务</button>
+        <label for="datasetSelect">数据集</label>
+        <select id="datasetSelect"></select>
+        <button id="reloadBtn" class="ghost" title="重新扫描数据集">刷新</button>
+        <button id="toggleSide" class="ghost" title="显示/隐藏信息面板">面板</button>
+      </div>
+    </header>
+
+    <main>
+      <div id="viewport"></div>
+
+      <aside class="panel panel-left" id="taskPanel">
+        <section class="card">
+          <h2>① 生成包裹</h2>
+          <div class="field-grid">
+            <label>包裹数量<input id="parcelCount" type="number" min="1" max="2000" step="1" value="1000" /></label>
+            <label>随机种子<input id="parcelSeed" type="number" min="0" step="1" value="42" /></label>
+          </div>
+          <div class="field-grid three">
+            <label>仓库 X<input id="whX" type="number" min="1000" step="100" value="30000" /></label>
+            <label>仓库 Y<input id="whY" type="number" min="1000" step="100" value="20000" /></label>
+            <label>仓库 Z<input id="whZ" type="number" min="1000" step="100" value="8000" /></label>
+          </div>
+          <p class="field-note">仓库尺寸单位 mm，包裹尺寸按 50 mm 步长随机生成。</p>
+          <button id="generateBtn" class="primary">生成包裹</button>
+
+          <div id="parcelPreview" hidden>
+            <dl class="stats compact">
+              <div><dt>包裹数量</dt><dd id="parcelStatCount">—</dd></div>
+              <div><dt>总体积</dt><dd id="parcelStatTotal">—</dd></div>
+              <div><dt>平均体积</dt><dd id="parcelStatAvg">—</dd></div>
+              <div><dt>最大边长</dt><dd id="parcelStatMax">—</dd></div>
+            </dl>
+            <div class="parcel-list-head">
+              <span>编号 · 长×宽×高 (mm)</span>
+              <span id="parcelListCount"></span>
+            </div>
+            <div class="parcel-list" id="parcelList"></div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>② 生成堆垛方案</h2>
+          <div class="field-grid">
+            <label>迭代轮数<input id="iterations" type="number" min="1" max="50" step="1" value="6" /></label>
+            <label>候选点上限<input id="candidates" type="number" min="50" max="5000" step="50" value="500" /></label>
+          </div>
+          <label class="row">
+            <span>最小支撑比例</span>
+            <input id="minSupport" class="short-input" type="number" min="0.1" max="1" step="0.05" value="0.8" />
+          </label>
+          <button id="packBtn" class="primary" disabled>生成堆垛方案</button>
+          <div class="progress" id="progressWrap" hidden><div class="progress-fill" id="progressBar"></div></div>
+          <div class="job-status" id="jobStatus">请先生成包裹</div>
+          <div class="job-meta" id="jobMeta" hidden></div>
+          <ul class="job-log" id="jobLog" hidden></ul>
+        </section>
+      </aside>
+
+      <aside class="panel panel-right" id="sidePanel">
+        <section class="card">
+          <h2>方案指标</h2>
+          <dl class="stats">
+            <div class="wide"><dt>仓库内尺寸</dt><dd id="statWarehouseSize">—</dd></div>
+            <div><dt>已放置 / 输入</dt><dd id="statCount">—</dd></div>
+            <div><dt>总高度</dt><dd id="statHeight">—</dd></div>
+            <div class="wide"><dt>占用尺寸</dt><dd id="statUsed">—</dd></div>
+            <div><dt>外接体积</dt><dd id="statEnvelope">—</dd></div>
+            <div><dt>外接利用率</dt><dd id="statEnvelopeUtil">—</dd></div>
+            <div><dt>仓库利用率</dt><dd id="statWarehouseUtil">—</dd></div>
+          </dl>
+          <details id="unplacedDetails" hidden>
+            <summary>未放置箱号及原因</summary><ul id="unplacedList"></ul>
+          </details>
+        </section>
+
+        <section class="card">
+          <h2>渲染</h2>
+          <label class="row">
+            <span>外观</span>
+            <select id="colorMode">
+              <option value="carton" selected>纸箱外观</option>
+              <option value="height">按底面高度</option>
+              <option value="volume">按包裹体积</option>
+              <option value="uniform">单色</option>
+            </select>
+          </label>
+          <label class="row slider-row">
+            <span>显示层高</span>
+            <input id="heightRange" type="range" min="0" max="1000" value="1000" />
+            <output id="heightValue">全部</output>
+          </label>
+          <label class="check"><input id="toggleEdges" type="checkbox" /> 包裹边框</label>
+          <label class="check"><input id="toggleWarehouse" type="checkbox" checked /> 仓库与装卸区</label>
+          <label class="check"><input id="toggleGrid" type="checkbox" checked /> 地面网格</label>
+          <label class="check"><input id="toggleRotate" type="checkbox" /> 自动旋转</label>
+        </section>
+
+        <section class="card">
+          <h2>视角</h2>
+          <div class="btn-row">
+            <button data-view="iso" aria-pressed="true">全仓</button>
+            <button data-view="top" aria-pressed="false">俯视</button>
+            <button data-view="front" aria-pressed="false">正视</button>
+            <button data-view="stack" aria-pressed="false">货垛</button>
+            <button id="fitBtn" class="ghost">适配</button>
+          </div>
+          <div class="search">
+            <input id="searchInput" type="search" placeholder="输入包裹编号定位，如 PK000092" />
+            <button id="clearSearch" class="ghost">清除</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>设备模型</h2>
+          <label class="check"><input id="toggleAgv" type="checkbox" checked /> 显示自动叉车</label>
+          <button id="agvFocus" class="ghost wide-button">设备特写</button>
+          <ul class="spec-list">
+            <li><span>整机尺寸</span><b>2 841 × 1 201 × 2 155 mm</b></li>
+            <li><span>货叉长度</span><b>1 234 mm</b></li>
+            <li><span>叉距（外宽）</span><b>592 mm</b></li>
+            <li><span>额定载荷 / 自重</span><b>1 200 / 2 521 kg</b></li>
+          </ul>
+          <p class="muted">尺寸来源：OTTO Lifter 官方数据表
+            <a href="https://ottomotors.com/lifter/" target="_blank" rel="noreferrer">ottomotors.com/lifter</a>。
+          </p>
+          <p class="muted">仓库外观和装卸区为演示布置。</p>
+        </section>
+
+        <section class="card legend-card">
+          <h2 id="legendTitle">纸箱材质</h2>
+          <div class="legend">
+            <div id="legendBar"></div>
+            <div class="legend-labels"><span id="legendMin">瓦楞纸</span><span id="legendMax">封箱胶带</span></div>
+          </div>
+          <p class="muted">左键旋转 · 右键平移 · 滚轮缩放 · 悬停或点击查看包裹详情</p>
+        </section>
+      </aside>
+    </main>
+
+    <div id="tooltip" class="tooltip" hidden></div>
+    <div id="status" class="status"></div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

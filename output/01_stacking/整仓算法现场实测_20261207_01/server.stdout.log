@@ -1,0 +1,51 @@
+数据集根目录：D:\research\engineering simulation\output\整仓算法现场实测_20261207_01\warehouse
+可用数据集：（无）
+服务已启动：http://127.0.0.1:8785/
+按 Ctrl+C 停止。
+[07/Dec/2026 19:20:12] 127.0.0.1 "GET / HTTP/1.1" 200 -
+[07/Dec/2026 19:20:39] 127.0.0.1 "GET / HTTP/1.1" 200 -
+[07/Dec/2026 19:20:40] 127.0.0.1 "GET /style.css HTTP/1.1" 200 -
+[07/Dec/2026 19:20:40] 127.0.0.1 "GET /app.js HTTP/1.1" 200 -
+[07/Dec/2026 19:20:40] 127.0.0.1 "GET /parcel-model.js HTTP/1.1" 200 -
+[07/Dec/2026 19:20:40] 127.0.0.1 "GET /agv.js HTTP/1.1" 200 -[07/Dec/2026 19:20:40] 127.0.0.1 "GET /vendor/addons/controls/OrbitControls.js HTTP/1.1" 200 -
+
+[07/Dec/2026 19:20:40] 127.0.0.1 "GET /warehouse.js HTTP/1.1" 200 -
+[07/Dec/2026 19:20:40] 127.0.0.1 "GET /vendor/three.module.js HTTP/1.1" 200 -
+[07/Dec/2026 19:20:40] 127.0.0.1 "GET /vendor/addons/geometries/RoundedBoxGeometry.js HTTP/1.1" 200 -
+[07/Dec/2026 19:20:40] 127.0.0.1 "GET /api/datasets HTTP/1.1" 200 -
+[07/Dec/2026 19:21:10] 127.0.0.1 "POST /api/parcels HTTP/1.1" 200 -
+[07/Dec/2026 19:21:19] 127.0.0.1 "POST /api/pack HTTP/1.1" 202 -
+[07/Dec/2026 19:21:19] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:20] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:21] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:22] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:23] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:24] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:24] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:25] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:26] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:27] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:28] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:29] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:29] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:30] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:31] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:32] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:33] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:34] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:34] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:35] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:36] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:37] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:38] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:39] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:40] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:41] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:42] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:43] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:44] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:45] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:46] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -
+[07/Dec/2026 19:21:46] 127.0.0.1 "GET /api/datasets HTTP/1.1" 200 -
+[07/Dec/2026 19:21:46] 127.0.0.1 "GET /api/datasets/runs%3Arun_20261207-192145_seed42_802f HTTP/1.1" 200 -
+[07/Dec/2026 19:22:24] 127.0.0.1 "GET /api/jobs/802f90f7ba60 HTTP/1.1" 200 -

@@ -1,0 +1,21 @@
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 36 modules transformed.
+rendering chunks...
+computing gzip size...
+../../_threejs-v17-qa-961871fe/v17-build-1/index.html                                   4.89 kB │ gzip:   2.29 kB
+../../_threejs-v17-qa-961871fe/v17-build-1/交给算法同学.html                                  5.14 kB │ gzip:   3.00 kB
+../../_threejs-v17-qa-961871fe/v17-build-1/execution.html                               7.61 kB │ gzip:   2.94 kB
+../../_threejs-v17-qa-961871fe/v17-build-1/handoff.html                                10.09 kB │ gzip:   4.49 kB
+../../_threejs-v17-qa-961871fe/v17-build-1/assets/scene-eE--XW5x.css                    6.42 kB │ gzip:   2.10 kB
+../../_threejs-v17-qa-961871fe/v17-build-1/assets/execution-h6iBR54X.css                6.93 kB │ gzip:   2.16 kB
+../../_threejs-v17-qa-961871fe/v17-build-1/assets/handoff-BG_TWsFd.css                 17.02 kB │ gzip:   4.61 kB
+../../_threejs-v17-qa-961871fe/v17-build-1/assets/modulepreload-polyfill-P2Xu9kJm.js    0.67 kB │ gzip:   0.38 kB
+../../_threejs-v17-qa-961871fe/v17-build-1/assets/viewer-rjna80fI.js                    1.31 kB │ gzip:   0.80 kB
+../../_threejs-v17-qa-961871fe/v17-build-1/assets/scene-C4wy9ZXE.js                     4.34 kB │ gzip:   2.28 kB
+../../_threejs-v17-qa-961871fe/v17-build-1/assets/execution-CE2nIf9F.js                45.81 kB │ gzip:  19.06 kB
+../../_threejs-v17-qa-961871fe/v17-build-1/assets/handoff-JPXNp6Vc.js                  54.35 kB │ gzip:  17.59 kB
+../../_threejs-v17-qa-961871fe/v17-build-1/assets/scene-qsmsf8r-.js                    74.36 kB │ gzip:  27.55 kB
+../../_threejs-v17-qa-961871fe/v17-build-1/assets/OrbitControls-D9MmuHC9.js           593.02 kB │ gzip: 148.45 kB
+
+✓ built in 259ms

@@ -1,0 +1,10 @@
+{"project":"baseline-project","count":8,"peak":1,"end":46684,"staged":8}
+{"project":"baseline-project","count":12,"peak":1,"end":68928,"staged":12}
+{"project":"baseline-project","count":16,"peak":1,"end":95662,"staged":16}
+{"project":"baseline-project","count":24,"peak":1,"end":158516,"staged":24}
+{"project":"baseline-project","count":30,"peak":1,"end":215396,"staged":30}
+{"project":"D:\\research\\engineering simulation\\output\\ThreeJS工位模型_v1.7\\03_项目源码","count":8,"peak":4,"end":46329,"firstFour":19340,"staged":8}
+{"project":"D:\\research\\engineering simulation\\output\\ThreeJS工位模型_v1.7\\03_项目源码","count":12,"peak":4,"end":68573,"full":19340,"firstFour":19340,"blocked":"IN-009","slots":["IN-003","IN-004","IN-005","IN-006"],"admitted":29695,"cleared":19612,"staged":12}
+{"project":"D:\\research\\engineering simulation\\output\\ThreeJS工位模型_v1.7\\03_项目源码","count":16,"peak":4,"end":95307,"full":19340,"firstFour":19340,"blocked":"IN-009","slots":["IN-003","IN-004","IN-005","IN-006"],"admitted":29695,"cleared":19612,"staged":16}
+{"project":"D:\\research\\engineering simulation\\output\\ThreeJS工位模型_v1.7\\03_项目源码","count":24,"peak":4,"end":158161,"full":19340,"firstFour":19340,"blocked":"IN-009","slots":["IN-003","IN-004","IN-005","IN-006"],"admitted":29695,"cleared":19612,"staged":24}
+{"project":"D:\\research\\engineering simulation\\output\\ThreeJS工位模型_v1.7\\03_项目源码","count":30,"peak":4,"end":215041,"full":19340,"firstFour":19340,"blocked":"IN-009","slots":["IN-003","IN-004","IN-005","IN-006"],"admitted":29695,"cleared":19612,"staged":30}

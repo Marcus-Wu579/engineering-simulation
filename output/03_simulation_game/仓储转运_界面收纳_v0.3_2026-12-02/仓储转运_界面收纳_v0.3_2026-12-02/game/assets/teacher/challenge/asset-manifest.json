@@ -1,0 +1,3575 @@
+{
+  "schemaVersion": 1,
+  "source": "Forklift Simulator 2023 / adviser-authorized reuse",
+  "coordinateSystem": {
+    "unityToThree": "x=-UnityX; y=UnityY; z=UnityZ",
+    "glbRootScale": [
+      -1,
+      1,
+      1
+    ],
+    "unitScale": 1,
+    "sceneTranslation": [
+      0,
+      0,
+      0
+    ],
+    "vehicleLocalForward": [
+      0,
+      0,
+      1
+    ]
+  },
+  "vehicles": {
+    "Forklift_02_Game": {
+      "file": "Forklift_02_Game.glb",
+      "bytes": 1393068,
+      "sha256": "0cd7821491d55041c717cebd0b470cb4c800845370296bba2a52fe2cf489cedf",
+      "triangles": 15813,
+      "materials": 6,
+      "meshes": 15,
+      "nodes": 75,
+      "source": {
+        "file": "sharedassets0.assets",
+        "pathID": 2090
+      },
+      "bindBounds": {
+        "min": [
+          -0.5048449859023094,
+          -0.004190295934677124,
+          -1.3145795464515686
+        ],
+        "max": [
+          0.5048449859023094,
+          2.110048234462738,
+          1.3145795911550522
+        ],
+        "size": [
+          1.0096899718046188,
+          2.114238530397415,
+          2.629159137606621
+        ],
+        "center": [
+          0.0,
+          1.0529289692640305,
+          2.2351741790771484e-08
+        ]
+      },
+      "sockets": {
+        "body": {
+          "nodeName": "body_main",
+          "nodePath": "Forklift_02_Game/Forklift_02_Game/body_main",
+          "sourcePath": "Forklift_02_Game/body_main",
+          "bindPosition": [
+            0.0,
+            0.9320921301841736,
+            -0.651657223701477
+          ],
+          "bindQuaternion": [
+            0.0,
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            0.9320921301841736,
+            -0.651657223701477
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.9320921301841736,
+            -0.651657223701477,
+            1.0
+          ]
+        },
+        "mastTilt": {
+          "nodeName": "MainMast",
+          "nodePath": "Forklift_02_Game/Forklift_02_Game/body_main/MainMast",
+          "sourcePath": "Forklift_02_Game/body_main/MainMast",
+          "bindPosition": [
+            0.0,
+            -0.775951623916626,
+            0.7683107852935791
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            0.1561405062675476,
+            0.11665356159210205
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.1561405062675476,
+            0.11665356159210205,
+            1.0
+          ]
+        },
+        "mastExtension": {
+          "nodeName": "SecondaryMast",
+          "nodePath": "Forklift_02_Game/Forklift_02_Game/body_main/MainMast/SecondaryMast",
+          "sourcePath": "Forklift_02_Game/body_main/MainMast/SecondaryMast",
+          "bindPosition": [
+            0.0,
+            0.8813769817352295,
+            0.09316831827163696
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            1.037517488002777,
+            0.209821879863739
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            1.037517488002777,
+            0.209821879863739,
+            1.0
+          ]
+        },
+        "forkLift": {
+          "nodeName": "ForksCyllinders",
+          "nodePath": "Forklift_02_Game/Forklift_02_Game/body_main/MainMast/SecondaryMast/ForksCyllinders",
+          "sourcePath": "Forklift_02_Game/body_main/MainMast/SecondaryMast/ForksCyllinders",
+          "bindPosition": [
+            0.0,
+            -0.729681670665741,
+            0.00804990530014038
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            0.30783581733703613,
+            0.2178717851638794
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.30783581733703613,
+            0.2178717851638794,
+            1.0
+          ]
+        },
+        "forks": {
+          "nodeName": "Forks",
+          "nodePath": "Forklift_02_Game/Forklift_02_Game/body_main/MainMast/SecondaryMast/ForksCyllinders/Forks",
+          "sourcePath": "Forklift_02_Game/body_main/MainMast/SecondaryMast/ForksCyllinders/Forks",
+          "bindPosition": [
+            0.0,
+            -0.30799999833106995,
+            -0.2178718000650406
+          ],
+          "bindQuaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            -0.00016418099403381348,
+            -1.4901161193847656e-08
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            -0.00016418099403381348,
+            -1.4901161193847656e-08,
+            1.0
+          ]
+        },
+        "payload": {
+          "nodeName": "socket_fork_surface",
+          "parentName": "Forks",
+          "localPosition": [
+            -7.294803238402925e-05,
+            0.05660783236575995,
+            0.8288991393618867
+          ],
+          "worldPosition": [
+            7.294803238402925e-05,
+            0.05644365137172613,
+            0.8288991244607256
+          ],
+          "bladeBounds": {
+            "min": [
+              -0.26891326143896455,
+              0.016412071640713677,
+              0.3433123347360146
+            ],
+            "max": [
+              0.2690591575037326,
+              0.05644365137172613,
+              1.3144859141854366
+            ],
+            "size": [
+              0.5379724189426971,
+              0.04003157973101246,
+              0.9711735794494221
+            ],
+            "center": [
+              7.294803238402925e-05,
+              0.036427861506219905,
+              0.8288991244607256
+            ]
+          }
+        }
+      },
+      "joints": [
+        {
+          "type": "mastTilt",
+          "nodeName": "MainMast",
+          "sourcePath": "Forklift_02_Game/body_main/MainMast",
+          "localAxis": [
+            1,
+            0,
+            0
+          ],
+          "motion": "rotation",
+          "bindPosition": [
+            0.0,
+            -0.775951623916626,
+            0.7683107852935791
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "limits": "Use recovered ForkliftController settings from challenge data; no invented physical limit"
+        },
+        {
+          "type": "mastExtension",
+          "nodeName": "SecondaryMast",
+          "sourcePath": "Forklift_02_Game/body_main/MainMast/SecondaryMast",
+          "localAxis": [
+            0,
+            1,
+            0
+          ],
+          "motion": "translation",
+          "bindPosition": [
+            0.0,
+            0.8813769817352295,
+            0.09316831827163696
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "limits": "Use recovered ForkliftController settings from challenge data; no invented physical limit"
+        },
+        {
+          "type": "forkLift",
+          "nodeName": "ForksCyllinders",
+          "sourcePath": "Forklift_02_Game/body_main/MainMast/SecondaryMast/ForksCyllinders",
+          "localAxis": [
+            0,
+            1,
+            0
+          ],
+          "motion": "translation",
+          "bindPosition": [
+            0.0,
+            -0.729681670665741,
+            0.00804990530014038
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "limits": "Use recovered ForkliftController settings from challenge data; no invented physical limit"
+        }
+      ],
+      "forward": [
+        0,
+        0,
+        1
+      ],
+      "units": "Unity source units; no normalization or rescaling",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Forklift_03_Game": {
+      "file": "Forklift_03_Game.glb",
+      "bytes": 1518372,
+      "sha256": "dfe9c1ee2fa60797225e4c9f50bb87d302d21da83ceb854bf7469316fba88f9a",
+      "triangles": 16886,
+      "materials": 7,
+      "meshes": 16,
+      "nodes": 77,
+      "source": {
+        "file": "sharedassets0.assets",
+        "pathID": 28185
+      },
+      "bindBounds": {
+        "min": [
+          -0.5143053308129311,
+          0.005322277545928955,
+          -1.474826157093048
+        ],
+        "max": [
+          0.5143053308129311,
+          2.110048234462738,
+          1.5356244966387749
+        ],
+        "size": [
+          1.0286106616258621,
+          2.104725956916809,
+          3.010450653731823
+        ],
+        "center": [
+          0.0,
+          1.0576852560043335,
+          0.030399169772863388
+        ]
+      },
+      "sockets": {
+        "body": {
+          "nodeName": "body_main",
+          "nodePath": "Forklift_03_Game/Forklift_03_Game/body_main",
+          "sourcePath": "Forklift_03_Game/body_main",
+          "bindPosition": [
+            0.0,
+            0.9331668615341187,
+            -0.6401147246360779
+          ],
+          "bindQuaternion": [
+            0.0,
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            0.9331668615341187,
+            -0.6401147246360779
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.9331668615341187,
+            -0.6401147246360779,
+            1.0
+          ]
+        },
+        "mastTilt": {
+          "nodeName": "MainMast",
+          "nodePath": "Forklift_03_Game/Forklift_03_Game/body_main/MainMast",
+          "sourcePath": "Forklift_03_Game/body_main/MainMast",
+          "bindPosition": [
+            0.0,
+            -0.7768571376800537,
+            0.9789999723434448
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            0.15630972385406494,
+            0.33888524770736694
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.15630972385406494,
+            0.33888524770736694,
+            1.0
+          ]
+        },
+        "mastExtension": {
+          "nodeName": "SecondaryMast",
+          "nodePath": "Forklift_03_Game/Forklift_03_Game/body_main/MainMast/SecondaryMast",
+          "sourcePath": "Forklift_03_Game/body_main/MainMast/SecondaryMast",
+          "bindPosition": [
+            0.0,
+            0.9009466767311096,
+            0.09987151622772217
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            1.0572564005851746,
+            0.4387567639350891
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            1.0572564005851746,
+            0.4387567639350891,
+            1.0
+          ]
+        },
+        "forkLift": {
+          "nodeName": "ForksCyllinders",
+          "nodePath": "Forklift_03_Game/Forklift_03_Game/body_main/MainMast/SecondaryMast/ForksCyllinders",
+          "sourcePath": "Forklift_03_Game/body_main/MainMast/SecondaryMast/ForksCyllinders",
+          "bindPosition": [
+            0.0,
+            -0.7322906851768494,
+            0.0
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            0.3249657154083252,
+            0.4387567639350891
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.3249657154083252,
+            0.4387567639350891,
+            1.0
+          ]
+        },
+        "forks": {
+          "nodeName": "Forks",
+          "nodePath": "Forklift_03_Game/Forklift_03_Game/body_main/MainMast/SecondaryMast/ForksCyllinders/Forks",
+          "sourcePath": "Forklift_03_Game/body_main/MainMast/SecondaryMast/ForksCyllinders/Forks",
+          "bindPosition": [
+            0.0,
+            -0.013700010254979134,
+            0.11999999731779099
+          ],
+          "bindQuaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            0.31126570515334606,
+            0.5587567612528801
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.31126570515334606,
+            0.5587567612528801,
+            1.0
+          ]
+        },
+        "payload": {
+          "nodeName": "socket_fork_surface",
+          "parentName": "Forks",
+          "localPosition": [
+            -0.0006298571060905922,
+            -0.2579968155683994,
+            0.4902452532044028
+          ],
+          "worldPosition": [
+            0.0006298571060905922,
+            0.05326888958494669,
+            1.049002014457283
+          ],
+          "bladeBounds": {
+            "min": [
+              -0.2864182183890446,
+              0.017742014060835753,
+              0.5640690716524377
+            ],
+            "max": [
+              0.28767793260122576,
+              0.05326888958494669,
+              1.5339349572621281
+            ],
+            "size": [
+              0.5740961509902703,
+              0.035526875524110935,
+              0.9698658856096904
+            ],
+            "center": [
+              0.0006298571060905922,
+              0.03550545182289122,
+              1.049002014457283
+            ]
+          }
+        }
+      },
+      "joints": [
+        {
+          "type": "mastTilt",
+          "nodeName": "MainMast",
+          "sourcePath": "Forklift_03_Game/body_main/MainMast",
+          "localAxis": [
+            1,
+            0,
+            0
+          ],
+          "motion": "rotation",
+          "bindPosition": [
+            0.0,
+            -0.7768571376800537,
+            0.9789999723434448
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "limits": "Use recovered ForkliftController settings from challenge data; no invented physical limit"
+        },
+        {
+          "type": "mastExtension",
+          "nodeName": "SecondaryMast",
+          "sourcePath": "Forklift_03_Game/body_main/MainMast/SecondaryMast",
+          "localAxis": [
+            0,
+            1,
+            0
+          ],
+          "motion": "translation",
+          "bindPosition": [
+            0.0,
+            0.9009466767311096,
+            0.09987151622772217
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "limits": "Use recovered ForkliftController settings from challenge data; no invented physical limit"
+        },
+        {
+          "type": "forkLift",
+          "nodeName": "ForksCyllinders",
+          "sourcePath": "Forklift_03_Game/body_main/MainMast/SecondaryMast/ForksCyllinders",
+          "localAxis": [
+            0,
+            1,
+            0
+          ],
+          "motion": "translation",
+          "bindPosition": [
+            0.0,
+            -0.7322906851768494,
+            0.0
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "limits": "Use recovered ForkliftController settings from challenge data; no invented physical limit"
+        }
+      ],
+      "forward": [
+        0,
+        0,
+        1
+      ],
+      "units": "Unity source units; no normalization or rescaling",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Forklift_04_Game": {
+      "file": "Forklift_04_Game.glb",
+      "bytes": 1796196,
+      "sha256": "2a32b9050565ca139e939ad52f986e1fcfc5069ec78555bde87f119984907797",
+      "triangles": 18412,
+      "materials": 9,
+      "meshes": 16,
+      "nodes": 81,
+      "source": {
+        "file": "sharedassets0.assets",
+        "pathID": 14208
+      },
+      "bindBounds": {
+        "min": [
+          -0.6989403665065765,
+          -0.00043720006942749023,
+          -1.9424249529838562
+        ],
+        "max": [
+          0.6989403665065765,
+          2.705947756767273,
+          1.9424239993095398
+        ],
+        "size": [
+          1.397880733013153,
+          2.7063849568367004,
+          3.884848952293396
+        ],
+        "center": [
+          0.0,
+          1.3527552783489227,
+          -4.76837158203125e-07
+        ]
+      },
+      "sockets": {
+        "body": {
+          "nodeName": "body_main",
+          "nodePath": "Forklift_04_Game/Forklift_04_Game/body_main",
+          "sourcePath": "Forklift_04_Game/body_main",
+          "bindPosition": [
+            0.0,
+            1.187627911567688,
+            -0.5209384560585022
+          ],
+          "bindQuaternion": [
+            0.0,
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            1.187627911567688,
+            -0.5209384560585022
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            1.187627911567688,
+            -0.5209384560585022,
+            1.0
+          ]
+        },
+        "mastTilt": {
+          "nodeName": "MainMast",
+          "nodePath": "Forklift_04_Game/Forklift_04_Game/body_main/MainMast",
+          "sourcePath": "Forklift_04_Game/body_main/MainMast",
+          "bindPosition": [
+            0.0,
+            -0.9648579359054565,
+            1.2101869583129883
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            0.22276997566223145,
+            0.6892485022544861
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.22276997566223145,
+            0.6892485022544861,
+            1.0
+          ]
+        },
+        "mastExtension": {
+          "nodeName": "SecondaryMast",
+          "nodePath": "Forklift_04_Game/Forklift_04_Game/body_main/MainMast/SecondaryMast",
+          "sourcePath": "Forklift_04_Game/body_main/MainMast/SecondaryMast",
+          "bindPosition": [
+            0.0,
+            1.1684050559997559,
+            0.1199677586555481
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            1.3911750316619873,
+            0.8092162609100342
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            1.3911750316619873,
+            0.8092162609100342,
+            1.0
+          ]
+        },
+        "forkLift": {
+          "nodeName": "ForkCyllinders",
+          "nodePath": "Forklift_04_Game/Forklift_04_Game/body_main/MainMast/SecondaryMast/ForkCyllinders",
+          "sourcePath": "Forklift_04_Game/body_main/MainMast/SecondaryMast/ForkCyllinders",
+          "bindPosition": [
+            0.0,
+            -1.0835219621658325,
+            0.01306837797164917
+          ],
+          "bindQuaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            0.3076530694961548,
+            0.8222846388816833
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.3076530694961548,
+            0.8222846388816833,
+            1.0
+          ]
+        },
+        "forks": {
+          "nodeName": "Forks",
+          "nodePath": "Forklift_04_Game/Forklift_04_Game/body_main/MainMast/SecondaryMast/ForkCyllinders/Forks",
+          "sourcePath": "Forklift_04_Game/body_main/MainMast/SecondaryMast/ForkCyllinders/Forks",
+          "bindPosition": [
+            0.0,
+            0.0,
+            0.12976598739624023
+          ],
+          "bindQuaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            0.3076530694961548,
+            0.9520506262779236
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.3076530694961548,
+            0.9520506262779236,
+            1.0
+          ]
+        },
+        "payload": {
+          "nodeName": "socket_fork_surface",
+          "parentName": "Forks",
+          "localPosition": [
+            -0.001306209269013786,
+            -0.2560608456456166,
+            0.5039921268557237
+          ],
+          "worldPosition": [
+            0.001306209269013786,
+            0.05159222385053819,
+            1.4560427531336473
+          ],
+          "bladeBounds": {
+            "min": [
+              -0.2847421660309026,
+              0.006927817827087068,
+              0.9669466805011072
+            ],
+            "max": [
+              0.28735458456893015,
+              0.05159222385053819,
+              1.9451388257661872
+            ],
+            "size": [
+              0.5720967505998327,
+              0.04466440602345112,
+              0.97819214526508
+            ],
+            "center": [
+              0.001306209269013786,
+              0.029260020838812628,
+              1.4560427531336473
+            ]
+          }
+        }
+      },
+      "joints": [
+        {
+          "type": "mastTilt",
+          "nodeName": "MainMast",
+          "sourcePath": "Forklift_04_Game/body_main/MainMast",
+          "localAxis": [
+            1,
+            0,
+            0
+          ],
+          "motion": "rotation",
+          "bindPosition": [
+            0.0,
+            -0.9648579359054565,
+            1.2101869583129883
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "limits": "Use recovered ForkliftController settings from challenge data; no invented physical limit"
+        },
+        {
+          "type": "mastExtension",
+          "nodeName": "SecondaryMast",
+          "sourcePath": "Forklift_04_Game/body_main/MainMast/SecondaryMast",
+          "localAxis": [
+            0,
+            1,
+            0
+          ],
+          "motion": "translation",
+          "bindPosition": [
+            0.0,
+            1.1684050559997559,
+            0.1199677586555481
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "limits": "Use recovered ForkliftController settings from challenge data; no invented physical limit"
+        },
+        {
+          "type": "forkLift",
+          "nodeName": "ForkCyllinders",
+          "sourcePath": "Forklift_04_Game/body_main/MainMast/SecondaryMast/ForkCyllinders",
+          "localAxis": [
+            0,
+            1,
+            0
+          ],
+          "motion": "translation",
+          "bindPosition": [
+            0.0,
+            -1.0835219621658325,
+            0.01306837797164917
+          ],
+          "bindQuaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "limits": "Use recovered ForkliftController settings from challenge data; no invented physical limit"
+        }
+      ],
+      "forward": [
+        0,
+        0,
+        1
+      ],
+      "units": "Unity source units; no normalization or rescaling",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Forklift_05_Game": {
+      "file": "Forklift_05_Game.glb",
+      "bytes": 2081036,
+      "sha256": "82bcc0268b06b01b638a55bb694827cf176bcf66cf9976c3b6933e6956377241",
+      "triangles": 18792,
+      "materials": 10,
+      "meshes": 16,
+      "nodes": 92,
+      "source": {
+        "file": "sharedassets0.assets",
+        "pathID": 11435
+      },
+      "bindBounds": {
+        "min": [
+          -1.346773386001587,
+          -0.00043720006942749023,
+          -1.9424249529838562
+        ],
+        "max": [
+          1.346773386001587,
+          2.705947756767273,
+          2.2958850264549255
+        ],
+        "size": [
+          2.693546772003174,
+          2.7063849568367004,
+          4.238309979438782
+        ],
+        "center": [
+          0.0,
+          1.3527552783489227,
+          0.17673003673553467
+        ]
+      },
+      "sockets": {
+        "body": {
+          "nodeName": "body_main",
+          "nodePath": "Forklift_05_Game/Forklift_05_Game/body_main",
+          "sourcePath": "Forklift_05_Game/body_main",
+          "bindPosition": [
+            0.0,
+            1.187627911567688,
+            -0.5209384560585022
+          ],
+          "bindQuaternion": [
+            0.0,
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            1.187627911567688,
+            -0.5209384560585022
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            1.187627911567688,
+            -0.5209384560585022,
+            1.0
+          ]
+        },
+        "mastTilt": {
+          "nodeName": "MainMast",
+          "nodePath": "Forklift_05_Game/Forklift_05_Game/body_main/MainMast",
+          "sourcePath": "Forklift_05_Game/body_main/MainMast",
+          "bindPosition": [
+            0.0,
+            -0.9648579359054565,
+            1.2101869583129883
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            0.22276997566223145,
+            0.6892485022544861
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.22276997566223145,
+            0.6892485022544861,
+            1.0
+          ]
+        },
+        "mastExtension": {
+          "nodeName": "SecondaryMast",
+          "nodePath": "Forklift_05_Game/Forklift_05_Game/body_main/MainMast/SecondaryMast",
+          "sourcePath": "Forklift_05_Game/body_main/MainMast/SecondaryMast",
+          "bindPosition": [
+            0.0,
+            1.1684050559997559,
+            0.1199677586555481
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            1.3911750316619873,
+            0.8092162609100342
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            1.3911750316619873,
+            0.8092162609100342,
+            1.0
+          ]
+        },
+        "forkLift": {
+          "nodeName": "ForkCyllinders",
+          "nodePath": "Forklift_05_Game/Forklift_05_Game/body_main/MainMast/SecondaryMast/ForkCyllinders",
+          "sourcePath": "Forklift_05_Game/body_main/MainMast/SecondaryMast/ForkCyllinders",
+          "bindPosition": [
+            0.0,
+            -1.0570000410079956,
+            0.01306837797164917
+          ],
+          "bindQuaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            0.3341749906539917,
+            0.8222846388816833
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.3341749906539917,
+            0.8222846388816833,
+            1.0
+          ]
+        },
+        "forks": {
+          "nodeName": "Forks",
+          "nodePath": "Forklift_05_Game/Forklift_05_Game/body_main/MainMast/SecondaryMast/ForkCyllinders/Forks",
+          "sourcePath": "Forklift_05_Game/body_main/MainMast/SecondaryMast/ForkCyllinders/Forks",
+          "bindPosition": [
+            0.0,
+            0.0,
+            0.12976598739624023
+          ],
+          "bindQuaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "bindScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "worldPosition": [
+            0.0,
+            0.3341749906539917,
+            0.9520506262779236
+          ],
+          "worldMatrix": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.3341749906539917,
+            0.9520506262779236,
+            1.0
+          ]
+        },
+        "payload": {
+          "nodeName": "socket_fork_surface",
+          "parentName": "Forks",
+          "localPosition": [
+            0.0009337851894626326,
+            -0.25582385094052357,
+            0.6790587598759454
+          ],
+          "worldPosition": [
+            -0.0009337851894626326,
+            0.07835113971346813,
+            1.631109386153869
+          ],
+          "bladeBounds": {
+            "min": [
+              -1.2261896396260787,
+              0.033241711320976974,
+              0.9669459373478161
+            ],
+            "max": [
+              1.2243220692471535,
+              0.07835113971346813,
+              2.295272834959922
+            ],
+            "size": [
+              2.450511708873232,
+              0.04510942839249116,
+              1.3283268976121057
+            ],
+            "center": [
+              -0.0009337851894626326,
+              0.05579642551722255,
+              1.631109386153869
+            ]
+          }
+        }
+      },
+      "joints": [
+        {
+          "type": "mastTilt",
+          "nodeName": "MainMast",
+          "sourcePath": "Forklift_05_Game/body_main/MainMast",
+          "localAxis": [
+            1,
+            0,
+            0
+          ],
+          "motion": "rotation",
+          "bindPosition": [
+            0.0,
+            -0.9648579359054565,
+            1.2101869583129883
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "limits": "Use recovered ForkliftController settings from challenge data; no invented physical limit"
+        },
+        {
+          "type": "mastExtension",
+          "nodeName": "SecondaryMast",
+          "sourcePath": "Forklift_05_Game/body_main/MainMast/SecondaryMast",
+          "localAxis": [
+            0,
+            1,
+            0
+          ],
+          "motion": "translation",
+          "bindPosition": [
+            0.0,
+            1.1684050559997559,
+            0.1199677586555481
+          ],
+          "bindQuaternion": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "limits": "Use recovered ForkliftController settings from challenge data; no invented physical limit"
+        },
+        {
+          "type": "forkLift",
+          "nodeName": "ForkCyllinders",
+          "sourcePath": "Forklift_05_Game/body_main/MainMast/SecondaryMast/ForkCyllinders",
+          "localAxis": [
+            0,
+            1,
+            0
+          ],
+          "motion": "translation",
+          "bindPosition": [
+            0.0,
+            -1.0570000410079956,
+            0.01306837797164917
+          ],
+          "bindQuaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "limits": "Use recovered ForkliftController settings from challenge data; no invented physical limit"
+        }
+      ],
+      "forward": [
+        0,
+        0,
+        1
+      ],
+      "units": "Unity source units; no normalization or rescaling",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    }
+  },
+  "scenes": {
+    "Warehouse_1": {
+      "file": "Warehouse_1.glb",
+      "bytes": 43059756,
+      "sha256": "0424f9bc9c178c2c38ab873f0e31dc1ca71422bd0aa23541cef98c86c0276ac9",
+      "triangles": 504036,
+      "materials": 48,
+      "meshes": 48,
+      "nodes": 54,
+      "sourceFile": "level1",
+      "worldBounds": {
+        "min": [
+          -54.17033386230469,
+          -0.010080456733703613,
+          -30.570331573486328
+        ],
+        "max": [
+          31.9703311920166,
+          10.04428768157959,
+          55.57033157348633
+        ],
+        "size": [
+          86.14066505432129,
+          10.054368138313293,
+          86.14066314697266
+        ],
+        "center": [
+          -11.100001335144043,
+          5.017103612422943,
+          12.5
+        ]
+      },
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ],
+      "normalization": "none",
+      "units": "Unity source units",
+      "sourceSubmeshes": 1567,
+      "categories": {
+        "props": 151,
+        "structures": 352,
+        "ground": 7,
+        "fences": 36,
+        "static-cargo": 1021
+      },
+      "batchExtraction": {
+        "staticBatchRenderers": 1429
+      },
+      "excludedRenderers": {
+        "inactive": 57,
+        "door panel omitted for gameplay": 8
+      },
+      "collisionFile": "Warehouse_1-colliders.json",
+      "collisionCount": 986,
+      "sourceTextures": {
+        "sharedassets1.assets:122": {
+          "name": "stick_DefaultMaterial_AlbedoTransparency",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:143": {
+          "name": "windows_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:243": {
+          "name": "windows_glass_Albedo",
+          "size": [
+            512,
+            512
+          ]
+        },
+        "sharedassets1.assets:217": {
+          "name": "truck_color_01",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:121": {
+          "name": "wheels",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:179": {
+          "name": "trailer_base_construction",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:183": {
+          "name": "trailer_color_01",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:181": {
+          "name": "fire_extinguisher_a_01_diff",
+          "size": [
+            512,
+            512
+          ]
+        },
+        "sharedassets1.assets:133": {
+          "name": "truss_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:86": {
+          "name": "decal_wall_stencil_6",
+          "size": [
+            128,
+            256
+          ]
+        },
+        "sharedassets1.assets:233": {
+          "name": "decal_wall_stencil_1",
+          "size": [
+            128,
+            256
+          ]
+        },
+        "sharedassets1.assets:80": {
+          "name": "decal_wall_stencil_2",
+          "size": [
+            128,
+            256
+          ]
+        },
+        "sharedassets1.assets:201": {
+          "name": "decal_wall_stencil_5",
+          "size": [
+            128,
+            256
+          ]
+        },
+        "sharedassets1.assets:95": {
+          "name": "concrete_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:124": {
+          "name": "walls_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:138": {
+          "name": "roof_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:162": {
+          "name": "decal_wall_stencil_3",
+          "size": [
+            128,
+            256
+          ]
+        },
+        "sharedassets1.assets:170": {
+          "name": "concreteBase_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:149": {
+          "name": "walls_Albedo_PSD",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:137": {
+          "name": "outsideDetals_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:215": {
+          "name": "decal_wall_stencil_4",
+          "size": [
+            128,
+            256
+          ]
+        },
+        "sharedassets1.assets:205": {
+          "name": "decal_wall_stencil_0",
+          "size": [
+            128,
+            256
+          ]
+        },
+        "sharedassets1.assets:146": {
+          "name": "metal_fence-1",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:161": {
+          "name": "barrel_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:299": {
+          "name": "box_Albedo",
+          "size": [
+            512,
+            512
+          ]
+        },
+        "sharedassets0.assets:387": {
+          "name": "pallet_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:194": {
+          "name": "boxBig_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:381": {
+          "name": "barrelPolymer_Albedo_PSD",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:307": {
+          "name": "woodBox_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:327": {
+          "name": "palletBig_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:242": {
+          "name": "woodBoxBig_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:222": {
+          "name": "rack_Albedo_PSD",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "notes": [
+        "Source-world geometry; Unity static combined meshes sliced per renderer firstSubMesh/subMeshCount and compacted before material grouping",
+        "Base color and original base textures recovered; original Unity shaders, baked/dynamic lighting, reflection probes and lightmaps are not reproduced",
+        "Static scene decoration/cargo retained; dynamic challenge cargo and task markers are supplied separately",
+        "Door panels excluded so open-door challenge routes remain passable; roof meshes are in a named roofs group for camera visibility"
+      ]
+    },
+    "Factory_1": {
+      "file": "Factory_1.glb",
+      "bytes": 63428388,
+      "sha256": "2542ffc14e0a0d49d656966f66fb14b5a04cbedc50751fefe6eb857d9edb1e78",
+      "triangles": 811947,
+      "materials": 54,
+      "meshes": 55,
+      "nodes": 62,
+      "sourceFile": "level2",
+      "worldBounds": {
+        "min": [
+          -58.92033386230469,
+          -0.010080456733703613,
+          -30.570331573486328
+        ],
+        "max": [
+          27.2203311920166,
+          10.04428768157959,
+          55.57033157348633
+        ],
+        "size": [
+          86.14066505432129,
+          10.054368138313293,
+          86.14066314697266
+        ],
+        "center": [
+          -15.850001335144043,
+          5.017103612422943,
+          12.5
+        ]
+      },
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ],
+      "normalization": "none",
+      "units": "Unity source units",
+      "sourceSubmeshes": 1771,
+      "categories": {
+        "structures": 651,
+        "props": 124,
+        "ground": 30,
+        "fences": 48,
+        "static-cargo": 904,
+        "roofs": 14
+      },
+      "batchExtraction": {
+        "staticBatchRenderers": 1632
+      },
+      "excludedRenderers": {
+        "inactive": 68,
+        "door panel omitted for gameplay": 8
+      },
+      "collisionFile": "Factory_1-colliders.json",
+      "collisionCount": 975,
+      "sourceTextures": {
+        "sharedassets1.assets:143": {
+          "name": "windows_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:243": {
+          "name": "windows_glass_Albedo",
+          "size": [
+            512,
+            512
+          ]
+        },
+        "sharedassets1.assets:217": {
+          "name": "truck_color_01",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:121": {
+          "name": "wheels",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:179": {
+          "name": "trailer_base_construction",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:183": {
+          "name": "trailer_color_01",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:133": {
+          "name": "truss_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:95": {
+          "name": "concrete_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:124": {
+          "name": "walls_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:138": {
+          "name": "roof_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:170": {
+          "name": "concreteBase_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:149": {
+          "name": "walls_Albedo_PSD",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:137": {
+          "name": "outsideDetals_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:146": {
+          "name": "metal_fence-1",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:161": {
+          "name": "barrel_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:299": {
+          "name": "box_Albedo",
+          "size": [
+            512,
+            512
+          ]
+        },
+        "sharedassets0.assets:387": {
+          "name": "pallet_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:194": {
+          "name": "boxBig_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:381": {
+          "name": "barrelPolymer_Albedo_PSD",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:307": {
+          "name": "woodBox_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:327": {
+          "name": "palletBig_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:242": {
+          "name": "woodBoxBig_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:222": {
+          "name": "rack_Albedo_PSD",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:206": {
+          "name": "windows_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:282": {
+          "name": "glass_Albedo",
+          "size": [
+            512,
+            512
+          ]
+        },
+        "sharedassets0.assets:210": {
+          "name": "walls_Albedo_PSD",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets2.assets:56": {
+          "name": "trailer_color_02",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets2.assets:34": {
+          "name": "truck_color_02",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:219": {
+          "name": "roof_Albedo_PSD",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:193": {
+          "name": "truss_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:317": {
+          "name": "concreteBase_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets2.assets:53": {
+          "name": "Conveyor_Belt_01_Top_C",
+          "size": [
+            512,
+            1024
+          ]
+        },
+        "sharedassets2.assets:41": {
+          "name": "Conveyor_Belt_01_Roller_C",
+          "size": [
+            512,
+            256
+          ]
+        },
+        "sharedassets2.assets:43": {
+          "name": "Conveyor_Belt_01_C",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets2.assets:44": {
+          "name": "Stack_Box_01_C",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets2.assets:61": {
+          "name": "Machine_01_C",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:77": {
+          "name": "stairs_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:118": {
+          "name": "ramp_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "notes": [
+        "Source-world geometry; Unity static combined meshes sliced per renderer firstSubMesh/subMeshCount and compacted before material grouping",
+        "Base color and original base textures recovered; original Unity shaders, baked/dynamic lighting, reflection probes and lightmaps are not reproduced",
+        "Static scene decoration/cargo retained; dynamic challenge cargo and task markers are supplied separately",
+        "Door panels excluded so open-door challenge routes remain passable; roof meshes are in a named roofs group for camera visibility"
+      ]
+    },
+    "Ship_Port_1": {
+      "file": "Ship_Port_1.glb",
+      "bytes": 57703324,
+      "sha256": "7d39c3507293d041d40e435fad626640cd2aa1299584954cfcaaa182a8c9013b",
+      "triangles": 494543,
+      "materials": 51,
+      "meshes": 51,
+      "nodes": 59,
+      "sourceFile": "level3",
+      "worldBounds": {
+        "min": [
+          -500.0,
+          -5.035390377044678,
+          -500.0
+        ],
+        "max": [
+          500.0,
+          31.256404876708984,
+          500.0
+        ],
+        "size": [
+          1000.0,
+          36.29179525375366,
+          1000.0
+        ],
+        "center": [
+          0.0,
+          13.110507249832153,
+          0.0
+        ]
+      },
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ],
+      "normalization": "none",
+      "units": "Unity source units",
+      "sourceSubmeshes": 2923,
+      "categories": {
+        "structures": 924,
+        "static-cargo": 1862,
+        "ground": 33,
+        "water": 1,
+        "props": 16,
+        "roofs": 36,
+        "fences": 51
+      },
+      "batchExtraction": {
+        "staticBatchRenderers": 2778,
+        "ordinaryRenderers": 1
+      },
+      "excludedRenderers": {
+        "inactive": 55,
+        "door panel omitted for gameplay": 4
+      },
+      "collisionFile": "Ship_Port_1-colliders.json",
+      "collisionCount": 2289,
+      "sourceTextures": {
+        "sharedassets1.assets:143": {
+          "name": "windows_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:243": {
+          "name": "windows_glass_Albedo",
+          "size": [
+            512,
+            512
+          ]
+        },
+        "sharedassets1.assets:121": {
+          "name": "wheels",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:179": {
+          "name": "trailer_base_construction",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:183": {
+          "name": "trailer_color_01",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:133": {
+          "name": "truss_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:95": {
+          "name": "concrete_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:124": {
+          "name": "walls_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:138": {
+          "name": "roof_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:170": {
+          "name": "concreteBase_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:149": {
+          "name": "walls_Albedo_PSD",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:137": {
+          "name": "outsideDetals_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:146": {
+          "name": "metal_fence-1",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:161": {
+          "name": "barrel_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:299": {
+          "name": "box_Albedo",
+          "size": [
+            512,
+            512
+          ]
+        },
+        "sharedassets0.assets:387": {
+          "name": "pallet_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:194": {
+          "name": "boxBig_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:381": {
+          "name": "barrelPolymer_Albedo_PSD",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:307": {
+          "name": "woodBox_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:327": {
+          "name": "palletBig_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:242": {
+          "name": "woodBoxBig_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:222": {
+          "name": "rack_Albedo_PSD",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:206": {
+          "name": "windows_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:282": {
+          "name": "glass_Albedo",
+          "size": [
+            512,
+            512
+          ]
+        },
+        "sharedassets0.assets:210": {
+          "name": "walls_Albedo_PSD",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:219": {
+          "name": "roof_Albedo_PSD",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:193": {
+          "name": "truss_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:317": {
+          "name": "concreteBase_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:77": {
+          "name": "stairs_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets1.assets:118": {
+          "name": "ramp_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:201": {
+          "name": "containerBig_part1_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:427": {
+          "name": "containerBig_part2_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:293": {
+          "name": "container_part1_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets0.assets:411": {
+          "name": "container_part2_Albedo",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets3.assets:25": {
+          "name": "metalplatten_0006a",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets3.assets:11": {
+          "name": "metalplatten_0010",
+          "size": [
+            1024,
+            512
+          ]
+        },
+        "sharedassets3.assets:24": {
+          "name": "metal_0012b",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets3.assets:27": {
+          "name": "metal_0013e",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets3.assets:29": {
+          "name": "metal_0046a",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets3.assets:12": {
+          "name": "metalplatten_0012b",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets3.assets:15": {
+          "name": "metal_0013l",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        "sharedassets3.assets:16": {
+          "name": "fensterscheiben_0004",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      },
+      "notes": [
+        "Source-world geometry; Unity static combined meshes sliced per renderer firstSubMesh/subMeshCount and compacted before material grouping",
+        "Base color and original base textures recovered; original Unity shaders, baked/dynamic lighting, reflection probes and lightmaps are not reproduced",
+        "Static scene decoration/cargo retained; dynamic challenge cargo and task markers are supplied separately",
+        "Door panels excluded so open-door challenge routes remain passable; roof meshes are in a named roofs group for camera visibility"
+      ],
+      "sourceSceneName": "Ship Port_1"
+    }
+  },
+  "audio": {
+    "StartEngine_01": {
+      "file": "StartEngine_01.wav",
+      "bytes": 64600,
+      "source": "sharedassets0.assets:615",
+      "channels": 1,
+      "frequency": 44100,
+      "seconds": 0.7319274544715881
+    },
+    "CarHorn_01": {
+      "file": "CarHorn_01.wav",
+      "bytes": 29866,
+      "source": "sharedassets0.assets:618",
+      "channels": 1,
+      "frequency": 48000,
+      "seconds": 0.31064581871032715
+    },
+    "EngineLoop_01": {
+      "file": "EngineLoop_01.wav",
+      "bytes": 98900,
+      "source": "sharedassets0.assets:619",
+      "channels": 1,
+      "frequency": 44100,
+      "seconds": 1.1208163499832153
+    },
+    "ForksStartMoving_01": {
+      "file": "ForksStartMoving_01.wav",
+      "bytes": 37228,
+      "source": "sharedassets0.assets:623",
+      "channels": 2,
+      "frequency": 24000,
+      "seconds": 0.38733333349227905
+    },
+    "BackUpBeeper_01": {
+      "file": "BackUpBeeper_01.wav",
+      "bytes": 139972,
+      "source": "sharedassets0.assets:624",
+      "channels": 2,
+      "frequency": 44100,
+      "seconds": 0.7932426333427429
+    },
+    "ForksStopMoving_01": {
+      "file": "ForksStopMoving_01.wav",
+      "bytes": 40296,
+      "source": "sharedassets0.assets:626",
+      "channels": 2,
+      "frequency": 24000,
+      "seconds": 0.4192916750907898
+    },
+    "ForksMovingLoop_01": {
+      "file": "ForksMovingLoop_01.wav",
+      "bytes": 563196,
+      "source": "sharedassets0.assets:633",
+      "channels": 2,
+      "frequency": 24000,
+      "seconds": 5.866166591644287
+    },
+    "Car Hit": {
+      "file": "Car_Hit.wav",
+      "bytes": 212012,
+      "source": "sharedassets0.assets:637",
+      "channels": 2,
+      "frequency": 44100,
+      "seconds": 1.2016326189041138
+    }
+  },
+  "limitations": [
+    "Geometry and base materials restored from static serialized data. Original Unity runtime, physics, shaders and lighting are not executed or reproduced.",
+    "Source asset dimensions and collider shapes are game settings, not industrial measurements or safety validation."
+  ],
+  "errors": [],
+  "cargo": {
+    "Pallet_1": {
+      "file": "Pallet_1.glb",
+      "bytes": 1581928,
+      "sha256": "d96268de12afa172e6df67187713d3396a65260604e7b62cfb800f2b33a69843",
+      "triangles": 740,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 28,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 9158,
+        "name": "Pallet_1",
+        "originalRootTransform": {
+          "position": [
+            -13.400686264038086,
+            1.2890000343322754,
+            1.9950000047683716
+          ],
+          "quaternion": [
+            -0.0,
+            0.7071057558059692,
+            -0.0,
+            0.7071078419685364
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.40304189920425415,
+          -1.8476652172741228e-08,
+          -0.6011658853608765
+        ],
+        "max": [
+          0.4018929898738861,
+          0.95768381174795,
+          0.6010368529321661
+        ],
+        "size": [
+          0.8049348890781403,
+          0.9576838302246022,
+          1.2022027382930425
+        ],
+        "center": [
+          -0.000574454665184021,
+          0.4788418966356489,
+          -6.45162143551592e-05
+        ]
+      },
+      "bottomCenter": [
+        -0.000574454665184021,
+        -1.8476652172741228e-08,
+        -6.45162143551592e-05
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Pallet_2": {
+      "file": "Pallet_2.glb",
+      "bytes": 1329120,
+      "sha256": "e26a8d5508df269cadd634c1a004fb7704f58f9bab53fb5115f4ad2df248c5aa",
+      "triangles": 272,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 34,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 4652,
+        "name": "Pallet_2",
+        "originalRootTransform": {
+          "position": [
+            -9.59844970703125,
+            1.2890000343322754,
+            2.533541202545166
+          ],
+          "quaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.40304189920425415,
+          -1.8476652172741228e-08,
+          -0.6011658853608765
+        ],
+        "max": [
+          0.4018929898738861,
+          0.8970000276831998,
+          0.6010368529321661
+        ],
+        "size": [
+          0.8049348890781403,
+          0.897000046159852,
+          1.2022027382930425
+        ],
+        "center": [
+          -0.000574454665184021,
+          0.44850000460327377,
+          -6.45162143551592e-05
+        ]
+      },
+      "bottomCenter": [
+        -0.000574454665184021,
+        -1.8476652172741228e-08,
+        -6.45162143551592e-05
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Pallet_3": {
+      "file": "Pallet_3.glb",
+      "bytes": 1328940,
+      "sha256": "5d3b9b9ddfe4e58602de47a785fa94ff46021a7c5ca862a8f25e723c4ee7d1e7",
+      "triangles": 272,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 33,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 28344,
+        "name": "Pallet_3",
+        "originalRootTransform": {
+          "position": [
+            -11.832603454589844,
+            1.289000153541565,
+            2.5001659393310547
+          ],
+          "quaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.40304189920425415,
+          -1.8476652172741228e-08,
+          -0.6011658853608765
+        ],
+        "max": [
+          0.4138145614807971,
+          0.9041702350470744,
+          0.6010368529321661
+        ],
+        "size": [
+          0.8168564606850512,
+          0.9041702535237266,
+          1.2022027382930425
+        ],
+        "center": [
+          0.005386331138271472,
+          0.4520851082852111,
+          -6.45162143551592e-05
+        ]
+      },
+      "bottomCenter": [
+        0.005386331138271472,
+        -1.8476652172741228e-08,
+        -6.45162143551592e-05
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Pallet_4": {
+      "file": "Pallet_4.glb",
+      "bytes": 1899520,
+      "sha256": "cf54fb105d93797e17759e0a1f92d37740785b6e16497bf4599e288ccce173f3",
+      "triangles": 272,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 29,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 8308,
+        "name": "Pallet_4",
+        "originalRootTransform": {
+          "position": [
+            -7.0914626121521,
+            1.2890000343322754,
+            2.5260207653045654
+          ],
+          "quaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.40304189920425415,
+          -1.8476652172741228e-08,
+          -0.6011658853608765
+        ],
+        "max": [
+          0.4018929898738861,
+          0.8449999992057361,
+          0.6010368529321661
+        ],
+        "size": [
+          0.8049348890781403,
+          0.8450000176823883,
+          1.2022027382930425
+        ],
+        "center": [
+          -0.000574454665184021,
+          0.42249999036454194,
+          -6.45162143551592e-05
+        ]
+      },
+      "bottomCenter": [
+        -0.000574454665184021,
+        -1.8476652172741228e-08,
+        -6.45162143551592e-05
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Pallet_5": {
+      "file": "Pallet_5.glb",
+      "bytes": 1899528,
+      "sha256": "979a3f6d7f72ac5d011036d8e3e11177993b55fdb8e42cb6c9c6fced065f6b02",
+      "triangles": 272,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 29,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 18701,
+        "name": "Pallet_5",
+        "originalRootTransform": {
+          "position": [
+            10.276265144348145,
+            1.3019249439239502,
+            21.598724365234375
+          ],
+          "quaternion": [
+            -0.0,
+            -0.976618230342865,
+            -0.0,
+            0.21498121321201324
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.40304189920425415,
+          -1.8476652172741228e-08,
+          -0.6011658853608765
+        ],
+        "max": [
+          0.4018929898738861,
+          0.8449999992057355,
+          0.6010368529321661
+        ],
+        "size": [
+          0.8049348890781403,
+          0.8450000176823877,
+          1.2022027382930425
+        ],
+        "center": [
+          -0.000574454665184021,
+          0.42249999036454167,
+          -6.45162143551592e-05
+        ]
+      },
+      "bottomCenter": [
+        -0.000574454665184021,
+        -1.8476652172741228e-08,
+        -6.45162143551592e-05
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Pallet_6": {
+      "file": "Pallet_6.glb",
+      "bytes": 2334640,
+      "sha256": "b076e3adbdbfc7d6cc07547ca60e43cd0489dd0d4404c75e65c6f9f05f176d69",
+      "triangles": 398,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 28,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 22890,
+        "name": "Pallet_6",
+        "originalRootTransform": {
+          "position": [
+            -3.931999921798706,
+            4.001999855041504,
+            25.685583114624023
+          ],
+          "quaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.40304189920425415,
+          -1.8476652172741228e-08,
+          -0.6011658853608765
+        ],
+        "max": [
+          0.4018929898738861,
+          0.7550001508594526,
+          0.6010368529321661
+        ],
+        "size": [
+          0.8049348890781403,
+          0.7550001693361048,
+          1.2022027382930425
+        ],
+        "center": [
+          -0.000574454665184021,
+          0.3775000661914002,
+          -6.45162143551592e-05
+        ]
+      },
+      "bottomCenter": [
+        -0.000574454665184021,
+        -1.8476652172741228e-08,
+        -6.45162143551592e-05
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Pallet_7": {
+      "file": "Pallet_7.glb",
+      "bytes": 1914032,
+      "sha256": "65b17972c36662a081db83f98342befdab6720b8a0f4d442db4a1d5dd0334d78",
+      "triangles": 372,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 27,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 23484,
+        "name": "Pallet_7 (1)",
+        "originalRootTransform": {
+          "position": [
+            -7.2789998054504395,
+            1.2889999151229858,
+            2.4790000915527344
+          ],
+          "quaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.40304189920425415,
+          -1.8476652172741228e-08,
+          -0.6068442538484317
+        ],
+        "max": [
+          0.4018929898738861,
+          0.905000002159131,
+          0.6028394765468572
+        ],
+        "size": [
+          0.8049348890781403,
+          0.9050000206357832,
+          1.2096837303952888
+        ],
+        "center": [
+          -0.000574454665184021,
+          0.4524999918412394,
+          -0.0020023886507872235
+        ]
+      },
+      "bottomCenter": [
+        -0.000574454665184021,
+        -1.8476652172741228e-08,
+        -0.0020023886507872235
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Pallet_8": {
+      "file": "Pallet_8.glb",
+      "bytes": 1611412,
+      "sha256": "2569c6af05ddf61a7a061f6fc318caea8a5a2b2f349d033be857156551b2cb55",
+      "triangles": 868,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 28,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 2028,
+        "name": "Pallet_8",
+        "originalRootTransform": {
+          "position": [
+            26.777000427246094,
+            1.2890002727508545,
+            2.940999984741211
+          ],
+          "quaternion": [
+            -0.0,
+            0.7071057558059692,
+            -0.0,
+            0.7071079015731812
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.40304189920425415,
+          -1.8476652172741228e-08,
+          -0.6011658853608765
+        ],
+        "max": [
+          0.4018929898738861,
+          0.9799999798544364,
+          0.6010368529321661
+        ],
+        "size": [
+          0.8049348890781403,
+          0.9799999983310886,
+          1.2022027382930425
+        ],
+        "center": [
+          -0.000574454665184021,
+          0.4899999806888921,
+          -6.45162143551592e-05
+        ]
+      },
+      "bottomCenter": [
+        -0.000574454665184021,
+        -1.8476652172741228e-08,
+        -6.45162143551592e-05
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Pallet_Big_1": {
+      "file": "Pallet_Big_1.glb",
+      "bytes": 1740480,
+      "sha256": "55f21a31acc40750f1f7eee345aff7cc352e9a614bcd9b88bcbc1209f2b83452",
+      "triangles": 892,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 30,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 15960,
+        "name": "Pallet_Big_1 (1)",
+        "originalRootTransform": {
+          "position": [
+            29.15470314025879,
+            1.2889999151229858,
+            17.423601150512695
+          ],
+          "quaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.601031482219696,
+          -2.6226831445541097e-08,
+          -0.6014306545257563
+        ],
+        "max": [
+          0.6008130311965942,
+          0.9809999836330061,
+          0.6000000888230091
+        ],
+        "size": [
+          1.2018445134162903,
+          0.9810000098598376,
+          1.2014307433487654
+        ],
+        "center": [
+          -0.00010922551155090332,
+          0.4904999787030873,
+          -0.0007152828513735665
+        ]
+      },
+      "bottomCenter": [
+        -0.00010922551155090332,
+        -2.6226831445541097e-08,
+        -0.0007152828513735665
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Pallet_Big_2": {
+      "file": "Pallet_Big_2.glb",
+      "bytes": 1710860,
+      "sha256": "5f9815b557085421c3a4cdc09e1b9f1e7b216031116893d0d04d64214d3fdacf",
+      "triangles": 764,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 30,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 14150,
+        "name": "Pallet_Big_2",
+        "originalRootTransform": {
+          "position": [
+            18.944000244140625,
+            1.3019248247146606,
+            23.388999938964844
+          ],
+          "quaternion": [
+            -0.0,
+            0.22390159964561462,
+            -0.0,
+            0.974611759185791
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.601031482219696,
+          -2.6226831445541097e-08,
+          -0.6014306545257563
+        ],
+        "max": [
+          0.6008130311965942,
+          0.954683811721869,
+          0.6000000888230091
+        ],
+        "size": [
+          1.2018445134162903,
+          0.9546838379487005,
+          1.2014307433487654
+        ],
+        "center": [
+          -0.00010922551155090332,
+          0.47734189274751876,
+          -0.0007152828513735665
+        ]
+      },
+      "bottomCenter": [
+        -0.00010922551155090332,
+        -2.6226831445541097e-08,
+        -0.0007152828513735665
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Pallet_Big_3": {
+      "file": "Pallet_Big_3.glb",
+      "bytes": 1458608,
+      "sha256": "64268e17f8e4ee4878060a9e2f05331fcfd2de0c10f7139611046963f342b5e3",
+      "triangles": 296,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 38,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 25785,
+        "name": "Pallet_Big_3",
+        "originalRootTransform": {
+          "position": [
+            -10.80025577545166,
+            1.2889997959136963,
+            2.5157175064086914
+          ],
+          "quaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.601031482219696,
+          -2.6226831445541097e-08,
+          -0.6022024013703275
+        ],
+        "max": [
+          0.6008130311965942,
+          0.8970000276831999,
+          0.6000000888230091
+        ],
+        "size": [
+          1.2018445134162903,
+          0.8970000539100313,
+          1.2022024901933368
+        ],
+        "center": [
+          -0.00010922551155090332,
+          0.4485000007281842,
+          -0.0011011562736591984
+        ]
+      },
+      "bottomCenter": [
+        -0.00010922551155090332,
+        -2.6226831445541097e-08,
+        -0.0011011562736591984
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Pallet_Big_4": {
+      "file": "Pallet_Big_4.glb",
+      "bytes": 1457716,
+      "sha256": "953223c4b25058dcfa0203139577ed6bfd71421899b10afb1a4a374a2338f399",
+      "triangles": 296,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 35,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 5595,
+        "name": "Pallet_Big_4",
+        "originalRootTransform": {
+          "position": [
+            19.29696273803711,
+            1.301924705505371,
+            21.832582473754883
+          ],
+          "quaternion": [
+            -0.0,
+            0.7071057558059692,
+            -0.0,
+            0.7071079015731812
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.601031482219696,
+          -2.6226831445541097e-08,
+          -0.6022024013703275
+        ],
+        "max": [
+          0.6008130311965942,
+          0.8970000273314944,
+          0.6000000888230091
+        ],
+        "size": [
+          1.2018445134162903,
+          0.8970000535583259,
+          1.2022024901933368
+        ],
+        "center": [
+          -0.00010922551155090332,
+          0.44850000055233147,
+          -0.0011011562736591984
+        ]
+      },
+      "bottomCenter": [
+        -0.00010922551155090332,
+        -2.6226831445541097e-08,
+        -0.0011011562736591984
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Pallet_Big_5": {
+      "file": "Pallet_Big_5.glb",
+      "bytes": 2028112,
+      "sha256": "26dcd49129783cdecf2ac68fca9491a1cddffda2216a254ee840abb690666952",
+      "triangles": 296,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 30,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 2214,
+        "name": "Pallet_Big_5",
+        "originalRootTransform": {
+          "position": [
+            16.03011703491211,
+            1.3019249439239502,
+            -2.7661941051483154
+          ],
+          "quaternion": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.601031482219696,
+          -2.6226831445541097e-08,
+          -0.6014306545257563
+        ],
+        "max": [
+          0.6008130311965942,
+          0.8449999843045787,
+          0.6000000888230091
+        ],
+        "size": [
+          1.2018445134162903,
+          0.8450000105314102,
+          1.2014307433487654
+        ],
+        "center": [
+          -0.00010922551155090332,
+          0.4224999790388736,
+          -0.0007152828513735665
+        ]
+      },
+      "bottomCenter": [
+        -0.00010922551155090332,
+        -2.6226831445541097e-08,
+        -0.0007152828513735665
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Pallet_Big_6": {
+      "file": "Pallet_Big_6.glb",
+      "bytes": 2028132,
+      "sha256": "037f4c205ae834bda9cb1e4b08af481f19daa6ff78520cd167a89350cb65bbc9",
+      "triangles": 296,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 30,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 10244,
+        "name": "Pallet_Big_6",
+        "originalRootTransform": {
+          "position": [
+            8.828329086303711,
+            1.301924705505371,
+            20.87200164794922
+          ],
+          "quaternion": [
+            -0.0,
+            -0.9386508464813232,
+            -0.0,
+            0.3448689877986908
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.601031482219696,
+          -2.6226831445541097e-08,
+          -0.6014306545257563
+        ],
+        "max": [
+          0.6008130311965942,
+          0.8449999843045797,
+          0.6000000888230091
+        ],
+        "size": [
+          1.2018445134162903,
+          0.8450000105314112,
+          1.2014307433487654
+        ],
+        "center": [
+          -0.00010922551155090332,
+          0.4224999790388741,
+          -0.0007152828513735665
+        ]
+      },
+      "bottomCenter": [
+        -0.00010922551155090332,
+        -2.6226831445541097e-08,
+        -0.0007152828513735665
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    },
+    "Pallet_Big_7": {
+      "file": "Pallet_Big_7.glb",
+      "bytes": 1745132,
+      "sha256": "6f6c28329dfba18bfa88d07de9327a4bd4ad4b62f953882c342a1cc7bcc608f5",
+      "triangles": 892,
+      "materials": 2,
+      "meshes": 2,
+      "nodes": 48,
+      "source": {
+        "file": "sharedassets0.assets",
+        "gameObjectPathID": 27163,
+        "name": "Pallet_Big_7",
+        "originalRootTransform": {
+          "position": [
+            21.297000885009766,
+            1.301924705505371,
+            20.864999771118164
+          ],
+          "quaternion": [
+            -0.0,
+            -0.6087605357170105,
+            -0.0,
+            0.7933540940284729
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "bindBounds": {
+        "min": [
+          -0.6038131191991973,
+          -2.6226831445541097e-08,
+          -0.6014306545257563
+        ],
+        "max": [
+          0.6008130311965942,
+          1.0070973255351652,
+          0.6000000888230091
+        ],
+        "size": [
+          1.2046261503957916,
+          1.0070973517619966,
+          1.2014307433487654
+        ],
+        "center": [
+          -0.0015000440013015481,
+          0.5035486496541669,
+          -0.0007152828513735665
+        ]
+      },
+      "bottomCenter": [
+        -0.0015000440013015481,
+        -2.6226831445541097e-08,
+        -0.0007152828513735665
+      ],
+      "anchor": "Original prefab root with position zero and rotation identity. Internal transforms and source scale retained. Subtract bottomCenter when placing at a bottom-center cargo coordinate.",
+      "rootReflection": [
+        -1,
+        1,
+        1
+      ]
+    }
+  },
+  "audioErrors": [],
+  "sceneAliases": {
+    "Ship Port_1": "Ship_Port_1"
+  },
+  "physicsIntegration": {
+    "staticGeometry": "Map mesh vertex buffers contain complete original visible geometry, including ground/racks/truck floors. Use world matrix when creating static mesh collision.",
+    "excludedCategories": [
+      "water"
+    ],
+    "negativeDeterminant": "All GLB roots contain X reflection. If a physics library receives world-transformed vertices, reverse indices 1 and 2 of each triangle whenever mesh.matrixWorld.determinant()<0, so source-facing triangle orientation is preserved.",
+    "sourceBoxColliders": "Supplemental conservative AABBs only. Do not treat map worldBounds or a complete building bounding box as solid; original local size and sourceToWorldMatrix allow OBB recovery.",
+    "roofs": "Separate source roof renderers are grouped under roofs. Warehouse_1 building exterior uses combined shell renderer, so some roofs remain in structures rather than a separately hideable roof group."
+  },
+  "validation": {
+    "structuralGLBCount": 22,
+    "wavCount": 8,
+    "report": "work/challenge-assets/structural-check.json",
+    "browserReport": "work/challenge-assets/visual-check.json"
+  }
+}

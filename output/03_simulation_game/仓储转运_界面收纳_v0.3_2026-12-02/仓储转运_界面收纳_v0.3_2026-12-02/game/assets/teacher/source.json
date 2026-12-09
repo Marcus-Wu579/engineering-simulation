@@ -1,0 +1,162 @@
+{
+  "sourceArchive": "Forklift Simulator 2023.zip",
+  "sourceArchiveSha256": "ae34be80ec7372831e1c043294ada2d01f81192cf1378d29763dc7feeaded999",
+  "authorization": "用户说明：作者是团队指导老师之一，允许团队复用素材与代码。",
+  "conversion": "UnityPy 1.25.4 static mesh/material hierarchy extraction; Three.js 0.187.0 GLTFExporter binary export. Geometry and albedo recovery, not CAD or original Unity project.",
+  "assets": [
+    {
+      "file": "barrel.glb",
+      "bytes": 748088,
+      "sha256": "4f675642c8a489c7e4861963b9465f74acc5f697770047edd7149ea11785e871",
+      "source": {
+        "file": "sharedassets0.assets",
+        "pathID": 491
+      },
+      "materialsRecovered": 1,
+      "activeInStackingPage": false
+    },
+    {
+      "file": "barrelPolymer.glb",
+      "bytes": 714504,
+      "sha256": "b218ee6ff702f554b323cf0b9a1bbd3119d67cde1c32c9df0ef800e06d6575b5",
+      "source": {
+        "file": "sharedassets0.assets",
+        "pathID": 475
+      },
+      "materialsRecovered": 1,
+      "activeInStackingPage": false
+    },
+    {
+      "file": "box.glb",
+      "bytes": 307212,
+      "sha256": "62e7df68eced41b9e6d71fa458349c2272168297cbfa4c62fd9ca99df23c026a",
+      "source": {
+        "file": "sharedassets0.assets",
+        "pathID": 490
+      },
+      "materialsRecovered": 1,
+      "activeInStackingPage": true
+    },
+    {
+      "file": "boxBig.glb",
+      "bytes": 1128404,
+      "sha256": "27393fc6833d4469c2137e2784a83269f15eba36394029345822521ee97b3d97",
+      "source": {
+        "file": "sharedassets0.assets",
+        "pathID": 485
+      },
+      "materialsRecovered": 1,
+      "activeInStackingPage": false
+    },
+    {
+      "file": "concrete.glb",
+      "bytes": 1503568,
+      "sha256": "aa113bce99ea3046574603d013739dbbfeaa7b008471b50edbecfd96dd8f1b70",
+      "source": {
+        "file": "sharedassets1.assets",
+        "pathID": 251
+      },
+      "materialsRecovered": 1,
+      "activeInStackingPage": true
+    },
+    {
+      "file": "forklift.glb",
+      "bytes": 1673368,
+      "sha256": "8ccec001717bb518aaca73223429be81d966ff422480d4b07b47aaf2603ed9c7",
+      "source": {
+        "file": "sharedassets0.assets",
+        "pathID": 2090
+      },
+      "materialsRecovered": "forklift hierarchy materials",
+      "activeInStackingPage": true
+    },
+    {
+      "file": "pallet.glb",
+      "bytes": 1419896,
+      "sha256": "ced33306f777de6bc8b3d3cdbe2d6c817117dd73451657c645626bc9a2a4c8a0",
+      "source": {
+        "file": "sharedassets0.assets",
+        "pathID": 471
+      },
+      "materialsRecovered": 1,
+      "activeInStackingPage": true
+    },
+    {
+      "file": "roof.glb",
+      "bytes": 387404,
+      "sha256": "1afe2a4795fe85cf2e6db142aa48ae5060189f835ba7214259291d7d9754f2c3",
+      "source": {
+        "file": "sharedassets0.assets",
+        "pathID": 513
+      },
+      "materialsRecovered": 1,
+      "activeInStackingPage": false
+    },
+    {
+      "file": "truss.glb",
+      "bytes": 251292,
+      "sha256": "4e5d018a1670b3ddbcfc4ccfd9efeb3b3027a7e958a26f0c5fc91416cee4a65b",
+      "source": {
+        "file": "sharedassets1.assets",
+        "pathID": 258
+      },
+      "materialsRecovered": 0,
+      "activeInStackingPage": false
+    },
+    {
+      "file": "wallSide_windows.glb",
+      "bytes": 649320,
+      "sha256": "8467a7637aaca916e21e9e49a156608f66ea449a01b60f4affe6934e1cadb335",
+      "source": {
+        "file": "sharedassets0.assets",
+        "pathID": 510
+      },
+      "materialsRecovered": 1,
+      "activeInStackingPage": true
+    },
+    {
+      "file": "warehouseInside.glb",
+      "bytes": 4900,
+      "sha256": "8cf22293b5267813309cc7e9242a0c6d3bcfb877c1f30e034f77f73d7082cc2a",
+      "source": {
+        "file": "sharedassets1.assets",
+        "pathID": 263
+      },
+      "materialsRecovered": 0,
+      "activeInStackingPage": false
+    },
+    {
+      "file": "warehouseOutside.glb",
+      "bytes": 24120,
+      "sha256": "f0773b52b237d1b8f22e43f578d886a8d5ce86b4df67329569b9c7d50dc44347",
+      "source": {
+        "file": "sharedassets1.assets",
+        "pathID": 250
+      },
+      "materialsRecovered": 0,
+      "activeInStackingPage": false
+    },
+    {
+      "file": "woodBox.glb",
+      "bytes": 1503456,
+      "sha256": "fcd49b0539a9fa4e3be1d2e1c5219cbfcbf5d38b5d956abcaada628b7766f6b7",
+      "source": {
+        "file": "sharedassets0.assets",
+        "pathID": 476
+      },
+      "materialsRecovered": 1,
+      "activeInStackingPage": true
+    },
+    {
+      "file": "woodBoxBig.glb",
+      "bytes": 1107488,
+      "sha256": "be42b3f0380fba501fdafd2de02a47e0b72bc0257d65c320e9a512876ecde7b6",
+      "source": {
+        "file": "sharedassets0.assets",
+        "pathID": 493
+      },
+      "materialsRecovered": 1,
+      "activeInStackingPage": false
+    }
+  ]
+}

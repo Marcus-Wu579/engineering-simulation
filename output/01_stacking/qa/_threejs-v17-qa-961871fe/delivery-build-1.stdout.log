@@ -1,0 +1,21 @@
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 36 modules transformed.
+rendering chunks...
+computing gzip size...
+../run-final/dist/index.html                                   4.89 kB │ gzip:   2.29 kB
+../run-final/dist/交给算法同学.html                                  5.14 kB │ gzip:   3.00 kB
+../run-final/dist/execution.html                               7.61 kB │ gzip:   2.94 kB
+../run-final/dist/handoff.html                                10.09 kB │ gzip:   4.49 kB
+../run-final/dist/assets/scene-eE--XW5x.css                    6.42 kB │ gzip:   2.10 kB
+../run-final/dist/assets/execution-h6iBR54X.css                6.93 kB │ gzip:   2.16 kB
+../run-final/dist/assets/handoff-BG_TWsFd.css                 17.02 kB │ gzip:   4.61 kB
+../run-final/dist/assets/modulepreload-polyfill-P2Xu9kJm.js    0.67 kB │ gzip:   0.38 kB
+../run-final/dist/assets/viewer-rjna80fI.js                    1.31 kB │ gzip:   0.80 kB
+../run-final/dist/assets/scene-C4wy9ZXE.js                     4.34 kB │ gzip:   2.28 kB
+../run-final/dist/assets/execution-BiJ6Hrkr.js                45.99 kB │ gzip:  19.13 kB
+../run-final/dist/assets/handoff-JPXNp6Vc.js                  54.35 kB │ gzip:  17.59 kB
+../run-final/dist/assets/scene-qsmsf8r-.js                    74.36 kB │ gzip:  27.55 kB
+../run-final/dist/assets/OrbitControls-D9MmuHC9.js           593.02 kB │ gzip: 148.45 kB
+
+✓ built in 623ms

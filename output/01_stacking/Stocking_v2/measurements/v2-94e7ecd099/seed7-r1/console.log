@@ -1,0 +1,32 @@
+生成 1000 件包裹；仓库 30 × 20 × 8 m；总体积 1367.52 m^3
+迭代 01: 占用 30.00 × 19.90 × 6.00 m，外接体积 3582.00 m^3，用时 1.8s，当前最优
+迭代 02: 当前顺序无法全部放入，保留已有最优方案
+迭代 03: 占用 30.00 × 19.95 × 6.00 m，外接体积 3591.00 m^3，用时 1.7s
+迭代 04: 当前顺序无法全部放入，保留已有最优方案
+迭代 05: 占用 29.70 × 20.00 × 5.55 m，外接体积 3296.70 m^3，用时 1.6s，当前最优
+迭代 06: 当前顺序无法全部放入，保留已有最优方案
+校验通过：1000 件包裹无重叠、未越界，且支撑与重心约束均满足
+{
+  "seed": 7,
+  "iterations": 6,
+  "parcel_count": 1000,
+  "warehouse_mm": {
+    "x": 30000,
+    "y": 20000,
+    "z": 8000
+  },
+  "min_support_ratio": 0.8,
+  "candidate_limit": 500,
+  "used_dimensions_mm": {
+    "x": 29700,
+    "y": 20000,
+    "z": 5550
+  },
+  "parcel_volume_m3": 1367.521625,
+  "occupied_envelope_volume_m3": 3296.7,
+  "occupied_envelope_void_m3": 1929.178375,
+  "occupied_envelope_utilization": 0.4148153077319744,
+  "warehouse_utilization": 0.2849003385416667,
+  "elapsed_seconds": 15.993308899982367
+}
+结果已写入 D:\research\engineering simulation\output\Stocking_v2\measurements\v2-94e7ecd099\seed7-r1\output：placements.csv、summary.json、layout.svg

@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "packing-plan/1",
+  "layout": "rail-rows/3",
+  "caseId": "demo-tight-10-42",
+  "stateVersion": 0,
+  "planId": "17023d8c-83ae-44e6-941a-a93fe742c084",
+  "source": "stocking-geometry-baseline",
+  "placements": [
+    {
+      "boxId": "IN-002",
+      "position": {
+        "x": -2.9315,
+        "y": 0.0,
+        "z": -0.639
+      },
+      "rotationY": 0,
+      "supportRatio": 1.0,
+      "supports": [
+        "floor"
+      ],
+      "motion": {
+        "carryBottom": 0.84
+      },
+      "zoneId": "B"
+    },
+    {
+      "boxId": "IN-003",
+      "position": {
+        "x": -2.9315,
+        "y": 0.0,
+        "z": -0.639
+      },
+      "rotationY": 0,
+      "supportRatio": 1.0,
+      "supports": [
+        "floor"
+      ],
+      "motion": {
+        "carryBottom": 0.84
+      },
+      "zoneId": "C"
+    },
+    {
+      "boxId": "IN-005",
+      "position": {
+        "x": -2.9315,
+        "y": 0.18,
+        "z": -0.639
+      },
+      "rotationY": 0,
+      "supportRatio": 1.0,
+      "supports": [
+        "IN-002"
+      ],
+      "motion": {
+        "carryBottom": 0.84
+      },
+      "zoneId": "B"
+    },
+    {
+      "boxId": "IN-006",
+      "position": {
+        "x": -2.9315,
+        "y": 0.345,
+        "z": -0.639
+      },
+      "rotationY": 0,
+      "supportRatio": 1.0,
+      "supports": [
+        "IN-003"
+      ],
+      "motion": {
+        "carryBottom": 0.84
+      },
+      "zoneId": "C"
+    },
+    {
+      "boxId": "IN-008",
+      "position": {
+        "x": -2.9315,
+        "y": 0.525,
+        "z": -0.639
+      },
+      "rotationY": 0,
+      "supportRatio": 1.0,
+      "supports": [
+        "IN-005"
+      ],
+      "motion": {
+        "carryBottom": 0.845
+      },
+      "zoneId": "B"
+    },
+    {
+      "boxId": "IN-009",
+      "position": {
+        "x": -2.9205,
+        "y": 0.0,
+        "z": -0.2695
+      },
+      "rotationY": 90,
+      "supportRatio": 1.0,
+      "supports": [
+        "floor"
+      ],
+      "motion": {
+        "carryBottom": 0.845
+      },
+      "zoneId": "C"
+    }
+  ],
+  "unplaced": [
+    {
+      "boxId": "IN-001",
+      "reason": "已搜索的候选位受现有箱体或堆高限制。"
+    },
+    {
+      "boxId": "IN-004",
+      "reason": "已搜索的候选位受现有箱体或堆高限制。"
+    },
+    {
+      "boxId": "IN-007",
+      "reason": "已搜索的候选位受现有箱体或堆高限制。"
+    },
+    {
+      "boxId": "IN-010",
+      "reason": "已搜索的候选位受现有箱体或堆高限制。"
+    }
+  ],
+  "elapsedMs": 22.37,
+  "motionProfile": "rail-rows/3"
+}
