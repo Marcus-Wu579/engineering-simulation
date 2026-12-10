@@ -90,3 +90,10 @@ Desktop.ini
 # Local-only game packages and assets
 /output/03_simulation_game/local_packages/
 /output/03_simulation_game/local_assets/
+# ==================================================
+# 08. Local-only large game scene models
+# ==================================================
+
+/output/03_simulation_game/**/game/assets/teacher/challenge/Factory_1.glb
+/output/03_simulation_game/**/game/assets/teacher/challenge/Ship_Port_1.glb
+/output/03_simulation_game/**/game/assets/teacher/challenge/Warehouse_1.glb
