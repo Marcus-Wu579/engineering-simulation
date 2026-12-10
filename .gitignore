@@ -75,3 +75,18 @@ Desktop.ini
 # Review file sizes, licenses and sensitive information
 # before committing to GitHub.
 /output/03_simulation_game/仓储转运_开放叠放试玩_v0.17.zip
+# ==================================================
+# 07. Local-only simulation game release packages
+# ==================================================
+
+/output/03_simulation_game/**/*.zip
+/output/03_simulation_game/**/*.7z
+/output/03_simulation_game/**/*.rar
+/output/03_simulation_game/**/*.exe
+/output/03_simulation_game/**/*.msi
+/output/03_simulation_game/**/*.unitypackage
+/output/03_simulation_game/**/*.iso
+
+# Local-only game packages and assets
+/output/03_simulation_game/local_packages/
+/output/03_simulation_game/local_assets/
